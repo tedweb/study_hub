@@ -1,0 +1,103 @@
+{
+  "subject": "7th-grade-math",
+  "title": "Semester 1 Exam Review",
+  "subtitle": "Open-ended and explain-your-reasoning problems matching the study guide prompts. Expand solutions to check your work.",
+  "pill": "Review worksheet · solutions included",
+  "relatedGuide": "semester-1-exam-prep",
+  "footer": "7th Grade Math · Semester 1 Exam Review Worksheet",
+  "sections": [
+    {
+      "heading": "Explain Your Reasoning & Error Analysis",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Problem 1 (Counterexample)",
+          "stem": "A classmate says: \"Subtracting a negative number always gives a positive answer.\" Give a counterexample and explain why the claim is false.",
+          "steps": [
+            "Pick a starting negative number farther from zero than the number you subtract, such as $-10 - (-4)$.",
+            "Keep–Change–Change turns $-10 - (-4)$ into $-10 + 4 = -6$.",
+            "Because $-6$ is negative, subtracting a negative does not always produce a positive result—it depends on which number has the larger absolute value."
+          ],
+          "answer": "Example: $-10 - (-4) = -6$ (still negative)"
+        },
+        {
+          "ref": "Problem 2 (Order of operations error check)",
+          "stem": "Student A evaluates $-8 + 5(-2)$ as $-18$. Student B gets $6$. Who is correct, and what mistake did the other student make?",
+          "steps": [
+            "Using order of operations (PEMDAS), multiply before adding: $5(-2) = -10$.",
+            "Then add: $-8 + (-10) = -18$, so Student A is correct.",
+            "Student B added $-8 + 5 = -3$ first and then multiplied $-3 \\times (-2) = 6$, breaking order of operations."
+          ],
+          "answer": "Student A is correct ($-18$); Student B added before multiplying."
+        },
+        {
+          "ref": "Problem 3 (Inequality error check)",
+          "stem": "A student solves $-4x + 5 > 21$ and writes: $-4x > 16$, then $x > -4$. Identify and correct the error.",
+          "steps": [
+            "Step 1 is correct: subtracting $5$ from both sides gives $-4x > 16$.",
+            "In Step 2, the student divided both sides by $-4$ (a negative number) without flipping the inequality sign.",
+            "By the Negative Flip Rule, $>$ must flip to $<$."
+          ],
+          "answer": "Flip the sign when dividing by $-4$: $x < -4$."
+        },
+        {
+          "ref": "Problem 4 (Build your own equations)",
+          "stem": "Create two different two-step equations that both have the solution $x = -4$: one with a negative coefficient and one with a fractional coefficient.",
+          "steps": [
+            "Start with $x = -4$ and apply two operations to build each equation.",
+            "Negative coefficient example: multiply by $-3$ to get $-3x = 12$, then add $5$: $-3x + 5 = 17$. (Check: $-3(-4) + 5 = 12 + 5 = 17$.)",
+            "Fractional coefficient example: multiply by $\\frac{1}{2}$ to get $\\frac{1}{2}x = -2$, then add $7$: $\\frac{1}{2}x + 7 = 5$. (Check: $\\frac{1}{2}(-4) + 7 = -2 + 7 = 5$.)"
+          ],
+          "answer": "Example: $-3x + 5 = 17$ and $\\frac{1}{2}x + 7 = 5$"
+        }
+      ]
+    },
+    {
+      "heading": "Multi-Step Word Problems",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Problem 5 (\"At least\" fundraising inequality)",
+          "stem": "A robotics club wants to raise at least $\\$400$. It already has $\\$115$ and earns $\\$15$ per raffle ticket sold. Write and solve an inequality, then explain whether selling $18$ tickets is enough.",
+          "steps": [
+            "Write the inequality: $115 + 15t \\ge 400$.",
+            "Subtract $115$: $15t \\ge 285$.",
+            "Divide by $15$: $t \\ge 19$.",
+            "Check $18$ tickets: $115 + 15(18) = 115 + 270 = \\$385 < \\$400$, so $18$ tickets is not enough."
+          ],
+          "answer": "$115 + 15t \\ge 400 \\implies t \\ge 19$; $18$ tickets is NOT enough ($\\$385$)."
+        },
+        {
+          "ref": "Problem 6 (Comparing two plans)",
+          "stem": "DJ Service A charges $\\$75$ plus $\\$5$ per guest. DJ Service B charges $\\$120$ plus $\\$2$ per guest. Write expressions for each, find when they cost the same, and explain when each is cheaper.",
+          "steps": [
+            "Service A: $75 + 5g$. Service B: $120 + 2g$.",
+            "Set equal: $75 + 5g = 120 + 2g \\to 3g = 45 \\to g = 15$ guests (both cost $\\$150$).",
+            "For fewer than $15$ guests, Service A is cheaper. For more than $15$ guests, Service B is cheaper."
+          ],
+          "answer": "Equal at $15$ guests ($\\$150$); A cheaper for $g < 15$, B cheaper for $g > 15$."
+        },
+        {
+          "ref": "Problem 7 (Interpreting a proportional point)",
+          "stem": "On a proportional graph relating hours worked ($x$) to dollars earned ($y$), the line passes through $(0, 0)$ and $(4, 72)$. Find the constant of proportionality $k$, write the equation, and explain what $(4, 72)$ means.",
+          "steps": [
+            "$k = \\frac{y}{x} = \\frac{72}{4} = 18$.",
+            "Equation: $y = 18x$.",
+            "In context, $(4, 72)$ means working $4$ hours earns $\\$72$ (which is $\\$18$ per hour)."
+          ],
+          "answer": "$k = 18$, $y = 18x$; $4$ hours worked earns $\\$72$."
+        },
+        {
+          "ref": "Problem 8 (Scaling perimeter vs. area)",
+          "stem": "A $6\\text{ cm}$ by $9\\text{ cm}$ rectangle is scaled by a factor of $2$. A student claims both the perimeter and area double. Calculate both measures and evaluate the claim.",
+          "steps": [
+            "Original dimensions: $6\\text{ cm} \\times 9\\text{ cm} \\to$ Perimeter $= 2(6+9) = 30\\text{ cm}$, Area $= 6 \\times 9 = 54\\text{ cm}^2$.",
+            "Scaled dimensions ($\\times 2$): $12\\text{ cm} \\times 18\\text{ cm} \\to$ Perimeter $= 2(12+18) = 60\\text{ cm}$, Area $= 12 \\times 18 = 216\\text{ cm}^2$.",
+            "Perimeter doubled ($30 \\to 60$, $2\\times$), so that part is true. However, Area quadrupled ($54 \\to 216$, $2^2 = 4\\times$), so the claim is only half right."
+          ],
+          "answer": "Claim is false for area: perimeter doubles ($30 \\to 60\\text{ cm}$), but area increases $4\\times$ ($54 \\to 216\\text{ cm}^2$)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "subject": "7th-grade-math",
+  "title": "7th Grade Math — Semester 1 Practice Exam",
+  "subtitle": "27 exam-style questions covering integers, equations & inequalities, and ratios, proportions & scale drawings.",
+  "intro": "Work through each question on scratch paper, select A–D, and click Check answer to unlock the step-by-step explanation. Answer choices shuffle on every page load.",
+  "shuffleByDefault": true,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Evaluate: $-15 + 23$",
+      "options": [
+        { "label": "A", "text": "$-38$" },
+        { "label": "B", "text": "$8$" },
+        { "label": "C", "text": "$-8$" },
+        { "label": "D", "text": "$38$" }
+      ],
+      "answer": "B",
+      "explanation": "The signs are different, so subtract the smaller absolute value from the larger one ($23 - 15 = 8$) and keep the sign of the larger number ($+23$). The answer is $8$."
+    },
+    {
+      "id": "q2",
+      "prompt": "Evaluate: $-11 - (-7)$",
+      "options": [
+        { "label": "A", "text": "$-18$" },
+        { "label": "B", "text": "$-4$" },
+        { "label": "C", "text": "$4$" },
+        { "label": "D", "text": "$18$" }
+      ],
+      "answer": "B",
+      "explanation": "Use Keep–Change–Change: subtracting $-7$ is the same as adding $+7$. So $-11 - (-7) = -11 + 7 = -4$."
+    },
+    {
+      "id": "q3",
+      "prompt": "Evaluate: $(-9)(-4) \\div (-6)$",
+      "options": [
+        { "label": "A", "text": "$-6$" },
+        { "label": "B", "text": "$6$" },
+        { "label": "C", "text": "$-216$" },
+        { "label": "D", "text": "$2$" }
+      ],
+      "answer": "A",
+      "explanation": "Work left to right: $(-9)(-4) = 36$ (same signs give a positive). Then $36 \\div (-6) = -6$ (different signs give a negative)."
+    },
+    {
+      "id": "q4",
+      "prompt": "Evaluate: $-\\frac{2}{3} + \\frac{5}{6}$",
+      "options": [
+        { "label": "A", "text": "$-\\frac{1}{6}$" },
+        { "label": "B", "text": "$\\frac{1}{3}$" },
+        { "label": "C", "text": "$\\frac{1}{6}$" },
+        { "label": "D", "text": "$\\frac{9}{6}$" }
+      ],
+      "answer": "C",
+      "explanation": "Rewrite $-\\frac{2}{3}$ with a denominator of $6$: $-\\frac{2}{3} = -\\frac{4}{6}$. Then $-\\frac{4}{6} + \\frac{5}{6} = \\frac{1}{6}$."
+    },
+    {
+      "id": "q5",
+      "prompt": "A diver is $95\\text{ feet}$ below sea level. The diver descends $34\\text{ feet}$ and then rises $50\\text{ feet}$. What is the diver's final elevation?",
+      "options": [
+        { "label": "A", "text": "$-179\\text{ feet}$" },
+        { "label": "B", "text": "$-79\\text{ feet}$" },
+        { "label": "C", "text": "$-11\\text{ feet}$" },
+        { "label": "D", "text": "$79\\text{ feet}$" }
+      ],
+      "answer": "B",
+      "explanation": "Start at $-95$, descend $34$ ($-34$), and rise $50$ ($+50$): $-95 - 34 + 50 = -129 + 50 = -79\\text{ feet}$ ($79\\text{ feet}$ below sea level)."
+    },
+    {
+      "id": "q6",
+      "prompt": "A bank account balance is $-\\$28$. A deposit of $\\$95$ and a withdrawal of $\\$42.75$ are made. What is the new balance?",
+      "options": [
+        { "label": "A", "text": "$-\\$24.25$" },
+        { "label": "B", "text": "$\\$11.25$" },
+        { "label": "C", "text": "$\\$24.25$" },
+        { "label": "D", "text": "$\\$80.25$" }
+      ],
+      "answer": "C",
+      "explanation": "Start at $-28$, add $95$ for the deposit ($-28 + 95 = 67$), and subtract $42.75$ for the withdrawal: $67 - 42.75 = \\$24.25$."
+    },
+    {
+      "id": "q7",
+      "prompt": "Evaluate using order of operations: $-5 + 6(-4) - (-9)$",
+      "options": [
+        { "label": "A", "text": "$-20$" },
+        { "label": "B", "text": "$-38$" },
+        { "label": "C", "text": "$5$" },
+        { "label": "D", "text": "$-13$" }
+      ],
+      "answer": "A",
+      "explanation": "Multiply first: $6(-4) = -24$. Next rewrite $-(-9)$ as $+9$: $-5 + (-24) + 9 = -29 + 9 = -20$."
+    },
+    {
+      "id": "q8",
+      "prompt": "Which list orders the numbers from least to greatest: $-1.4$, $\\frac{2}{5}$, $-\\frac{7}{4}$, $0$, $-0.6$?",
+      "options": [
+        { "label": "A", "text": "$-1.4,\\ -\\frac{7}{4},\\ -0.6,\\ 0,\\ \\frac{2}{5}$" },
+        { "label": "B", "text": "$-0.6,\\ -1.4,\\ -\\frac{7}{4},\\ 0,\\ \\frac{2}{5}$" },
+        { "label": "C", "text": "$-\\frac{7}{4},\\ -1.4,\\ -0.6,\\ \\frac{2}{5},\\ 0$" },
+        { "label": "D", "text": "$-\\frac{7}{4},\\ -1.4,\\ -0.6,\\ 0,\\ \\frac{2}{5}$" }
+      ],
+      "answer": "D",
+      "explanation": "Convert the fractions to decimals: $-\\frac{7}{4} = -1.75$ and $\\frac{2}{5} = 0.4$. On a number line from left (least) to right (greatest): $-1.75 < -1.4 < -0.6 < 0 < 0.4$."
+    },
+    {
+      "id": "q9",
+      "prompt": "A student hikes $3\\frac{1}{2}\\text{ miles}$ on Saturday and $2\\frac{3}{4}\\text{ miles}$ on Sunday. What is the total distance hiked?",
+      "options": [
+        { "label": "A", "text": "$5\\frac{1}{4}\\text{ miles}$" },
+        { "label": "B", "text": "$5\\frac{4}{6}\\text{ miles}$" },
+        { "label": "C", "text": "$6\\frac{1}{4}\\text{ miles}$" },
+        { "label": "D", "text": "$6\\frac{3}{4}\\text{ miles}$" }
+      ],
+      "answer": "C",
+      "explanation": "Use a common denominator of $4$: $3\\frac{1}{2} = 3\\frac{2}{4}$. Add whole numbers ($3 + 2 = 5$) and fractions ($\\frac{2}{4} + \\frac{3}{4} = \\frac{5}{4} = 1\\frac{1}{4}$), for a total of $6\\frac{1}{4}\\text{ miles}$."
+    },
+    {
+      "id": "q10",
+      "prompt": "Maya claims: \"Subtracting a negative number always gives a positive answer.\" Which expression is a valid counterexample showing Maya is wrong?",
+      "options": [
+        { "label": "A", "text": "$5 - (-3) = 8$" },
+        { "label": "B", "text": "$-12 - (-5) = -7$" },
+        { "label": "C", "text": "$-4 - (-9) = 5$" },
+        { "label": "D", "text": "$0 - (-6) = 6$" }
+      ],
+      "answer": "B",
+      "explanation": "In $-12 - (-5)$, subtracting $-5$ is the same as $-12 + 5 = -7$, which is still negative. That disproves Maya's claim."
+    },
+    {
+      "id": "q11",
+      "prompt": "A football team gains $9\\text{ yards}$, loses $14\\text{ yards}$, loses $6\\text{ yards}$, and gains $4\\text{ yards}$. How many yards must the team gain on the next play to return to its original starting position?",
+      "options": [
+        { "label": "A", "text": "$5\\text{ yards}$" },
+        { "label": "B", "text": "$7\\text{ yards}$" },
+        { "label": "C", "text": "$9\\text{ yards}$" },
+        { "label": "D", "text": "$13\\text{ yards}$" }
+      ],
+      "answer": "B",
+      "explanation": "Net change is $+9 - 14 - 6 + 4 = -7\\text{ yards}$, meaning the team is $7\\text{ yards}$ behind where it started. They need a gain of $7\\text{ yards}$ to get back to $0$."
+    },
+    {
+      "id": "q12",
+      "prompt": "Simplify: $4(2x - 3) + 5x + 10$",
+      "options": [
+        { "label": "A", "text": "$13x + 7$" },
+        { "label": "B", "text": "$13x - 22$" },
+        { "label": "C", "text": "$13x - 2$" },
+        { "label": "D", "text": "$8x - 2$" }
+      ],
+      "answer": "C",
+      "explanation": "Distribute $4$ to both terms inside the parentheses: $4(2x - 3) = 8x - 12$. Then combine like terms: $(8x + 5x) + (-12 + 10) = 13x - 2$."
+    },
+    {
+      "id": "q13",
+      "prompt": "Which expression is equivalent to $5(3x + 2) - 9x$?",
+      "options": [
+        { "label": "A", "text": "$6x + 10$" },
+        { "label": "B", "text": "$6x + 2$" },
+        { "label": "C", "text": "$24x + 10$" },
+        { "label": "D", "text": "$6x - 10$" }
+      ],
+      "answer": "A",
+      "explanation": "Distribute $5$: $5(3x + 2) = 15x + 10$. Subtract $9x$: $(15x - 9x) + 10 = 6x + 10$."
+    },
+    {
+      "id": "q14",
+      "prompt": "Solve for $x$: $4x - 9 = 23$",
+      "options": [
+        { "label": "A", "text": "$x = 3.5$" },
+        { "label": "B", "text": "$x = 8$" },
+        { "label": "C", "text": "$x = 14$" },
+        { "label": "D", "text": "$x = 32$" }
+      ],
+      "answer": "B",
+      "explanation": "Add $9$ to both sides: $4x = 32$. Divide by $4$: $x = 8$."
+    },
+    {
+      "id": "q15",
+      "prompt": "Solve for $x$: $\\frac{2}{5}x + 3 = 11$",
+      "options": [
+        { "label": "A", "text": "$x = 3.2$" },
+        { "label": "B", "text": "$x = 16$" },
+        { "label": "C", "text": "$x = 35$" },
+        { "label": "D", "text": "$x = 20$" }
+      ],
+      "answer": "D",
+      "explanation": "Subtract $3$ from both sides: $\\frac{2}{5}x = 8$. Multiply both sides by the reciprocal $\\frac{5}{2}$: $x = 8 \\cdot \\frac{5}{2} = 20$."
+    },
+    {
+      "id": "q16",
+      "prompt": "A climbing gym charges a $\\$18$ equipment rental fee plus $\\$12$ per visit. A customer spends $\\$90$ in total. How many visits $x$ did the customer pay for?",
+      "options": [
+        { "label": "A", "text": "$5$ visits" },
+        { "label": "B", "text": "$6$ visits" },
+        { "label": "C", "text": "$7$ visits" },
+        { "label": "D", "text": "$9$ visits" }
+      ],
+      "answer": "B",
+      "explanation": "Write the equation $18 + 12x = 90$. Subtract $18$: $12x = 72$. Divide by $12$: $x = 6$ visits."
+    },
+    {
+      "id": "q17",
+      "prompt": "Solve the inequality: $-5x + 8 > 28$",
+      "options": [
+        { "label": "A", "text": "$x < -4$" },
+        { "label": "B", "text": "$x > -4$" },
+        { "label": "C", "text": "$x < -7.2$" },
+        { "label": "D", "text": "$x > 4$" }
+      ],
+      "answer": "A",
+      "explanation": "Subtract $8$: $-5x > 20$. Divide both sides by $-5$ and remember the Flip Rule (flip $>$ to $<$ when dividing by a negative): $x < -4$."
+    },
+    {
+      "id": "q18",
+      "image": "/images/quizzes/7th-grade-math/semester-1-practice-exam/inequality-number-line.svg",
+      "imageAlt": "Number line showing a closed circle at 5 with a shaded ray pointing left",
+      "prompt": "Which inequality has the solution shown on the number line?",
+      "options": [
+        { "label": "A", "text": "$2x + 4 < 14$" },
+        { "label": "B", "text": "$2x + 4 \\ge 14$" },
+        { "label": "C", "text": "$2x + 4 \\le 14$" },
+        { "label": "D", "text": "$-2x + 4 \\le 14$" }
+      ],
+      "answer": "C",
+      "explanation": "The closed circle at $5$ pointing left represents $x \\le 5$. Solving $2x + 4 \\le 14$ gives $2x \\le 10$, so $x \\le 5$."
+    },
+    {
+      "id": "q19",
+      "prompt": "A student has $\\$65$ to spend on notebooks that cost $\\$9$ each. Which inequality and conclusion give the maximum number of notebooks $n$ the student can buy?",
+      "options": [
+        { "label": "A", "text": "$9n \\le 65$; at most $8$ notebooks" },
+        { "label": "B", "text": "$9n \\le 65$; at most $7$ notebooks" },
+        { "label": "C", "text": "$9n \\ge 65$; at most $7$ notebooks" },
+        { "label": "D", "text": "$9n \\le 65$; at most $6$ notebooks" }
+      ],
+      "answer": "B",
+      "explanation": "The total cost cannot exceed $\\$65$, so $9n \\le 65$. Dividing gives $n \\le 7.22\\ldots$ Since you can only buy whole notebooks without going over budget, round down to $7$ notebooks."
+    },
+    {
+      "id": "q20",
+      "prompt": "Plan A charges a $\\$40$ membership fee plus $\\$7$ per ticket. Plan B charges a $\\$64$ membership fee plus $\\$4$ per ticket. For how many tickets $t$ do both plans cost the same, and when is Plan A cheaper?",
+      "options": [
+        { "label": "A", "text": "Same at $6$ tickets; Plan A is cheaper for more than $6$ tickets" },
+        { "label": "B", "text": "Same at $8$ tickets; Plan A is cheaper for more than $8$ tickets" },
+        { "label": "C", "text": "Same at $8$ tickets; Plan A is cheaper for fewer than $8$ tickets" },
+        { "label": "D", "text": "Same at $12$ tickets; Plan A is cheaper for fewer than $12$ tickets" }
+      ],
+      "answer": "C",
+      "explanation": "Set the costs equal: $40 + 7t = 64 + 4t \\to 3t = 24 \\to t = 8$ tickets (both cost $\\$96$). Because Plan A has a lower starting fee ($\\$40 < \\$64$), it is cheaper when buying fewer than $8$ tickets."
+    },
+    {
+      "id": "q21",
+      "prompt": "A train travels $195\\text{ miles}$ in $5\\text{ hours}$ at a constant speed. What is the unit rate?",
+      "options": [
+        { "label": "A", "text": "$35\\text{ miles per hour}$" },
+        { "label": "B", "text": "$39\\text{ miles per hour}$" },
+        { "label": "C", "text": "$41\\text{ miles per hour}$" },
+        { "label": "D", "text": "$49\\text{ miles per hour}$" }
+      ],
+      "answer": "B",
+      "explanation": "Divide distance by time to get the rate per $1$ hour: $195 \\div 5 = 39\\text{ miles per hour}$."
+    },
+    {
+      "id": "q22",
+      "prompt": "A pancake recipe uses $1\\frac{1}{2}\\text{ cups}$ of mix to make $12$ pancakes. How many cups of mix are needed to make $30$ pancakes?",
+      "options": [
+        { "label": "A", "text": "$3\\text{ cups}$" },
+        { "label": "B", "text": "$3\\frac{1}{2}\\text{ cups}$" },
+        { "label": "C", "text": "$3\\frac{3}{4}\\text{ cups}$" },
+        { "label": "D", "text": "$4\\frac{1}{4}\\text{ cups}$" }
+      ],
+      "answer": "C",
+      "explanation": "Set up a proportion: $\\frac{1.5}{12} = \\frac{x}{30}$. Since $30 \\div 12 = 2.5$, multiply $1.5 \\times 2.5 = 3.75 = 3\\frac{3}{4}\\text{ cups}$."
+    },
+    {
+      "id": "q23",
+      "prompt": "Store A sells a $16\\text{-ounce}$ bag of pretzels for $\\$3.84$. Store B sells a $20\\text{-ounce}$ bag for $\\$4.60$. Which store has the better buy and what is its unit price?",
+      "options": [
+        { "label": "A", "text": "Store A at $\\$0.24$ per ounce" },
+        { "label": "B", "text": "Store A at $\\$0.22$ per ounce" },
+        { "label": "C", "text": "Store B at $\\$0.25$ per ounce" },
+        { "label": "D", "text": "Store B at $\\$0.23$ per ounce" }
+      ],
+      "answer": "D",
+      "explanation": "Find each unit price by dividing price by ounces: Store A is $\\$3.84 \\div 16 = \\$0.24\\text{/oz}$, while Store B is $\\$4.60 \\div 20 = \\$0.23\\text{/oz}$. Store B has the lower price per ounce, so it is the better buy."
+    },
+    {
+      "id": "q24",
+      "table": {
+        "rows": [
+          { "header": "$x$", "cells": ["$2$", "$4$", "$6$", "$8$"] },
+          { "header": "$y$", "cells": ["$10$", "$20$", "$30$", "$42$"] }
+        ]
+      },
+      "prompt": "Is the relationship in the table proportional? If not, what single change makes it proportional?",
+      "options": [
+        { "label": "A", "text": "Yes, it is already proportional with $k = 5$." },
+        { "label": "B", "text": "No; change $y = 30$ to $32$ so every ratio equals $5$." },
+        { "label": "C", "text": "No; change $y = 42$ to $40$ so every ratio $\\frac{y}{x} = 5$." },
+        { "label": "D", "text": "No; change $x = 8$ to $10$ so every ratio equals $5$." }
+      ],
+      "answer": "C",
+      "explanation": "Check $\\frac{y}{x}$ for every column: $\\frac{10}{2} = 5$, $\\frac{20}{4} = 5$, $\\frac{30}{6} = 5$, but $\\frac{42}{8} = 5.25 \\ne 5$. Changing $y = 42$ to $40$ gives $\\frac{40}{8} = 5$, making the whole table proportional."
+    },
+    {
+      "id": "q25",
+      "image": "/images/quizzes/7th-grade-math/semester-1-practice-exam/proportional-graph.svg",
+      "imageAlt": "Proportional graph passing through (0, 0) and (3, 12)",
+      "prompt": "Use the graph to find the constant of proportionality $k$ and the equation of the line.",
+      "options": [
+        { "label": "A", "text": "$k = 3$; $y = 3x$" },
+        { "label": "B", "text": "$k = 4$; $y = 4x$" },
+        { "label": "C", "text": "$k = 12$; $y = 12x$" },
+        { "label": "D", "text": "$k = \\frac{1}{4}$; $y = \\frac{1}{4}x$" }
+      ],
+      "answer": "B",
+      "explanation": "The line passes through $(0, 0)$ and $(3, 12)$, so $k = \\frac{y}{x} = \\frac{12}{3} = 4$. Therefore the equation is $y = 4x$, and the point $(3, 12)$ means $3$ units of $x$ correspond to $12$ units of $y$."
+    },
+    {
+      "id": "q26",
+      "prompt": "A scale drawing uses $1\\text{ inch} = 6\\text{ feet}$. A patio measures $3.5\\text{ inches}$ by $2\\text{ inches}$ on the drawing. What are the patio's actual dimensions and actual area?",
+      "options": [
+        { "label": "A", "text": "$21\\text{ ft}$ by $12\\text{ ft}$; area $= 42\\text{ ft}^2$" },
+        { "label": "B", "text": "$18\\text{ ft}$ by $12\\text{ ft}$; area $= 216\\text{ ft}^2$" },
+        { "label": "C", "text": "$21\\text{ ft}$ by $12\\text{ ft}$; area $= 66\\text{ ft}^2$" },
+        { "label": "D", "text": "$21\\text{ ft}$ by $12\\text{ ft}$; area $= 252\\text{ ft}^2$" }
+      ],
+      "answer": "D",
+      "explanation": "Multiply each drawing dimension by $6$: length $= 3.5 \\times 6 = 21\\text{ ft}$ and width $= 2 \\times 6 = 12\\text{ ft}$. Actual area $= 21 \\times 12 = 252\\text{ ft}^2$."
+    },
+    {
+      "id": "q27",
+      "prompt": "A $4\\text{ cm}$ by $7\\text{ cm}$ rectangle is scaled by a factor of $3$. How do its perimeter and area change?",
+      "options": [
+        { "label": "A", "text": "Both perimeter and area triple ($3\\times$)." },
+        { "label": "B", "text": "Perimeter increases by $9\\times$ ($22 \\to 198\\text{ cm}$), and area triples ($28 \\to 84\\text{ cm}^2$)." },
+        { "label": "C", "text": "Perimeter triples ($22 \\to 66\\text{ cm}$), and area increases by $9\\times$ ($28 \\to 252\\text{ cm}^2$)." },
+        { "label": "D", "text": "Perimeter triples ($22 \\to 66\\text{ cm}$), and area increases by $6\\times$ ($28 \\to 168\\text{ cm}^2$)." }
+      ],
+      "answer": "C",
+      "explanation": "The scaled rectangle is $12\\text{ cm}$ by $21\\text{ cm}$. Original perimeter $= 2(4+7) = 22\\text{ cm}$; new perimeter $= 2(12+21) = 66\\text{ cm}$ ($3\\times$). Original area $= 4 \\times 7 = 28\\text{ cm}^2$; new area $= 12 \\times 21 = 252\\text{ cm}^2$ ($3^2 = 9\\times$)."
+    }
+  ]
+}

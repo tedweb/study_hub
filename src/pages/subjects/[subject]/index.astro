@@ -146,7 +146,7 @@ function buildTestScoreCards(test: (typeof tests)[number]) {
   {guides.length > 0 && (
     <section>
       <h2>Topic Study Guides &amp; Practice Worksheets</h2>
-      <div class="grid three">
+      <div class={guides.length <= 2 ? 'grid' : 'grid three'}>
         {guides.map((guide) => {
           const guideSlug = getEntrySlug(guide.id);
           const wsSlug = guide.data.relatedWorksheet;
