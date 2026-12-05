@@ -1,0 +1,14 @@
+---
+interface Props {
+  variant?: 'info' | 'trap';
+  label?: string;
+}
+
+const { variant = 'info', label } = Astro.props;
+const cls = variant === 'trap' ? 'trap' : 'callout';
+---
+
+<div class={cls}>
+  {label && <b>{label} </b>}
+  <slot />
+</div>

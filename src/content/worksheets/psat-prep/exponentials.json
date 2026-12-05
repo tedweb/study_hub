@@ -1,0 +1,104 @@
+{
+  "subject": "psat-prep",
+  "title": "Exponential Functions & Growth",
+  "relatedGuide": "exponentials",
+  "footer": "PSAT 1 · Math worksheet",
+  "sections": [
+    {
+      "heading": "Section A — the questions you missed",
+      "variant": "missed",
+      "problems": [
+        {
+          "ref": "Original — Math M1 Q14 (you answered B; correct D)",
+          "original": true,
+          "stem": "Bacteria start at 300,000 cells/mL and double every 3 hours. How many cells/mL after 15 hours?",
+          "options": [
+            { "label": "A", "text": "1,500,000" },
+            { "label": "B", "text": "3,000,000" },
+            { "label": "C", "text": "4,800,000" },
+            { "label": "D", "text": "9,600,000" }
+          ],
+          "steps": [
+            "Number of doublings $= \\frac{15}{3} = 5$.",
+            "$300{,}000 \\times 2^5 = 300{,}000 \\times 32 = 9{,}600{,}000$."
+          ],
+          "answer": "D) 9,600,000"
+        },
+        {
+          "ref": "Original — Math M1 Q19 (you answered A; correct D)",
+          "original": true,
+          "stem": "The first term of a sequence is 9. Each term after the first is 4 times the preceding term. Which equation gives the $n$th term $w$?",
+          "options": [
+            { "label": "A", "text": "$w = 9 + 4n$" },
+            { "label": "B", "text": "$w = 4 \\cdot 9^{n-1}$" },
+            { "label": "C", "text": "$w = 9 \\cdot 4^n$" },
+            { "label": "D", "text": "$w = 9 \\cdot 4^{n-1}$" }
+          ],
+          "steps": [
+            "Geometric: first term $9$, ratio $4$.",
+            "$a_n = a_1 \\cdot r^{n-1} = 9 \\cdot 4^{n-1}$.",
+            "Check $n = 1$: $9 \\cdot 4^0 = 9$. ✓"
+          ],
+          "answer": "D) $w = 9 \\cdot 4^{n-1}$"
+        },
+        {
+          "ref": "Original — Math M2 Q10 (you answered B; correct C)",
+          "original": true,
+          "stem": "$P(t) = 290 \\cdot (1.0446)^t$ models population $t$ years after 2005. Population increases by $n\\%$ every 18 months. What is $n$ (nearest tenth)?",
+          "options": [
+            { "label": "A", "text": "$4.5$" },
+            { "label": "B", "text": "$6.7$" },
+            { "label": "C", "text": "$6.8$" },
+            { "label": "D", "text": "$9.0$" }
+          ],
+          "steps": [
+            "18 months $= 1.5$ years $\\to$ factor $= 1.0446^{1.5} \\approx 1.0676$.",
+            "$n = (1.0676 - 1) \\times 100 \\approx 6.8$."
+          ],
+          "answer": "C) $6.8$"
+        }
+      ]
+    },
+    {
+      "heading": "Section B — new practice (same skills)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Practice 1",
+          "stem": "A sample starts at $50\\text{ mg}$ and triples every 4 days. Write $P(t)$ for $t$ in days, then find $P(12)$.",
+          "steps": [
+            "$P(t) = 50 \\cdot 3^{t/4}$.",
+            "$P(12) = 50 \\cdot 3^3 = 50 \\times 27 = 1350\\text{ mg}$."
+          ],
+          "answer": "$P(t) = 50 \\cdot 3^{t/4}$; $P(12) = 1350$"
+        },
+        {
+          "ref": "Practice 2",
+          "stem": "The first term of a geometric sequence is 5 and each term is $2\\times$ the previous. What is the 6th term?",
+          "steps": [
+            "$a_6 = 5 \\cdot 2^5 = 5 \\times 32 = 160$."
+          ],
+          "answer": "$160$"
+        },
+        {
+          "ref": "Practice 3",
+          "stem": "An investment grows $3\\%$ per year. By what percent does it grow over 2 years (nearest tenth)?",
+          "steps": [
+            "Factor $= 1.03^2 = 1.0609$.",
+            "$(1.0609 - 1) \\times 100 = 6.09 \\approx 6.1\\%$."
+          ],
+          "answer": "$\\approx 6.1\\%$"
+        },
+        {
+          "ref": "Practice 4",
+          "stem": "A colony halves every 6 hours. What fraction of the original remains after 24 hours?",
+          "steps": [
+            "Number of halvings $= \\frac{24}{6} = 4$.",
+            "$(\\frac{1}{2})^4 = \\frac{1}{16}$."
+          ],
+          "answer": "$\\frac{1}{16}$"
+        }
+      ]
+    }
+  ]
+}

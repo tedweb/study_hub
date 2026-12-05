@@ -1,0 +1,18 @@
+---
+import { renderMath } from '../utils/math';
+
+interface Props {
+  title: string;
+  formula?: string;
+  itemsMeta?: string;
+}
+
+const { title, formula, itemsMeta } = Astro.props;
+---
+
+<div class="block">
+  <h4>{title}</h4>
+  {itemsMeta && <p class="items">{itemsMeta}</p>}
+  {formula && <div class="fml" set:html={renderMath(formula)} />}
+  <slot />
+</div>

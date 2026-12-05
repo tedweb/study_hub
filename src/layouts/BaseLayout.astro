@@ -1,0 +1,88 @@
+---
+import 'katex/dist/katex.min.css';
+import '../styles/global.css';
+import { SITE } from '../config/site';
+
+interface Breadcrumb {
+  label: string;
+  href?: string;
+}
+
+interface Props {
+  title: string;
+  description?: string;
+  accentColor?: string;
+  breadcrumbs?: Breadcrumb[];
+  maxWidth?: 'default' | 'narrow' | 'wide';
+  hero?: {
+    title: string;
+    subtitle?: string;
+  };
+}
+
+const {
+  title,
+  description = SITE.description,
+  accentColor,
+  breadcrumbs = [],
+  maxWidth = 'default',
+  hero,
+} = Astro.props;
+
+const wrapClass =
+  maxWidth === 'narrow' ? 'wrap narrow' : maxWidth === 'wide' ? 'wrap wide' : 'wrap';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+  </head>
+  <body style={accentColor ? `--accent: ${accentColor}` : undefined}>
+    {hero && (
+      <header class="hero-banner">
+        <div class="hero-inner">
+          {breadcrumbs.length > 0 && (
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+              {breadcrumbs.map((crumb, index) => (
+                <>
+                  {index > 0 && <span class="sep">/</span>}
+                  {crumb.href ? (
+                    <a href={crumb.href}>{crumb.label}</a>
+                  ) : (
+                    <span>{crumb.label}</span>
+                  )}
+                </>
+              ))}
+            </nav>
+          )}
+          <h1>{hero.title}</h1>
+          {hero.subtitle && <p>{hero.subtitle}</p>}
+        </div>
+      </header>
+    )}
+
+    <slot name="sticky" />
+
+    <div class={wrapClass}>
+      {!hero && breadcrumbs.length > 0 && (
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          {breadcrumbs.map((crumb, index) => (
+            <>
+              {index > 0 && <span class="sep">/</span>}
+              {crumb.href ? (
+                <a href={crumb.href}>{crumb.label}</a>
+              ) : (
+                <span>{crumb.label}</span>
+              )}
+            </>
+          ))}
+        </nav>
+      )}
+      <slot />
+    </div>
+  </body>
+</html>

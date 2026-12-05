@@ -1,0 +1,84 @@
+---
+subject: "psat-prep"
+title: "Quadratics"
+subtitle: "Discriminant · completing the square · Vieta’s formulas · vertex form · building from a table"
+priority: 1
+fixes: "M1 Q14 · M2 Q5, Q13, Q15, Q16, Q19, Q20, Q22 — almost half of all Math errors."
+relatedWorksheet: "quadratics"
+footer: "PSAT 1 · Math study guide"
+videos:
+  - source: "Khan Academy"
+    title: "Discriminant & the quadratic formula"
+    subtitle: "Number of real solutions from $b^2 - 4ac$"
+    url: "https://www.youtube.com/results?search_query=khan+academy+quadratic+formula+discriminant"
+  - source: "Organic Chemistry Tutor"
+    title: "Completing the square"
+    subtitle: "Step-by-step technique, including circle equations"
+    url: "https://www.youtube.com/results?search_query=organic+chemistry+tutor+completing+the+square"
+  - source: "YouTube search"
+    title: "Vieta’s formulas"
+    subtitle: "Sum & product of roots without solving"
+    url: "https://www.youtube.com/results?search_query=vieta%27s+formulas+sum+and+product+of+roots"
+  - source: "Khan Academy"
+    title: "Vertex form of a quadratic"
+    subtitle: "Convert between standard and vertex form"
+    url: "https://www.youtube.com/results?search_query=khan+academy+vertex+form+quadratic"
+  - source: "SAT/PSAT prep"
+    title: "SAT/PSAT quadratics walkthroughs"
+    subtitle: "Real digital SAT problems, timed strategy"
+    url: "https://www.youtube.com/results?search_query=SAT+PSAT+quadratic+equations+practice"
+  - source: "YouTube search"
+    title: "Circle equations from $x^2 + y^2$ form"
+    subtitle: "Directly fixes the M2 Q20 miss"
+    url: "https://www.youtube.com/results?search_query=circle+equation+complete+the+square"
+---
+
+import ConceptBlock from '../../../components/ConceptBlock.astro';
+import WorkedExample from '../../../components/WorkedExample.astro';
+import Callout from '../../../components/Callout.astro';
+
+## Core concepts
+
+<ConceptBlock title="The three forms of a quadratic">
+  <ul>
+    <li>Standard: <b>$y = ax^2 + bx + c$</b> — $c$ is the $y$-intercept.</li>
+    <li>Factored: <b>$y = a(x - r_1)(x - r_2)$</b> — $r_1, r_2$ are the $x$-intercepts (roots).</li>
+    <li>Vertex: <b>$y = a(x - h)^2 + k$</b> — $(h, k)$ is the vertex.</li>
+  </ul>
+</ConceptBlock>
+
+<ConceptBlock title="The discriminant — how many real solutions?" formula="$D = b^2 - 4ac$">
+  <ul>
+    <li><b>$D > 0$</b> $\to$ two distinct real solutions (crosses $x$-axis twice).</li>
+    <li><b>$D = 0$</b> $\to$ exactly one real solution (touches $x$-axis — the vertex sits on it).</li>
+    <li><b>$D < 0$</b> $\to$ no real solutions (never touches the $x$-axis).</li>
+    <li>Most "no real solutions" and "exactly one solution" questions are just discriminant conditions in disguise.</li>
+  </ul>
+</ConceptBlock>
+
+<ConceptBlock title="Completing the square">
+  <ul>
+    <li>To turn $x^2 + bx$ into a perfect square, add <b>$(b/2)^2$</b>.</li>
+    <li>$x^2 + bx + (b/2)^2 = (x + b/2)^2$.</li>
+    <li>This is the key move for <b>circle equations</b>: $x^2 + x + y^2 + y = k$ becomes $(x + \tfrac{1}{2})^2 + (y + \tfrac{1}{2})^2 = k + \tfrac{1}{2}$, and $r = \sqrt{\text{right side}}$.</li>
+  </ul>
+</ConceptBlock>
+
+<ConceptBlock title="Vieta’s formulas (sum & product of roots)" formula="For $ax^2 + bx + c = 0$: $\quad \text{sum} = -\frac{b}{a}, \quad \text{product} = \frac{c}{a}$">
+  <ul>
+    <li>You can read the sum and product of the roots straight off the coefficients — no need to actually solve.</li>
+    <li>Great for "product of the solutions is $k \cdot (\text{something})$" questions.</li>
+  </ul>
+</ConceptBlock>
+
+<WorkedExample title='Worked example — "exactly one solution"'>
+  <div class="step"><b>Problem.</b> Find $a$ so that $y = -1.5$ and $y = x^2 + 8x + a$ meet at exactly one point.</div>
+  <div class="step">Set equal: $x^2 + 8x + a = -1.5$, i.e. $x^2 + 8x + (a + 1.5) = 0$.</div>
+  <div class="step">"Exactly one solution" $\to$ discriminant $= 0$: $8^2 - 4(1)(a + 1.5) = 0$.</div>
+  <div class="step">$64 - 4(a + 1.5) = 0 \to a + 1.5 = 16 \to a = 14.5$.</div>
+  <div class="step">So $a = 14.5$ (this is the actual M2 Q16 answer).</div>
+</WorkedExample>
+
+<Callout variant="trap" label="Watch out:">
+  On M2 Q20 the equation is $x^2 + x + y^2 + y = \frac{199}{2}$ (not "1992"). After completing the square on both $x$ and $y$ you add $\frac{1}{4}$ twice: $\frac{199}{2} + \frac{1}{4} + \frac{1}{4} = 100$, so $r = \sqrt{100} =$ <b>$10$</b>. Don’t skip the "$+\frac{1}{4}$ on both sides" step.
+</Callout>

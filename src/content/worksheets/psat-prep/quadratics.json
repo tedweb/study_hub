@@ -1,0 +1,104 @@
+{
+  "subject": "psat-prep",
+  "title": "Quadratics",
+  "relatedGuide": "quadratics",
+  "footer": "PSAT 1 · Math worksheet",
+  "sections": [
+    {
+      "heading": "Section A — the questions you missed",
+      "variant": "missed",
+      "problems": [
+        {
+          "ref": "Original — Math M2 Q13 (you answered 0)",
+          "original": true,
+          "stem": "In the equation $x^2 - 34x + c = 0$, $c$ is a constant. The equation has no real solutions if $c > n$. What is the least possible value of $n$?",
+          "steps": [
+            "No real solutions $\\to$ discriminant $< 0$: $(-34)^2 - 4(1)(c) < 0$.",
+            "$1156 - 4c < 0 \\to c > 289$.",
+            "So the least value of $n$ is $289$."
+          ],
+          "answer": "$289$"
+        },
+        {
+          "ref": "Original — Math M2 Q19 (you answered B; correct A)",
+          "original": true,
+          "stem": "$57x^2 + (57b + a)x + ab = 0$, where $a$ and $b$ are positive constants. The product of the solutions is $k \\cdot ab$. What is $k$?",
+          "options": [
+            { "label": "A", "text": "$\\frac{1}{57}$" },
+            { "label": "B", "text": "$\\frac{1}{57b}$" },
+            { "label": "C", "text": "$57$" },
+            { "label": "D", "text": "$ab$" }
+          ],
+          "steps": [
+            "By Vieta’s, product of roots $= \\frac{c}{a} = \\frac{ab}{57}$.",
+            "That equals $k \\cdot ab$, so $k \\cdot ab = \\frac{ab}{57} \\to k = \\frac{1}{57}$."
+          ],
+          "answer": "A) $\\frac{1}{57}$"
+        },
+        {
+          "ref": "Original — Math M2 Q20 (omitted)",
+          "original": true,
+          "stem": "The graph of $x^2 + x + y^2 + y = \\frac{199}{2}$ is a circle. What is the radius?",
+          "steps": [
+            "Complete the square in $x$ and $y$: add $(\\frac{1}{2})^2 = \\frac{1}{4}$ for each.",
+            "$(x + \\frac{1}{2})^2 + (y + \\frac{1}{2})^2 = \\frac{199}{2} + \\frac{1}{4} + \\frac{1}{4} = \\frac{199}{2} + \\frac{1}{2} = 100$.",
+            "$r^2 = 100 \\to r = 10$."
+          ],
+          "answer": "$10$"
+        }
+      ]
+    },
+    {
+      "heading": "Section B — new practice (same skills)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Practice 1",
+          "stem": "$x^2 + 12x + c = 0$ has no real solutions if $c > n$. Find the least $n$.",
+          "steps": [
+            "$D < 0$: $12^2 - 4c < 0 \\to 144 < 4c \\to c > 36$."
+          ],
+          "answer": "$36$"
+        },
+        {
+          "ref": "Practice 2",
+          "stem": "The system $y = 5$ and $y = x^2 - 6x + a$ has exactly one real solution. What is $a$?",
+          "steps": [
+            "$x^2 - 6x + a = 5 \\to x^2 - 6x + (a - 5) = 0$.",
+            "$D = 0$: $(-6)^2 - 4(a - 5) = 0 \\to 36 = 4(a - 5) \\to a - 5 = 9 \\to a = 14$."
+          ],
+          "answer": "$14$"
+        },
+        {
+          "ref": "Practice 3",
+          "stem": "The graph of $x^2 - 6x + y^2 + 8y = 0$ is a circle. Find its radius.",
+          "steps": [
+            "Complete the square: $(x - 3)^2 - 9 + (y + 4)^2 - 16 = 0$.",
+            "$(x - 3)^2 + (y + 4)^2 = 25 \\to r = 5$."
+          ],
+          "answer": "$5$"
+        },
+        {
+          "ref": "Practice 4",
+          "stem": "For $3x^2 + 12x + 7 = 0$, what is the sum of the solutions?",
+          "steps": [
+            "Vieta’s: $\\text{sum} = -\\frac{b}{a} = -\\frac{12}{3} = -4$."
+          ],
+          "answer": "$-4$"
+        },
+        {
+          "ref": "Practice 5 (build from a table)",
+          "stem": "A quadratic $f$ has $f(-1) = 10$, $f(0) = 14$, $f(1) = 20$. Find $f(x) = ax^2 + bx + c$.",
+          "steps": [
+            "$f(0) = 14 \\to c = 14$.",
+            "$f(1) = 20 \\to a + b + 14 = 20 \\to a + b = 6$.",
+            "$f(-1) = 10 \\to a - b + 14 = 10 \\to a - b = -4$.",
+            "Add: $2a = 2 \\to a = 1$, so $b = 5$.",
+            "$f(x) = x^2 + 5x + 14$. (This mirrors M2 Q5.)"
+          ],
+          "answer": "$f(x) = x^2 + 5x + 14$"
+        }
+      ]
+    }
+  ]
+}

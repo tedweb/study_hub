@@ -1,0 +1,255 @@
+---
+subject: "psat-prep"
+testSlug: "practice-test-1"
+title: "PSAT Practice Test #1 — Personalized Study Plan"
+subtitle: "Built from the 35 missed questions on PSAT 1 · aimed at pushing overall score above 80%"
+---
+
+import Callout from '../../../components/Callout.astro';
+
+<Callout variant="info">
+  <p><b>Bottom line:</b> Reading &amp; Writing is already strong — small habit fixes can lift it further. Math (especially Module 2 at 45%) is where the score gains live. Focus study time roughly <b>70% Math / 30% R&amp;W</b>.</p>
+  <p><b>Never leave a question blank.</b> Four Math questions were omitted (a guaranteed loss on the PSAT, which has no wrong-answer penalty). Fixing just that habit is worth points on the next test.</p>
+</Callout>
+
+## Where the errors are clustered
+
+<table class="data-table">
+  <thead>
+    <tr>
+      <th>Section</th>
+      <th>Module 1</th>
+      <th>Module 2</th>
+      <th>Total missed</th>
+      <th>Priority</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Math</td>
+      <td>8 / 22</td>
+      <td>12 / 22</td>
+      <td><b>20</b></td>
+      <td><span class="tag t-hi">High</span></td>
+    </tr>
+    <tr>
+      <td>Reading &amp; Writing</td>
+      <td>7 / 27</td>
+      <td>8 / 28</td>
+      <td><b>15</b></td>
+      <td><span class="tag t-med">Medium</span></td>
+    </tr>
+  </tbody>
+</table>
+
+## Math — what to work on, in priority order
+
+<div class="block">
+  <h4>1. Quadratics — the single biggest weak spot <span class="tag t-hi">Highest priority</span></h4>
+  <p class="items">Missed: M1 Q14 · M2 Q5, Q13, Q15, Q16, Q19, Q20, Q22 (8 questions)</p>
+  <p>Almost half of Math errors involve a quadratic in some form. Every sub-skill here appeared: reading a quadratic off a table, discriminant conditions, factoring form, sum/product of roots (Vieta's), completing the square for circles, vertex form.</p>
+  <ul>
+    <li><b>Master the discriminant:</b> $b^2 - 4ac \lt 0 \to$ no real solutions, $= 0 \to$ one solution, $\gt 0 \to$ two solutions. Two of the missed grid-ins hinged on this.</li>
+    <li><b>Complete the square on sight</b> — including in circle equations of the form $x^2 + x + y^2 + y = k$ (Q20). Practice until it's automatic.</li>
+    <li><b>Vieta's formulas:</b> for $ax^2 + bx + c = 0$, sum of roots $= -b/a$, product $= c/a$. This unlocks Q19 quickly.</li>
+    <li><b>Vertex form $\leftrightarrow$ standard form:</b> know how to move between $y = a(x - h)^2 + k$ and $y = ax^2 + bx + c$, and what each parameter tells you.</li>
+    <li><b>Building a quadratic from a table of values:</b> plug three points into $y = ax^2 + bx + c$ and solve the system (Q5).</li>
+  </ul>
+  <div class="res">
+    <span class="rlbl">Resources:</span>
+    <a href="/subjects/psat-prep/guides/quadratics/">Study guide →</a>
+    <a class="ws" href="/subjects/psat-prep/worksheets/quadratics/">Practice worksheet →</a>
+  </div>
+</div>
+
+<div class="block">
+  <h4>2. Exponential functions &amp; growth models <span class="tag t-hi">High</span></h4>
+  <p class="items">Missed: M1 Q14, Q19 · M2 Q10 (3 questions)</p>
+  <ul>
+    <li>Understand the standard form $P(t) = P_0 \cdot r^t$ and be able to translate between growth per period and per unit time (Q10 uses $r = 1.0446$ per year — asks for % per period).</li>
+    <li>Distinguish arithmetic vs. geometric sequences: "each term is 4 times the preceding" $\to$ geometric, so $w_n = 9 \cdot 4^{n-1}$.</li>
+    <li>Doubling problems: if quantity doubles every $k$ time units, model is $P \cdot 2^{t/k}$.</li>
+  </ul>
+  <div class="res">
+    <span class="rlbl">Resources:</span>
+    <a href="/subjects/psat-prep/guides/exponentials/">Study guide →</a>
+    <a class="ws" href="/subjects/psat-prep/worksheets/exponentials/">Practice worksheet →</a>
+  </div>
+</div>
+
+<div class="block">
+  <h4>3. Linear equations &amp; systems — "no solution" / translations <span class="tag t-med">Medium</span></h4>
+  <p class="items">Missed: M1 Q6, Q9, Q18, Q22 · M2 Q4, Q11 (6 questions)</p>
+  <ul>
+    <li><b>No solution</b> = same slope, different $y$-intercept (parallel lines). Q18 &amp; Q11 both test this. Rewrite each equation into $y = mx + b$ form and compare.</li>
+    <li><b>Translating a line down $k$ units:</b> subtract $k$ from the $y$ side, i.e. $y$ becomes $y + k$ in the equation. Then set $y = 0$ to find the new $x$-intercept (Q22 M1).</li>
+    <li>Simple algebra like $4x - 4 = 112$ (Q9) was missed — likely a rushed step. Slow down and re-read what's being asked ($x - 1$, not $x$).</li>
+    <li><b>Read grid-in prompts twice.</b> Q6 asks for a valid combination given constraints, not just any $x$ — get every question's ask nailed before solving.</li>
+  </ul>
+  <div class="res">
+    <span class="rlbl">Resources:</span>
+    <a href="/subjects/psat-prep/guides/linear/">Study guide →</a>
+    <a class="ws" href="/subjects/psat-prep/worksheets/linear/">Practice worksheet →</a>
+  </div>
+</div>
+
+<div class="block">
+  <h4>4. Function evaluation &amp; rational/asymptotic behavior <span class="tag t-med">Medium</span></h4>
+  <p class="items">Missed: M2 Q6, Q18 (2 questions)</p>
+  <ul>
+    <li>For $f(x)$ with fractional/rational forms, substitute carefully and isolate the variable step-by-step.</li>
+    <li>Recognize graphs of rational functions: vertical asymptote $\to$ denominator zero; horizontal asymptote $\to$ ratio of leading coefficients.</li>
+  </ul>
+  <div class="res">
+    <span class="rlbl">Resources:</span>
+    <a href="/subjects/psat-prep/guides/functions/">Study guide →</a>
+    <a class="ws" href="/subjects/psat-prep/worksheets/functions/">Practice worksheet →</a>
+  </div>
+</div>
+
+<div class="block">
+  <h4>5. Exponent rules &amp; percent change <span class="tag t-low">Refresh</span></h4>
+  <p class="items">Missed: M1 Q16 (exponents), Q17 (percent)</p>
+  <ul>
+    <li>Fractional exponents: $x^{1/n} = \sqrt[n]{x}$; $x^{a/b} = (x^a)^{1/b}$. Rewrite radicals as fractional exponents to combine cleanly.</li>
+    <li>A 7% increase means multiplying by $1.07$ (not $0.07$ or $107$). This is a one-line fix but it cost a point.</li>
+  </ul>
+  <div class="res">
+    <span class="rlbl">Resources:</span>
+    <a href="/subjects/psat-prep/guides/percent-exponents/">Study guide →</a>
+    <a class="ws" href="/subjects/psat-prep/worksheets/percent-exponents/">Practice worksheet →</a>
+  </div>
+</div>
+
+## Reading &amp; Writing — targeted fixes
+
+<div class="block">
+  <h4>1. Transitions &amp; text-structure logic <span class="tag t-hi">Highest R&amp;W priority</span></h4>
+  <p class="items">Missed: M1 Q7, Q21 · M2 Q3, Q26 (4 questions)</p>
+  <ul>
+    <li>Before picking the transition, <b>write one word in the margin</b> describing the relationship between the two sentences: contrast, cause, example, addition, sequence. Then match to the choices.</li>
+    <li>"However / but / yet" signal contrast; "therefore / thus / as a result" signal cause; "for example / for instance" signal illustration; "moreover / furthermore" signal addition.</li>
+    <li>Beware of transitions that are grammatically fine but logically wrong for the paragraph — that's exactly how these were missed.</li>
+  </ul>
+</div>
+
+<div class="block">
+  <h4>2. Vocabulary in context <span class="tag t-med">Medium</span></h4>
+  <p class="items">Missed: M1 Q1 (hinder), Q3 (haphazard) — both in the first three questions of the test</p>
+  <ul>
+    <li><b>Predict before you peek.</b> Cover the choices, read the sentence, and put your own word in the blank. Then match.</li>
+    <li>Watch for "didn't ___" phrasing — the blank's meaning inverts. Q1 got missed likely because "aggravate" felt like a strong contrast word without checking meaning.</li>
+    <li>Build a running list of "context" words missed (hinder, haphazard so far) — review these before the next test.</li>
+  </ul>
+</div>
+
+<div class="block">
+  <h4>3. Grammar &amp; punctuation (Rules-of-thumb section) <span class="tag t-med">Medium</span></h4>
+  <p class="items">Missed: M2 Q19, Q21, Q22 (3 questions)</p>
+  <ul>
+    <li><b>Semicolon = period-lite:</b> both sides must be independent clauses. Comma alone between two independent clauses = comma splice.</li>
+    <li>Subject-verb agreement across long prepositional phrases: strip the middle to see the real subject.</li>
+    <li>Verb tense should be consistent with the surrounding paragraph's timeframe unless a clear signal shifts it.</li>
+  </ul>
+</div>
+
+<div class="block">
+  <h4>4. Inference / main idea / purpose <span class="tag t-med">Medium</span></h4>
+  <p class="items">Missed: M1 Q12, Q18 · M2 Q1, Q16, Q22 (5 questions)</p>
+  <ul>
+    <li>The correct answer is <b>always supportable from the text alone</b>. If a choice requires outside knowledge or one extra assumption, it's wrong — even if it sounds true.</li>
+    <li>Eliminate choices that are <b>too extreme</b> (always, never, first, only) or <b>too narrow</b> (mention one detail but miss the main point).</li>
+  </ul>
+</div>
+
+<div class="block">
+  <h4>5. Data / graph interpretation <span class="tag t-low">Refresh</span></h4>
+  <p class="items">Missed: M1 Q11 · M2 Q12 (2 questions)</p>
+  <ul>
+    <li>Read axis labels and units first. Then locate the exact data point the question refers to before looking at the choices.</li>
+    <li>The correct choice must be <b>both accurate and relevant to the claim</b> — sometimes a choice is factually right but doesn't support the specific argument.</li>
+  </ul>
+</div>
+
+## Test-taking habits to change
+
+<div class="strat">
+  <div>
+    <h4>Never omit</h4>
+    <ul>
+      <li>4 Math questions were left blank — all in Module 2, likely due to time pressure.</li>
+      <li>PSAT has no wrong-answer penalty. Always eliminate what you can and pick.</li>
+      <li>In your last 30 seconds per module, fill every remaining bubble — even random.</li>
+    </ul>
+  </div>
+  <div>
+    <h4>Pacing target</h4>
+    <ul>
+      <li>Math: ~1:35 per question. Skip anything that takes &gt;2:30 and return if time permits.</li>
+      <li>R&amp;W: ~1:10 per question — the section is finishable if you don't over-invest in one hard item.</li>
+      <li>Flag &amp; return: use the review screen aggressively.</li>
+    </ul>
+  </div>
+  <div>
+    <h4>Read the ask, twice</h4>
+    <ul>
+      <li>Several misses (M1 Q9 asked for $x - 1$, not $x$) came from answering a related-but-wrong question.</li>
+      <li>Underline what the question actually wants before solving.</li>
+    </ul>
+  </div>
+  <div>
+    <h4>Show work on grid-ins</h4>
+    <ul>
+      <li>Grid-in error rate is high (6 of the 20 Math misses were grid-ins, including all 4 omissions).</li>
+      <li>Set up equations on scratch paper — mental math accumulates errors on multi-step problems.</li>
+    </ul>
+  </div>
+</div>
+
+## Suggested 4-week schedule
+
+<p class="sub">Assumes ~5 hours/week. Adjust volume to fit — the sequencing matters more than the hours.</p>
+
+<div class="week">
+  <h4>Week 1 — Quadratics deep dive (Math)</h4>
+  <ul>
+    <li>Review discriminant, Vieta's formulas, completing the square, and vertex form. Khan Academy "Quadratic functions &amp; equations" unit.</li>
+    <li>Redo M2 Q5, Q13, Q15, Q16, Q19, Q20, Q22 from scratch — write out full solutions, don't just look at answers.</li>
+    <li>Do one timed set of 15 mixed quadratic problems.</li>
+  </ul>
+</div>
+
+<div class="week">
+  <h4>Week 2 — Linear systems, exponentials, and function rules (Math)</h4>
+  <ul>
+    <li>Drill "no-solution" and "infinite-solution" conditions for linear systems.</li>
+    <li>Practice translating growth rates in $P(t) = P_0 \cdot r^t$ between different time bases.</li>
+    <li>Redo M1 Q6, Q9, Q14, Q16, Q17, Q18, Q19, Q22 and M2 Q4, Q6, Q10, Q11.</li>
+    <li>End of week: full timed Math module from an official College Board PSAT/SAT practice test.</li>
+  </ul>
+</div>
+
+<div class="week">
+  <h4>Week 3 — R&amp;W transitions, vocab, grammar</h4>
+  <ul>
+    <li>Do 20 transition-question drills. Force yourself to name the relationship before reading choices.</li>
+    <li>Build a personal vocab list from missed items; review daily (5 min).</li>
+    <li>Review semicolons, comma splices, subject-verb agreement.</li>
+    <li>Redo all 15 R&amp;W misses, articulating why each correct answer wins <em>and</em> why each distractor fails.</li>
+  </ul>
+</div>
+
+<div class="week">
+  <h4>Week 4 — Full practice test + weakness sweep</h4>
+  <ul>
+    <li>Take a full-length official practice test under timed conditions, in one sitting.</li>
+    <li>Score, then repeat this same diagnostic process: cluster misses by topic, target the top two clusters.</li>
+    <li>Confirm no omissions and pacing targets were hit.</li>
+  </ul>
+</div>
+
+## Expected impact
+
+<Callout variant="info">
+  <p>Nailing the <b>quadratics cluster alone</b> is worth ~8 points on the raw Math score. Adding <b>no omissions</b> and <b>tighter transitions</b> in R&amp;W realistically pushes the overall from 65% into the low 80s on the next practice test — before touching any new material.</p>
+</Callout>

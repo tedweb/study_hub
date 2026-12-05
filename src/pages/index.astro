@@ -1,0 +1,87 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config/site';
+
+const subjects = (await getCollection('subjects')).sort(
+  (a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title)
+);
+
+const [guides, worksheets, quizzes, tests] = await Promise.all([
+  getCollection('guides'),
+  getCollection('worksheets'),
+  getCollection('quizzes'),
+  getCollection('tests'),
+]);
+
+const categories = Array.from(new Set(subjects.map((s) => s.data.category)));
+
+function countSummary(subjectId: string): string {
+  const gCount = guides.filter((g) => g.data.subject === subjectId).length;
+  const wCount = worksheets.filter((w) => w.data.subject === subjectId).length;
+  const qCount = quizzes.filter((q) => q.data.subject === subjectId).length;
+  const tCount = tests.filter((t) => t.data.subject === subjectId).length;
+
+  const parts: string[] = [];
+  if (tCount > 0) parts.push(`${tCount} practice ${tCount === 1 ? 'test' : 'tests'}`);
+  if (qCount > 0) parts.push(`${qCount} interactive ${qCount === 1 ? 'quiz' : 'quizzes'}`);
+  if (gCount > 0) parts.push(`${gCount} study ${gCount === 1 ? 'guide' : 'guides'}`);
+  if (wCount > 0) parts.push(`${wCount} ${wCount === 1 ? 'worksheet' : 'worksheets'}`);
+  return parts.join(' · ') || 'Ready for study materials';
+}
+---
+
+<BaseLayout title={SITE.title} description={SITE.description}>
+  <header class="hub-header">
+    <h1>{SITE.title}</h1>
+    <p class="sub">{SITE.tagline}</p>
+  </header>
+
+  {categories.length > 1 && (
+    <div class="filter-bar" role="group" aria-label="Filter subjects by category">
+      <button type="button" class="filter-chip active" data-category="all">
+        All Subjects
+      </button>
+      {categories.map((cat) => (
+        <button type="button" class="filter-chip" data-category={cat}>
+          {cat}
+        </button>
+      ))}
+    </div>
+  )}
+
+  <div class="grid" id="subjects-grid">
+    {subjects.map((subject) => (
+      <a
+        class="tile"
+        href={`/subjects/${subject.id}/`}
+        data-category={subject.data.category}
+        style={`--tile-accent: ${subject.data.accentColor};`}
+      >
+        <div class="tile-meta">
+          <span class="badge">{subject.data.badge}</span>
+          <span class="tile-cat">{subject.data.category}</span>
+        </div>
+        <h3>{subject.data.title} →</h3>
+        <p>{subject.data.description}</p>
+        <div class="tile-counts">{countSummary(subject.id)}</div>
+      </a>
+    ))}
+  </div>
+</BaseLayout>
+
+<script>
+  const chips = Array.from(document.querySelectorAll<HTMLButtonElement>('.filter-chip'));
+  const tiles = Array.from(document.querySelectorAll<HTMLAnchorElement>('#subjects-grid .tile'));
+
+  chips.forEach((chip) => {
+    chip.addEventListener('click', () => {
+      const selected = chip.dataset.category ?? 'all';
+      chips.forEach((c) => c.classList.toggle('active', c === chip));
+      tiles.forEach((tile) => {
+        const show = selected === 'all' || tile.dataset.category === selected;
+        tile.style.display = show ? '' : 'none';
+      });
+    });
+  });
+</script>

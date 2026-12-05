@@ -1,0 +1,81 @@
+---
+subject: "psat-prep"
+title: "Linear Equations & Systems"
+subtitle: "No-solution (parallel) condition · translating lines · reading the actual question"
+priority: 3
+fixes: "M1 Q6, Q9, Q18, Q22 · M2 Q4, Q11."
+relatedWorksheet: "linear"
+footer: "PSAT 1 · Math study guide"
+videos:
+  - source: "Khan Academy"
+    title: "Slope-intercept form"
+    subtitle: "Rewriting any line as $y = mx + b$"
+    url: "https://www.youtube.com/results?search_query=khan+academy+slope+intercept+form"
+  - source: "YouTube search"
+    title: "Systems with no / infinite solutions"
+    subtitle: "Parallel-line condition — fixes M1 Q18 and M2 Q11"
+    url: "https://www.youtube.com/results?search_query=system+of+equations+no+solution+infinite+solutions"
+  - source: "Organic Chemistry Tutor"
+    title: "Solving linear systems"
+    subtitle: "Substitution & elimination worked examples"
+    url: "https://www.youtube.com/results?search_query=organic+chemistry+tutor+solving+systems+of+linear+equations"
+  - source: "YouTube search"
+    title: "Translating a line up/down"
+    subtitle: "Why \"down $k$\" means $y \\to y + k$ — the M1 Q22 fix"
+    url: "https://www.youtube.com/results?search_query=translating+lines+graph+transformations"
+  - source: "SAT/PSAT prep"
+    title: "SAT/PSAT linear-equation drills"
+    subtitle: "Timed strategy for typical linear questions"
+    url: "https://www.youtube.com/results?search_query=SAT+PSAT+linear+equations+practice+questions"
+  - source: "YouTube search"
+    title: "Finding x- and y-intercepts"
+    subtitle: "Set the other variable to 0 — solves M2 Q4"
+    url: "https://www.youtube.com/results?search_query=finding+x+intercept+and+y+intercept"
+---
+
+import ConceptBlock from '../../../components/ConceptBlock.astro';
+import WorkedExample from '../../../components/WorkedExample.astro';
+import Callout from '../../../components/Callout.astro';
+
+## Core concepts
+
+<ConceptBlock title="Slope-intercept form" formula="$y = mx + b$">
+  <ul>
+    <li>$m$ is the slope; $b$ is the $y$-intercept.</li>
+    <li>Rewrite every line into this form before comparing two lines.</li>
+  </ul>
+</ConceptBlock>
+
+<ConceptBlock title="When does a system have no / one / infinite solutions?">
+  <ul>
+    <li><b>No solution</b> $\to$ same slope, different intercept (parallel lines).</li>
+    <li><b>Infinitely many</b> $\to$ same slope AND same intercept (the same line).</li>
+    <li><b>Exactly one</b> $\to$ different slopes.</li>
+    <li>So "no solution" questions are really "make the slopes equal" questions.</li>
+  </ul>
+</ConceptBlock>
+
+<ConceptBlock title="Translating a line">
+  <ul>
+    <li>Down $k$ units: replace $y$ with $(y + k)$, i.e. subtract $k$ from the whole right side of $y = \dots$</li>
+    <li>Shortcut in standard form $Ax + By = C$: shifting down $k$ changes $C$ by $-Bk$.</li>
+    <li>To find an $x$-intercept, set $y = 0$ and solve for $x$.</li>
+  </ul>
+</ConceptBlock>
+
+<ConceptBlock title="Slope from two points" formula="$m = \frac{y_2 - y_1}{x_2 - x_1}$">
+  <ul>
+    <li>Plug the two given points in carefully — keep the order consistent top and bottom.</li>
+  </ul>
+</ConceptBlock>
+
+<WorkedExample title="Worked example — translate then find the x-intercept">
+  <div class="step"><b>Problem.</b> The graph of $9x - 10y = 19$ is translated down 4 units. Find the $x$-coordinate of the $x$-intercept.</div>
+  <div class="step">Down 4 units: $y \to y + 4$, so $9x - 10(y + 4) = 19$.</div>
+  <div class="step">Expand: $9x - 10y - 40 = 19 \to 9x - 10y = 59$.</div>
+  <div class="step">$x$-intercept: set $y = 0 \to 9x = 59 \to x = \frac{59}{9} \approx 6.556$.</div>
+</WorkedExample>
+
+<Callout variant="trap" label="Watch out:">
+  Translating <b>down</b> $k$ means $y$ becomes $(y + k)$, which <i>raises</i> the constant on the other side. Getting the sign backwards (using $y - k$) is exactly how M1 Q22 was missed. Also: M1 Q9 asked for $x - 1$, not $x$ — read the ask.
+</Callout>

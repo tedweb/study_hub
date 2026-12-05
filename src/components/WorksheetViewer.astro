@@ -1,0 +1,87 @@
+---
+import { renderMath } from '../utils/math';
+
+interface ProblemOption {
+  label: string;
+  text: string;
+}
+
+interface Problem {
+  ref: string;
+  original?: boolean;
+  stem: string;
+  options?: ProblemOption[];
+  steps: string[];
+  answer: string;
+}
+
+interface WorksheetSection {
+  heading: string;
+  variant?: 'missed' | 'practice';
+  problems: Problem[];
+}
+
+interface Props {
+  sections: WorksheetSection[];
+}
+
+const { sections } = Astro.props;
+---
+
+<div class="ws-toolbar">
+  <button type="button" class="btn-secondary" id="toggle-all-solutions" data-expanded="false">
+    Expand all solutions
+  </button>
+</div>
+
+{sections.map((section) => (
+  <section>
+    <h2>{section.heading}</h2>
+    {section.problems.map((p) => {
+      const isOrig = p.original || section.variant === 'missed';
+      return (
+        <div class={isOrig ? 'q orig' : 'q'}>
+          <div class="qref">{p.ref}</div>
+          <div class="stem" set:html={renderMath(p.stem)} />
+          {p.options && p.options.length > 0 && (
+            <ul class="opts">
+              {p.options.map((opt) => (
+                <li>
+                  <span class="optltr">{opt.label}.</span>
+                  <span set:html={renderMath(opt.text)} />
+                </li>
+              ))}
+            </ul>
+          )}
+          <details class="ws-sol">
+            <summary>Show solution</summary>
+            <div class="soln">
+              {p.steps.map((step) => (
+                <div class="step" set:html={renderMath(step)} />
+              ))}
+              <div class="ans">
+                Answer: <span set:html={renderMath(p.answer)} />
+              </div>
+            </div>
+          </details>
+        </div>
+      );
+    })}
+  </section>
+))}
+
+<script>
+  const toggleBtn = document.getElementById('toggle-all-solutions');
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', () => {
+      const detailsList = Array.from(document.querySelectorAll<HTMLDetailsElement>('details.ws-sol'));
+      const currentlyExpanded = toggleBtn.dataset.expanded === 'true';
+      const nextState = !currentlyExpanded;
+      detailsList.forEach((d) => {
+        d.open = nextState;
+      });
+      toggleBtn.dataset.expanded = String(nextState);
+      toggleBtn.textContent = nextState ? 'Collapse all solutions' : 'Expand all solutions';
+    });
+  }
+</script>

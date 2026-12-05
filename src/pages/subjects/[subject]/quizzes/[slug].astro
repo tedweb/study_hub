@@ -1,0 +1,69 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import InteractiveQuiz from '../../../../components/InteractiveQuiz.astro';
+import { SITE } from '../../../../config/site';
+import { getEntrySlug } from '../../../../utils/math';
+
+export async function getStaticPaths() {
+  const [subjects, quizzes] = await Promise.all([
+    getCollection('subjects'),
+    getCollection('quizzes'),
+  ]);
+  const subjectMap = new Map(subjects.map((s) => [s.id, s]));
+
+  return quizzes.map((quiz) => {
+    const subject = subjectMap.get(quiz.data.subject);
+    if (!subject) {
+      throw new Error(`Unknown subject "${quiz.data.subject}" in quiz "${quiz.id}"`);
+    }
+    return {
+      params: {
+        subject: subject.id,
+        slug: getEntrySlug(quiz.id),
+      },
+      props: { subject, quiz },
+    };
+  });
+}
+
+const { subject, quiz } = Astro.props;
+const subjectId = subject.id;
+---
+
+<BaseLayout
+  title={`${quiz.data.title} — ${subject.data.title}`}
+  description={quiz.data.subtitle}
+  accentColor={subject.data.accentColor}
+  maxWidth="wide"
+  breadcrumbs={[
+    { label: SITE.title, href: '/' },
+    { label: subject.data.title, href: `/subjects/${subjectId}/` },
+    { label: quiz.data.title },
+  ]}
+  hero={{
+    title: quiz.data.title,
+    subtitle: quiz.data.subtitle,
+  }}
+>
+  <div slot="sticky" class="scorebar">
+    <div class="scoreinner">
+      <strong id="score">0 answered • 0 correct</strong>
+      <div class="progress">
+        <div id="fill" />
+      </div>
+      <button type="button" class="reset" id="reset-quiz">Reset</button>
+    </div>
+  </div>
+
+  {quiz.data.intro && (
+    <section class="quiz-intro">
+      <strong>Study mode:</strong> {quiz.data.intro}
+    </section>
+  )}
+
+  <InteractiveQuiz
+    questions={quiz.data.questions}
+    shuffleByDefault={quiz.data.shuffleByDefault}
+  />
+</BaseLayout>

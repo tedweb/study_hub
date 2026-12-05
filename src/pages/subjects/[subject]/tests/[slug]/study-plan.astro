@@ -1,0 +1,109 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../../../../layouts/BaseLayout.astro';
+import ScoreCards from '../../../../../components/ScoreCards.astro';
+import { SITE } from '../../../../../config/site';
+import { getEntrySlug } from '../../../../../utils/math';
+
+export async function getStaticPaths() {
+  const [subjects, tests, studyPlans] = await Promise.all([
+    getCollection('subjects'),
+    getCollection('tests'),
+    getCollection('studyPlans'),
+  ]);
+
+  const subjectMap = new Map(subjects.map((s) => [s.id, s]));
+
+  return tests
+    .filter((t) => Boolean(t.data.studyPlanSlug))
+    .map((test) => {
+      const subject = subjectMap.get(test.data.subject);
+      if (!subject) {
+        throw new Error(`Unknown subject "${test.data.subject}" in test "${test.id}"`);
+      }
+      const testSlug = getEntrySlug(test.id);
+      const plan = studyPlans.find(
+        (p) =>
+          p.data.subject === subject.id &&
+          getEntrySlug(p.id) === test.data.studyPlanSlug
+      );
+      if (!plan) {
+        throw new Error(
+          `Missing study plan "${test.data.studyPlanSlug}" for test "${test.id}"`
+        );
+      }
+      return {
+        params: {
+          subject: subject.id,
+          slug: testSlug,
+        },
+        props: { subject, test, plan },
+      };
+    });
+}
+
+const { subject, test, plan } = Astro.props;
+const { Content } = await render(plan);
+
+const subjectId = subject.id;
+const testSlug = getEntrySlug(test.id);
+const qs = test.data.questions;
+const totalCorrect = qs.filter((q) => q.status === 'correct').length;
+
+function pct(c: number, n: number): number {
+  return n > 0 ? Math.round((100 * c) / n) : 0;
+}
+
+const scoreCards = [
+  {
+    label: 'Current Overall',
+    correct: totalCorrect,
+    total: qs.length,
+    color: subject.data.accentColor,
+  },
+  ...test.data.sections.map((secName) => {
+    const secQs = qs.filter((q) => q.section === secName);
+    const secCorrect = secQs.filter((q) => q.status === 'correct').length;
+    const scorePct = pct(secCorrect, secQs.length);
+    return {
+      label: secName,
+      correct: secCorrect,
+      total: secQs.length,
+      note:
+        scorePct >= 70
+          ? `${secCorrect} of ${secQs.length} · solid, needs polish`
+          : `${secCorrect} of ${secQs.length} · top priority`,
+      color:
+        scorePct >= 70
+          ? 'var(--good)'
+          : scorePct < 60
+            ? 'var(--bad)'
+            : subject.data.accentColor,
+    };
+  }),
+];
+---
+
+<BaseLayout
+  title={`${plan.data.title} — ${subject.data.title}`}
+  description={plan.data.subtitle}
+  accentColor={subject.data.accentColor}
+  breadcrumbs={[
+    { label: SITE.title, href: '/' },
+    { label: subject.data.title, href: `/subjects/${subjectId}/` },
+    { label: test.data.title, href: `/subjects/${subjectId}/tests/${testSlug}/` },
+    { label: 'Study Plan' },
+  ]}
+>
+  <div class="nav">
+    <a href={`/subjects/${subjectId}/`}>← {subject.data.title}</a>
+    <a href={`/subjects/${subjectId}/tests/${testSlug}/summary/`}>Summary Report →</a>
+  </div>
+
+  <h1>{plan.data.title}</h1>
+  <p class="sub">{plan.data.subtitle}</p>
+
+  <ScoreCards items={scoreCards} />
+
+  <Content />
+</BaseLayout>

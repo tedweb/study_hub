@@ -1,0 +1,333 @@
+{
+  "subject": "ap-precalculus",
+  "title": "AP Precalculus Test Review",
+  "subtitle": "Sections 1.1–1.6 • Clean interactive version. Answer highlights and boxes removed.",
+  "intro": "Each question has been rebuilt from the review set. Select A–D and submit before the explanation unlocks. Graphs are clean question-only reproductions.",
+  "shuffleByDefault": true,
+  "questions": [
+    {
+      "id": "q1",
+      "table": {
+        "rows": [
+          { "header": "$x$", "cells": ["$5$", "$6$", "$7$", "$8$", "$9$", "$10$"] },
+          { "header": "$f(x)$", "cells": ["$-17$", "$-27$", "$-39$", "$-53$", "$-69$", "$-87$"] }
+        ]
+      },
+      "prompt": "The table gives values for the function $f$ at selected values of $x$. Which of the following conclusions with reason is consistent with the values in the table?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The graph of $f$ is concave up because the average rate of change over consecutive equal-length intervals is increasing."
+        },
+        {
+          "label": "B",
+          "text": "The graph of $f$ is concave up because the average rate of change over consecutive equal-length intervals is decreasing."
+        },
+        {
+          "label": "C",
+          "text": "The graph of $f$ is concave down because the average rate of change over consecutive equal-length intervals is increasing."
+        },
+        {
+          "label": "D",
+          "text": "The graph of $f$ is concave down because the average rate of change over consecutive equal-length intervals is decreasing."
+        }
+      ],
+      "answer": "D",
+      "explanation": "The first differences are $-10, -12, -14, -16, -18$. Because the input intervals all have length $1$, these are also the average rates of change. They are decreasing, so the slopes become more negative as $x$ increases. Decreasing slopes mean the graph is concave down. The correct answer is the choice stating the graph is concave down because the average rate of change is decreasing."
+    },
+    {
+      "id": "q2",
+      "image": "/images/quizzes/ap-precalculus/unit-1-review/q2.png",
+      "imageAlt": "Clean graph for question 2",
+      "prompt": "The graph of the function $f$ is shown. What is the average rate of change of $f$ on the interval $-3 \\le x \\le 3$, if it exists?",
+      "options": [
+        { "label": "A", "text": "$-1$" },
+        { "label": "B", "text": "$0$" },
+        { "label": "C", "text": "$1$" },
+        { "label": "D", "text": "Undefined" }
+      ],
+      "answer": "B",
+      "explanation": "Average rate of change is the slope of the secant line: $\\frac{f(3)-f(-3)}{3-(-3)}$. The graph gives $f(-3) = 3$ and $f(3) = 3$, so the numerator is $0$. The average rate of change is $0$."
+    },
+    {
+      "id": "q3",
+      "image": "/images/quizzes/ap-precalculus/unit-1-review/q3.png",
+      "imageAlt": "Clean graph for question 3",
+      "noShuffle": true,
+      "prompt": "A student starts to drive to school from home in a straight line and quickly realizes they forgot their backpack. The student stops the car and then drives back to their starting position at home. Which graph could model the velocity $v$, in miles per hour, of the car as a function of time $t$, in hours? (Assume driving away from home involves positive velocity.)",
+      "options": [
+        { "label": "A", "text": "Graph A" },
+        { "label": "B", "text": "Graph B" },
+        { "label": "C", "text": "Graph C" },
+        { "label": "D", "text": "Graph D" }
+      ],
+      "answer": "A",
+      "explanation": "The student initially drives away from home, so velocity is positive. The student stops, so velocity reaches $0$. Then the student drives back toward home, so velocity is negative, and finally stops again at home. Graph A shows positive $\\to 0 \\to$ negative $\\to 0$."
+    },
+    {
+      "id": "q4",
+      "image": "/images/quizzes/ap-precalculus/unit-1-review/q4.png",
+      "imageAlt": "Clean graph for question 4",
+      "prompt": "The graph of a polynomial function $y = p(x)$ is shown. Which of the following expressions could define $p(x)$?",
+      "options": [
+        { "label": "A", "text": "$(x - 3)(x + 2)$" },
+        { "label": "B", "text": "$(x + 3)(x - 2)$" },
+        { "label": "C", "text": "$(x - 3)^2(x + 2)^2$" },
+        { "label": "D", "text": "$(x + 3)^2(x - 2)^2$" }
+      ],
+      "answer": "D",
+      "explanation": "The graph touches and turns at $x = -3$ and $x = 2$ rather than crossing the $x$-axis. Both zeros therefore have even multiplicity. The matching factors are $(x + 3)^2$ and $(x - 2)^2$."
+    },
+    {
+      "id": "q5",
+      "image": "/images/quizzes/ap-precalculus/unit-1-review/q5.png",
+      "imageAlt": "Clean graph for question 5",
+      "prompt": "The graph of a function models the percentage of charge $C$ in a phone battery over a period of time $t$, in hours. Based on the graph, which collection of statements about the function and scenario is accurate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The function is sometimes decreasing and sometimes increasing. As time increases, the charge of the battery is sometimes decreasing and sometimes increasing."
+        },
+        {
+          "label": "B",
+          "text": "The function is sometimes decreasing and sometimes increasing. As time increases, the charge of the battery is always decreasing. The charge is decreasing at different rates at different times."
+        },
+        {
+          "label": "C",
+          "text": "The function is always decreasing. As time increases, the charge of the battery is always decreasing. The charge is decreasing at the same rate at all times."
+        },
+        {
+          "label": "D",
+          "text": "The function is always decreasing. As time increases, the charge of the battery is always decreasing. The charge is decreasing at different rates at different times."
+        }
+      ],
+      "answer": "D",
+      "explanation": "The graph falls the entire time, so the function is always decreasing. But its steepness changes, so the battery is not losing charge at one constant rate. It is decreasing at different rates at different times."
+    },
+    {
+      "id": "q6",
+      "prompt": "The polynomial function $P$ is given by $P(x) = (x - 3)(x - 2)(x + 1)$, and the domain of $P$ is $-5 \\le x \\le 5$. Which of the following is true about the graph of $P$?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The graph of $P$ intersects the $x$-axis at three points, has four local extrema, and has no global extrema."
+        },
+        {
+          "label": "B",
+          "text": "The graph of $P$ intersects the $x$-axis at three points, has two local extrema that are not also global extrema, and has two global extrema."
+        },
+        {
+          "label": "C",
+          "text": "The graph of $P$ intersects the $x$-axis at three points, has no local extrema that are also global extrema, and has two global extrema."
+        },
+        {
+          "label": "D",
+          "text": "The graph of $P$ intersects the $x$-axis at three points, has two local extrema that are not also global extrema, and has no global extrema."
+        }
+      ],
+      "answer": "B",
+      "explanation": "The zeros are $x = -1, 2,$ and $3$. A cubic with three distinct real zeros has two local extrema between consecutive zeros. Because the domain is the closed interval $[-5, 5]$, absolute extrema exist; here they occur at the endpoints, while the two interior turning points are local but not global."
+    },
+    {
+      "id": "q7",
+      "prompt": "A linear function $P$ is used to model the price, in dollars, of used cars as a function of their age $t$, in years. It is known that $P(4) = 7300$ and $P(7) = 5500$. Based on this model, which of the following is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "For each year that a car ages, its price decreases by approximately 25%."
+        },
+        {
+          "label": "B",
+          "text": "For each year that a car ages, its price decreases by approximately 75%."
+        },
+        {
+          "label": "C",
+          "text": "For each year that a car ages, its price decreases by approximately \\$600."
+        },
+        {
+          "label": "D",
+          "text": "For each year that a car ages, its price decreases by approximately \\$1800."
+        }
+      ],
+      "answer": "C",
+      "explanation": "For a linear model, compute the constant slope: $\\frac{5500 - 7300}{7 - 4} = \\frac{-1800}{3} = -600$ dollars per year. So the price decreases by about \\$600 each year."
+    },
+    {
+      "id": "q8",
+      "prompt": "Which of the following functions has the end behaviors $\\lim_{x\\to -\\infty} p(x) = -\\infty$ and $\\lim_{x\\to \\infty} p(x) = \\infty$?",
+      "options": [
+        { "label": "A", "text": "$p(x) = (x - 10)(x + 2)(x + 3)$" },
+        { "label": "B", "text": "$p(x) = (x - 10)(x + 2)(x + 3)(x + 4)$" },
+        { "label": "C", "text": "$p(x) = (10 - x)(x + 2)(x + 3)$" },
+        { "label": "D", "text": "$p(x) = (10 - x)(x + 2)(x + 3)(x + 4)$" }
+      ],
+      "answer": "A",
+      "explanation": "Left down / right up is the end behavior of an odd-degree polynomial with positive leading coefficient. The matching option is the degree-3 product $(x - 10)(x + 2)(x + 3)$, whose leading term is $x^3$."
+    },
+    {
+      "id": "q9",
+      "image": "/images/quizzes/ap-precalculus/unit-1-review/q9.png",
+      "imageAlt": "Clean graph for question 9",
+      "prompt": "The graph of the function $f$ is shown. On which of the following intervals is the graph of $f$ increasing?",
+      "options": [
+        { "label": "A", "text": "$(-\\infty, -2)$" },
+        { "label": "B", "text": "$(-\\infty, -4) \\cup (0, \\infty)$" },
+        { "label": "C", "text": "$(-2, \\infty)$" },
+        { "label": "D", "text": "$(-4, 0)$" }
+      ],
+      "answer": "B",
+      "explanation": "Reading left to right, the graph rises until the relative maximum near $x = -4$, falls until the relative minimum near $x = 0$, and then rises again. Thus $f$ is increasing on $(-\\infty, -4)$ and $(0, \\infty)$."
+    },
+    {
+      "id": "q10",
+      "prompt": "The function $f$ is given by $f(x) = x^3 + x$. Which statement is true and supports the claim that $f$ is an odd function and not an even function?",
+      "options": [
+        { "label": "A", "text": "$f(0) = -f(0)$" },
+        { "label": "B", "text": "$-f(3) = f(3)$" },
+        { "label": "C", "text": "$f(-3) = f(3)$" },
+        { "label": "D", "text": "$f(-3) = -f(3)$" }
+      ],
+      "answer": "D",
+      "explanation": "$f(-x) = -x^3 - x = -(x^3 + x) = -f(x)$, which is exactly the definition of an odd function. Therefore $f(-3) = -f(3)$."
+    },
+    {
+      "id": "q11",
+      "prompt": "A new special attraction opened at a museum. The museum management tracked the number of people who visited the attraction each day and created a function model $M$ for the number of people for each day $d$ after the attraction opened. Each day they also calculated the rate of change of the number of people visiting the attraction. They created a function model $R$ for the rate of change, in people per day, for each day $d$ after the attraction opened. The function $R$ is given by $R(d) = \\frac{1}{200}(-d^4 + 35d^3 - 411d^2 + 1845d - 2686.5)$. At which of the following values of $d$ does the graph of $y = M(d)$ have a point of inflection?",
+      "options": [
+        { "label": "A", "text": "$8.627$ only" },
+        { "label": "B", "text": "$3.894$ and $13.728$ only" },
+        { "label": "C", "text": "$5.911$ and $11.590$" },
+        { "label": "D", "text": "$3.894$, $8.627$, and $13.728$" }
+      ],
+      "answer": "D",
+      "explanation": "$R$ is the rate of change of $M$, so $R = M'$. Points of inflection of $M$ occur where $M'$ changes from increasing to decreasing or vice versa—that is, at local extrema of $R$. The listed extrema occur at about $d = 3.894, 8.627,$ and $13.728$, so all three values are points of inflection of $M$."
+    },
+    {
+      "id": "q12",
+      "prompt": "The polynomial function is given by $p(x) = (x - 3)^7(x + 2)^5(x^2 + ax + 9)$, where $a$ is an integer. For $p$, which statement is true about the multiplicity of the zero $x = 3$?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The multiplicity must be $7$, because the exponent on the factor $(x - 3)$ is $7$."
+        },
+        {
+          "label": "B",
+          "text": "The multiplicity can be $8$, because the exponent on $(x - 3)$ is $7$, and $x = 3$ is a zero of $(x^2 + 0x + 9)$ with multiplicity $1$."
+        },
+        {
+          "label": "C",
+          "text": "The multiplicity can be $9$, because the exponent on $(x - 3)$ is $7$, and $x = 3$ is a zero of $(x^2 + 6x + 9)$ with multiplicity $2$."
+        },
+        {
+          "label": "D",
+          "text": "The multiplicity can be $9$, because the exponent on $(x - 3)$ is $7$, and $x = 3$ is a zero of $(x^2 - 6x + 9)$ with multiplicity $2$."
+        }
+      ],
+      "answer": "D",
+      "explanation": "The first factor contributes multiplicity $7$. If $a = -6$, then $x^2 - 6x + 9 = (x - 3)^2$, which adds multiplicity $2$ for a total multiplicity of $9$."
+    },
+    {
+      "id": "q13",
+      "image": "/images/quizzes/ap-precalculus/unit-1-review/q13.png",
+      "imageAlt": "Clean graph for question 13",
+      "prompt": "The graph of the function $f$ is shown. Over which of the following intervals is $f$ increasing?",
+      "options": [
+        { "label": "A", "text": "$[-6, -4]$ and $[2, 5]$" },
+        { "label": "B", "text": "$[-6, 0]$ and $[2, 5]$" },
+        { "label": "C", "text": "$(-4, 2)$" },
+        { "label": "D", "text": "$(0, 2)$" }
+      ],
+      "answer": "A",
+      "explanation": "The graph rises from $x = -6$ to $-4$, is constant from $-4$ to $0$, decreases from $0$ to $2$, and rises again from $2$ to $5$. So $f$ is increasing on $[-6, -4]$ and $[2, 5]$."
+    },
+    {
+      "id": "q14",
+      "prompt": "The polynomial function $p$ is given by $p(x) = x^3 - 10x^2 - 4$. Which of the following describes the behavior of $p$ as the input values decrease without bound?",
+      "options": [
+        { "label": "A", "text": "The output values decrease without bound." },
+        { "label": "B", "text": "The output values increase without bound." },
+        { "label": "C", "text": "The output values sometimes increase without bound and sometimes decrease without bound." },
+        { "label": "D", "text": "The output values get closer to $-4$." }
+      ],
+      "answer": "A",
+      "explanation": "The leading term $x^3$ controls end behavior. As $x \\to -\\infty$, $x^3 \\to -\\infty$, so $p(x)$ decreases without bound."
+    },
+    {
+      "id": "q15",
+      "prompt": "The polynomial function $f$ is given by $f(x) = ax^b$, where $a$ is an integer and $b$ is a positive integer. It is known that $\\lim_{x\\to -\\infty} f(x) = -\\infty$ and $\\lim_{x\\to \\infty} f(x) = -\\infty$. Which statement must be true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The value of $a$ must be positive, because as $x$ increases without bound or decreases without bound, the end behaviors of $f$ are the same."
+        },
+        {
+          "label": "B",
+          "text": "The value of $a$ must be negative, because as $x$ increases without bound or decreases without bound, the end behaviors of $f$ are different."
+        },
+        {
+          "label": "C",
+          "text": "The value of $b$ must be even, because as $x$ increases without bound or decreases without bound, the end behaviors of $f$ are the same."
+        },
+        {
+          "label": "D",
+          "text": "The value of $b$ must be odd, because as $x$ increases without bound or decreases without bound, the end behaviors of $f$ are different."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Both ends go in the same direction, so the exponent $b$ must be even. Since both ends go downward, $a$ is negative as well, but the statement that must be true among the choices is the one saying $b$ must be even because the end behaviors are the same."
+    },
+    {
+      "id": "q16",
+      "image": "/images/quizzes/ap-precalculus/unit-1-review/q16.png",
+      "imageAlt": "Clean graph for question 16",
+      "noShuffle": true,
+      "prompt": "The average rate of change of the function $g$ on the interval $(-1, 3)$ is negative. Which of the following could be the graph of $g$?",
+      "options": [
+        { "label": "A", "text": "Graph A" },
+        { "label": "B", "text": "Graph B" },
+        { "label": "C", "text": "Graph C" },
+        { "label": "D", "text": "Graph D" }
+      ],
+      "answer": "D",
+      "explanation": "A negative average rate of change means $\\frac{g(3) - g(-1)}{3 - (-1)} < 0$. The denominator is positive, so we need $g(3) < g(-1)$. In Graph D, the $y$-value at $x = 3$ is lower than at $x = -1$, so the secant slope is negative."
+    },
+    {
+      "id": "q17",
+      "image": "/images/quizzes/ap-precalculus/unit-1-review/q17.png",
+      "imageAlt": "Clean graph for question 17",
+      "prompt": "The graph of the function $f$ and a point labeled A on the graph are shown. Which statement about the graph of $f$ at point A is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "At point A, the rate of change of $f$ is negative, and the graph of $f$ is concave down."
+        },
+        {
+          "label": "B",
+          "text": "At point A, the rate of change of $f$ is negative, and the graph of $f$ is concave up."
+        },
+        {
+          "label": "C",
+          "text": "At point A, the rate of change of $f$ is positive, and the graph of $f$ is concave down."
+        },
+        {
+          "label": "D",
+          "text": "At point A, the rate of change of $f$ is positive, and the graph of $f$ is concave up."
+        }
+      ],
+      "answer": "C",
+      "explanation": "At A the curve is rising, so the instantaneous rate of change is positive. The slope is becoming less positive as the graph approaches a local maximum, so the graph is concave down. The correct choice is the one describing a positive rate of change and a concave-down graph."
+    },
+    {
+      "id": "q18",
+      "prompt": "The function $h$ is given by $h(x) = -x^4 + x^3 + 202x^2$. Which of the following statements is true?",
+      "options": [
+        { "label": "A", "text": "$h$ has a global minimum between $x = -4$ and $x = 0$." },
+        { "label": "B", "text": "$h$ has a global maximum between $x = -4$ and $x = 0$." },
+        { "label": "C", "text": "$h$ has a global minimum between $x = 0$ and $x = 5$." },
+        { "label": "D", "text": "$h$ has a global maximum between $x = 0$ and $x = 5$." }
+      ],
+      "answer": "D",
+      "explanation": "The leading term is $-x^4$, so $h(x) \\to -\\infty$ as $x \\to \\pm\\infty$. Therefore $h$ has a global maximum, not a global minimum. The larger peak occurs for a critical point between $x = 0$ and $x = 5$, so $h$ has a global maximum on that interval."
+    }
+  ]
+}

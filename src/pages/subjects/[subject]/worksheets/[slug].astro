@@ -1,0 +1,65 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import WorksheetViewer from '../../../../components/WorksheetViewer.astro';
+import { SITE } from '../../../../config/site';
+import { getEntrySlug } from '../../../../utils/math';
+
+export async function getStaticPaths() {
+  const [subjects, worksheets] = await Promise.all([
+    getCollection('subjects'),
+    getCollection('worksheets'),
+  ]);
+  const subjectMap = new Map(subjects.map((s) => [s.id, s]));
+
+  return worksheets.map((worksheet) => {
+    const subject = subjectMap.get(worksheet.data.subject);
+    if (!subject) {
+      throw new Error(`Unknown subject "${worksheet.data.subject}" in worksheet "${worksheet.id}"`);
+    }
+    return {
+      params: {
+        subject: subject.id,
+        slug: getEntrySlug(worksheet.id),
+      },
+      props: { subject, worksheet },
+    };
+  });
+}
+
+const { subject, worksheet } = Astro.props;
+const subjectId = subject.id;
+const guideSlug = worksheet.data.relatedGuide;
+---
+
+<BaseLayout
+  title={`${subject.data.title} — ${worksheet.data.title} Worksheet`}
+  description={worksheet.data.subtitle ?? `${worksheet.data.title} practice worksheet`}
+  accentColor={subject.data.accentColor}
+  maxWidth="narrow"
+  breadcrumbs={[
+    { label: SITE.title, href: '/' },
+    { label: subject.data.title, href: `/subjects/${subjectId}/` },
+    { label: `${worksheet.data.title} Worksheet` },
+  ]}
+>
+  <div class="nav">
+    <a href={`/subjects/${subjectId}/`}>← {subject.data.title}</a>
+    {guideSlug && (
+      <a href={`/subjects/${subjectId}/guides/${guideSlug}/`}>
+        ← Study guide: {worksheet.data.title}
+      </a>
+    )}
+  </div>
+
+  <span class="pill">{worksheet.data.pill ?? 'Worksheet · solutions included'}</span>
+  <h1>{worksheet.data.title} — Practice Worksheet</h1>
+  <p class="sub">
+    {worksheet.data.subtitle ??
+      'Try each problem first, then click Show solution. To print an answer key, expand all solutions before printing.'}
+  </p>
+
+  <WorksheetViewer sections={worksheet.data.sections} />
+
+  {worksheet.data.footer && <footer class="page-footer">{worksheet.data.footer}</footer>}
+</BaseLayout>

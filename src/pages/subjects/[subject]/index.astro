@@ -1,0 +1,196 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ScoreCards from '../../../components/ScoreCards.astro';
+import { SITE } from '../../../config/site';
+import { getEntrySlug } from '../../../utils/math';
+
+export async function getStaticPaths() {
+  const subjects = await getCollection('subjects');
+  return subjects.map((subject) => ({
+    params: { subject: subject.id },
+    props: { subject },
+  }));
+}
+
+const { subject } = Astro.props;
+const subjectId = subject.id;
+
+const [allGuides, allWorksheets, allQuizzes, allTests] = await Promise.all([
+  getCollection('guides'),
+  getCollection('worksheets'),
+  getCollection('quizzes'),
+  getCollection('tests'),
+]);
+
+const guides = allGuides
+  .filter((g) => g.data.subject === subjectId)
+  .sort((a, b) => (a.data.priority ?? 999) - (b.data.priority ?? 999) || a.data.title.localeCompare(b.data.title));
+
+const worksheets = allWorksheets.filter((w) => w.data.subject === subjectId);
+const pairedWorksheetSlugs = new Set(
+  guides.map((g) => g.data.relatedWorksheet).filter((s): s is string => Boolean(s))
+);
+const standaloneWorksheets = worksheets.filter(
+  (w) => !pairedWorksheetSlugs.has(getEntrySlug(w.id))
+);
+
+const quizzes = allQuizzes.filter((q) => q.data.subject === subjectId);
+const tests = allTests.filter((t) => t.data.subject === subjectId);
+
+function buildTestScoreCards(test: (typeof tests)[number]) {
+  const qs = test.data.questions;
+  const totalCorrect = qs.filter((q) => q.status === 'correct').length;
+  const cards = [
+    {
+      label: 'Overall',
+      correct: totalCorrect,
+      total: qs.length,
+      color: subject.data.accentColor,
+    },
+  ];
+
+  test.data.sections.forEach((secName) => {
+    const secQs = qs.filter((q) => q.section === secName);
+    const secCorrect = secQs.filter((q) => q.status === 'correct').length;
+    const pct = secQs.length > 0 ? Math.round((100 * secCorrect) / secQs.length) : 0;
+    cards.push({
+      label: secName,
+      correct: secCorrect,
+      total: secQs.length,
+      color: pct >= 70 ? 'var(--good)' : pct < 60 ? 'var(--bad)' : subject.data.accentColor,
+    });
+  });
+  return cards;
+}
+---
+
+<BaseLayout
+  title={`${subject.data.title} — ${SITE.title}`}
+  description={subject.data.description}
+  accentColor={subject.data.accentColor}
+  breadcrumbs={[
+    { label: SITE.title, href: '/' },
+    { label: subject.data.title },
+  ]}
+>
+  <header>
+    <span class="pill">{subject.data.badge} · {subject.data.category}</span>
+    <h1>{subject.data.title}</h1>
+    <p class="sub">{subject.data.description}</p>
+  </header>
+
+  {tests.map((test) => {
+    const testSlug = getEntrySlug(test.id);
+    const wrongCount = test.data.questions.filter((q) => q.status !== 'correct').length;
+    return (
+      <section class="exam-event">
+        <div class="exam-event-header">
+          <h2>
+            <a href={`/subjects/${subjectId}/tests/${testSlug}/`} style="color:inherit;text-decoration:none;">
+              {test.data.title}
+            </a>
+          </h2>
+          <div class="exam-event-subheader">
+            {test.data.date}
+            <br />
+            {test.data.questions.length} questions · {test.data.sections.join(' + ')}
+          </div>
+        </div>
+
+        <ScoreCards items={buildTestScoreCards(test)} />
+
+        <div class="grid three">
+          {test.data.rawHtmlPath && (
+            <a class="tile raw" href={test.data.rawHtmlPath}>
+              <span class="badge">Raw source</span>
+              <h3>Original Test HTML →</h3>
+              <p>The full source of {test.data.title}, including every question, choice, and answer key.</p>
+            </a>
+          )}
+          <a class="tile" href={`/subjects/${subjectId}/tests/${testSlug}/summary/`}>
+            <span class="badge">Results overview</span>
+            <h3>Summary Report →</h3>
+            <p>Full dashboard: section and module scores, all {wrongCount} missed questions, and rationales.</p>
+          </a>
+          {test.data.studyPlanSlug && (
+            <a class="tile" href={`/subjects/${subjectId}/tests/${testSlug}/study-plan/`}>
+              <span class="badge">Your path moving forward</span>
+              <h3>Study Plan →</h3>
+              <p>Personalized study plan built from the misses, with prioritized topics and weekly schedule.</p>
+            </a>
+          )}
+        </div>
+      </section>
+    );
+  })}
+
+  {quizzes.length > 0 && (
+    <section>
+      <h2>Interactive Quizzes</h2>
+      <div class="grid">
+        {quizzes.map((quiz) => {
+          const slug = getEntrySlug(quiz.id);
+          return (
+            <a class="tile" href={`/subjects/${subjectId}/quizzes/${slug}/`}>
+              <span class="badge">Interactive quiz</span>
+              <h3>{quiz.data.title} →</h3>
+              <p>{quiz.data.subtitle} ({quiz.data.questions.length} questions)</p>
+            </a>
+          );
+        })}
+      </div>
+    </section>
+  )}
+
+  {guides.length > 0 && (
+    <section>
+      <h2>Topic Study Guides &amp; Practice Worksheets</h2>
+      <div class="grid three">
+        {guides.map((guide) => {
+          const guideSlug = getEntrySlug(guide.id);
+          const wsSlug = guide.data.relatedWorksheet;
+          const ws = wsSlug
+            ? worksheets.find((w) => getEntrySlug(w.id) === wsSlug)
+            : undefined;
+          return (
+            <div class="gtile">
+              <span class="badge">
+                {guide.data.priority ? `Priority ${guide.data.priority}` : 'Study guide'}
+              </span>
+              <h3>
+                <a href={`/subjects/${subjectId}/guides/${guideSlug}/`}>
+                  {guide.data.title} →
+                </a>
+              </h3>
+              <p>{guide.data.subtitle}</p>
+              {ws && (
+                <a class="ws" href={`/subjects/${subjectId}/worksheets/${wsSlug}/`}>
+                  Practice worksheet →
+                </a>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </section>
+  )}
+
+  {standaloneWorksheets.length > 0 && (
+    <section>
+      <h2>Practice Worksheets</h2>
+      <div class="grid">
+        {standaloneWorksheets.map((ws) => {
+          const slug = getEntrySlug(ws.id);
+          return (
+            <a class="tile" href={`/subjects/${subjectId}/worksheets/${slug}/`}>
+              <span class="badge">Worksheet</span>
+              <h3>{ws.data.title} →</h3>
+              <p>{ws.data.subtitle ?? 'Practice problems with step-by-step solutions.'}</p>
+            </a>
+          );
+        })}
+      </div>
+    </section>
+  )}
+</BaseLayout>

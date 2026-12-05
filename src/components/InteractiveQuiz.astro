@@ -1,0 +1,298 @@
+---
+import { renderMath } from '../utils/math';
+
+interface QuizOption {
+  label: string;
+  text: string;
+}
+
+interface QuizTable {
+  headers?: string[];
+  rows: Array<{
+    header?: string;
+    cells: string[];
+  }>;
+}
+
+interface QuizQuestion {
+  id: string;
+  prompt: string;
+  image?: string;
+  imageAlt?: string;
+  table?: QuizTable;
+  noShuffle?: boolean;
+  options: QuizOption[];
+  answer: string;
+  explanation: string;
+}
+
+interface Props {
+  questions: QuizQuestion[];
+  shuffleByDefault?: boolean;
+}
+
+const { questions, shuffleByDefault = true } = Astro.props;
+---
+
+<div id="quiz-root" data-shuffle-default={shuffleByDefault ? '1' : '0'}>
+  {questions.map((q, index) => (
+    <section
+      class="quiz-card"
+      id={q.id}
+      data-answer={q.answer}
+      data-no-shuffle={q.noShuffle ? '1' : undefined}
+    >
+      <div class="qhead">
+        <h2>Question {index + 1}</h2>
+        <span class="status" />
+      </div>
+
+      {q.image && (
+        <div class="visual">
+          <img src={q.image} alt={q.imageAlt ?? `Visual for question ${index + 1}`} />
+        </div>
+      )}
+
+      {q.table && (
+        <table class="quiz-data">
+          {q.table.headers && q.table.headers.length > 0 && (
+            <thead>
+              <tr>
+                {q.table.headers.map((h) => (
+                  <th set:html={renderMath(h)} />
+                ))}
+              </tr>
+            </thead>
+          )}
+          <tbody>
+            {q.table.rows.map((row) => (
+              <tr>
+                {row.header !== undefined && <th set:html={renderMath(row.header)} />}
+                {row.cells.map((cell) => (
+                  <td set:html={renderMath(cell)} />
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )}
+
+      <p class="prompt" set:html={renderMath(q.prompt)} />
+
+      <div class="quiz-opts">
+        {q.options.map((opt) => (
+          <label class="opt">
+            <input type="radio" name={q.id} value={opt.label} />
+            <span class="letter">{opt.label}</span>
+            <span set:html={renderMath(opt.text)} />
+          </label>
+        ))}
+      </div>
+
+      <button type="button" class="check" disabled>Check answer</button>
+      <div class="feedback" hidden />
+      <details class="solution locked">
+        <summary>🔒 Explanation locked until you answer</summary>
+        <div class="solutionbody">
+          <h3>Why</h3>
+          <p set:html={renderMath(q.explanation)} />
+        </div>
+      </details>
+    </section>
+  ))}
+</div>
+
+<script>
+  const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
+
+  function shuffleArray<T>(arr: T[]): T[] {
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }
+
+  function shuffleCardOptions(card: HTMLElement, shuffleEnabled: boolean) {
+    if (!shuffleEnabled || card.dataset.noShuffle === '1') return;
+    const optsContainer = card.querySelector('.quiz-opts');
+    if (!optsContainer) return;
+
+    const options = Array.from(optsContainer.querySelectorAll<HTMLElement>('.opt'));
+    const currentAnswer = card.dataset.answer ?? '';
+    const correctOption = options.find((opt) => {
+      const input = opt.querySelector<HTMLInputElement>('input[type="radio"]');
+      return input?.value === currentAnswer;
+    });
+
+    shuffleArray(options);
+
+    options.forEach((opt, i) => {
+      const newLetter = LETTERS[i] ?? String(i + 1);
+      const input = opt.querySelector<HTMLInputElement>('input[type="radio"]');
+      const letterEl = opt.querySelector<HTMLElement>('.letter');
+      if (input) input.value = newLetter;
+      if (letterEl) letterEl.textContent = newLetter;
+      optsContainer.appendChild(opt);
+    });
+
+    if (correctOption) {
+      const newInput = correctOption.querySelector<HTMLInputElement>('input[type="radio"]');
+      if (newInput) card.dataset.answer = newInput.value;
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const root = document.getElementById('quiz-root');
+    if (!root) return;
+
+    const shuffleEnabled = root.dataset.shuffleDefault !== '0';
+    const cards = Array.from(root.querySelectorAll<HTMLElement>('.quiz-card'));
+    const scoreEl = document.getElementById('score');
+    const fillEl = document.getElementById('fill');
+    const resetBtn = document.getElementById('reset-quiz');
+
+    let answered = 0;
+    let correct = 0;
+
+    function updateScore() {
+      if (scoreEl) {
+        scoreEl.textContent = `${answered} answered • ${correct} correct`;
+      }
+      if (fillEl) {
+        const pct = cards.length > 0 ? (answered / cards.length) * 100 : 0;
+        fillEl.style.width = `${pct}%`;
+      }
+    }
+
+    cards.forEach((card) => {
+      shuffleCardOptions(card, shuffleEnabled);
+
+      const radios = Array.from(card.querySelectorAll<HTMLInputElement>('input[type="radio"]'));
+      const button = card.querySelector<HTMLButtonElement>('.check');
+      const feedback = card.querySelector<HTMLElement>('.feedback');
+      const solution = card.querySelector<HTMLDetailsElement>('.solution');
+      const status = card.querySelector<HTMLElement>('.status');
+
+      if (!button || !feedback || !solution || !status) return;
+
+      radios.forEach((radio) => {
+        radio.addEventListener('change', () => {
+          if (!card.dataset.done) {
+            button.disabled = false;
+          }
+        });
+      });
+
+      solution.addEventListener('toggle', () => {
+        if (solution.classList.contains('locked') && solution.open) {
+          solution.open = false;
+        }
+      });
+
+      button.addEventListener('click', () => {
+        if (card.dataset.done) return;
+
+        const selected = card.querySelector<HTMLInputElement>('input[type="radio"]:checked');
+        if (!selected) return;
+
+        const expectedAnswer = card.dataset.answer ?? '';
+        const isCorrect = selected.value === expectedAnswer;
+
+        card.dataset.done = '1';
+        answered += 1;
+        if (isCorrect) correct += 1;
+
+        radios.forEach((radio) => {
+          radio.disabled = true;
+        });
+
+        button.disabled = true;
+        button.textContent = 'Answer submitted';
+
+        const selectedOption = selected.closest('.opt');
+        const correctInput = card.querySelector<HTMLInputElement>(
+          `input[value="${CSS.escape(expectedAnswer)}"]`
+        );
+        const correctOption = correctInput ? correctInput.closest('.opt') : null;
+
+        if (isCorrect) {
+          selectedOption?.classList.add('correct-choice');
+        } else {
+          selectedOption?.classList.add('incorrect-choice');
+          correctOption?.classList.add('correct-choice');
+        }
+
+        feedback.hidden = false;
+        feedback.className = `feedback ${isCorrect ? 'good' : 'bad'}`;
+        feedback.textContent = isCorrect
+          ? `✓ Correct — ${expectedAnswer}`
+          : `✗ You chose ${selected.value}. Correct answer: ${expectedAnswer}.`;
+
+        status.textContent = isCorrect ? 'Correct' : 'Review';
+        status.style.color = isCorrect ? 'var(--good)' : 'var(--bad)';
+
+        solution.classList.remove('locked');
+        const summary = solution.querySelector('summary');
+        if (summary) summary.textContent = 'View detailed explanation';
+        solution.open = false;
+
+        updateScore();
+      });
+    });
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        answered = 0;
+        correct = 0;
+
+        cards.forEach((card) => {
+          delete card.dataset.done;
+
+          card.querySelectorAll<HTMLInputElement>('input[type="radio"]').forEach((radio) => {
+            radio.checked = false;
+            radio.disabled = false;
+          });
+
+          card.querySelectorAll('.opt').forEach((option) => {
+            option.classList.remove('correct-choice', 'incorrect-choice');
+          });
+
+          shuffleCardOptions(card, shuffleEnabled);
+
+          const button = card.querySelector<HTMLButtonElement>('.check');
+          if (button) {
+            button.disabled = true;
+            button.textContent = 'Check answer';
+          }
+
+          const feedback = card.querySelector<HTMLElement>('.feedback');
+          if (feedback) {
+            feedback.hidden = true;
+            feedback.className = 'feedback';
+            feedback.textContent = '';
+          }
+
+          const solution = card.querySelector<HTMLDetailsElement>('.solution');
+          if (solution) {
+            solution.open = false;
+            solution.classList.add('locked');
+            const summary = solution.querySelector('summary');
+            if (summary) summary.textContent = '🔒 Explanation locked until you answer';
+          }
+
+          const status = card.querySelector<HTMLElement>('.status');
+          if (status) {
+            status.textContent = '';
+            status.style.color = '';
+          }
+        });
+
+        updateScore();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
+    updateScore();
+  });
+</script>

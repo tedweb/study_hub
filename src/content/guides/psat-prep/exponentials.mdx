@@ -1,0 +1,80 @@
+---
+subject: "psat-prep"
+title: "Exponential Functions & Growth"
+subtitle: "P(t) = P₀·rᵗ · geometric sequences · doubling · changing the time base"
+priority: 2
+fixes: "M1 Q14 (doubling), M1 Q19 (geometric sequence), M2 Q10 (rate per period)."
+relatedWorksheet: "exponentials"
+footer: "PSAT 1 · Math study guide"
+videos:
+  - source: "Khan Academy"
+    title: "Exponential growth & decay"
+    subtitle: "Building $P(t) = P_0 \\cdot r^t$ from a word problem"
+    url: "https://www.youtube.com/results?search_query=khan+academy+exponential+growth+and+decay"
+  - source: "Organic Chemistry Tutor"
+    title: "Exponential functions"
+    subtitle: "Clear worked examples of growth-rate problems"
+    url: "https://www.youtube.com/results?search_query=organic+chemistry+tutor+exponential+functions"
+  - source: "YouTube search"
+    title: "Doubling & half-life problems"
+    subtitle: "Using $2^{t/k}$ when doubling every $k$ units"
+    url: "https://www.youtube.com/results?search_query=doubling+time+exponential+function"
+  - source: "YouTube search"
+    title: "Geometric sequence $n^{\\text{th}}$ term"
+    subtitle: "$a_n = a_1 \\cdot r^{n-1}$ — fixes M1 Q19"
+    url: "https://www.youtube.com/results?search_query=geometric+sequence+nth+term+formula"
+  - source: "SAT/PSAT prep"
+    title: "Rate per period on the SAT"
+    subtitle: "Changing the time base (yearly $\\to$ 18 months)"
+    url: "https://www.youtube.com/results?search_query=SAT+exponential+growth+rate+per+period"
+  - source: "YouTube search"
+    title: "Compound growth & % per period"
+    subtitle: "The exact trap that cost M2 Q10"
+    url: "https://www.youtube.com/results?search_query=compound+interest+percent+per+period"
+---
+
+import ConceptBlock from '../../../components/ConceptBlock.astro';
+import WorkedExample from '../../../components/WorkedExample.astro';
+import Callout from '../../../components/Callout.astro';
+
+## Core concepts
+
+<ConceptBlock title="The exponential model" formula="$P(t) = P_0 \cdot r^t$">
+  <ul>
+    <li><b>$P_0$</b> is the starting amount; <b>$r$</b> is the growth factor per one unit of $t$.</li>
+    <li>Growth of $p\%$ per period $\to r = 1 + p/100$. Decay of $p\% \to r = 1 - p/100$.</li>
+    <li>$r = 2$ means doubling each period; $r = \tfrac{1}{2}$ means halving.</li>
+  </ul>
+</ConceptBlock>
+
+<ConceptBlock title="Doubling / halving every k units" formula="$P(t) = P_0 \cdot 2^{t/k}$">
+  <ul>
+    <li>If it doubles every $k$ time units, the exponent is $t/k$, not $t$.</li>
+    <li>Example: doubles every 3 hours, after 15 hours $\to 2^{15/3} = 2^5 = 32\times$.</li>
+  </ul>
+</ConceptBlock>
+
+<ConceptBlock title="Geometric sequences" formula="$a_n = a_1 \cdot r^{n-1}$">
+  <ul>
+    <li>"Each term is $R$ times the one before" $\to$ geometric with ratio $r = R$.</li>
+    <li>The exponent is $(n - 1)$ because the first term uses $r^0 = 1$.</li>
+  </ul>
+</ConceptBlock>
+
+<ConceptBlock title="Changing the time base">
+  <ul>
+    <li>To convert a per-year rate to per-18-months, raise the yearly factor to the $1.5$ power.</li>
+    <li>Per-period factor $= r^{\text{period length in years}}$; then percent change $= (\text{factor} - 1) \times 100$.</li>
+  </ul>
+</ConceptBlock>
+
+<WorkedExample title="Worked example — rate per period">
+  <div class="step"><b>Problem.</b> $P(t) = 290 \cdot (1.0446)^t$ models population $t$ years after 2005. It increases by $n\%$ every 18 months. Find $n$.</div>
+  <div class="step">18 months $= 1.5$ years, so the growth factor over one period is $(1.0446)^{1.5}$.</div>
+  <div class="step">$(1.0446)^{1.5} \approx 1.0676$.</div>
+  <div class="step">That’s about a $6.76\%$ increase $\to n \approx 6.8$ (this is the M2 Q10 answer).</div>
+</WorkedExample>
+
+<Callout variant="trap" label="Watch out:">
+  Don’t read $r$ directly as the answer. $r = 1.0446$ is the <b>yearly</b> factor; the question asks per 18 months, so you must raise it to the $1.5$ power first. Reading "4.46%" straight off is the trap that cost the point.
+</Callout>

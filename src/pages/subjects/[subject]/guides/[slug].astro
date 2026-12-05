@@ -1,0 +1,89 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import Callout from '../../../../components/Callout.astro';
+import VideoList from '../../../../components/VideoList.astro';
+import { SITE } from '../../../../config/site';
+import { getEntrySlug } from '../../../../utils/math';
+
+export async function getStaticPaths() {
+  const [subjects, guides] = await Promise.all([
+    getCollection('subjects'),
+    getCollection('guides'),
+  ]);
+  const subjectMap = new Map(subjects.map((s) => [s.id, s]));
+
+  return guides.map((guide) => {
+    const subject = subjectMap.get(guide.data.subject);
+    if (!subject) {
+      throw new Error(`Unknown subject "${guide.data.subject}" in guide "${guide.id}"`);
+    }
+    return {
+      params: {
+        subject: subject.id,
+        slug: getEntrySlug(guide.id),
+      },
+      props: { subject, guide },
+    };
+  });
+}
+
+const { subject, guide } = Astro.props;
+const { Content } = await render(guide);
+
+const subjectId = subject.id;
+const wsSlug = guide.data.relatedWorksheet;
+const pillText =
+  guide.data.pill ??
+  (guide.data.priority ? `Study guide · Priority ${guide.data.priority}` : 'Study guide');
+---
+
+<BaseLayout
+  title={`${subject.data.title} — ${guide.data.title} Guide`}
+  description={guide.data.subtitle}
+  accentColor={subject.data.accentColor}
+  maxWidth="narrow"
+  breadcrumbs={[
+    { label: SITE.title, href: '/' },
+    { label: subject.data.title, href: `/subjects/${subjectId}/` },
+    { label: guide.data.title },
+  ]}
+>
+  {wsSlug && (
+    <div class="nav">
+      <a href={`/subjects/${subjectId}/`}>← {subject.data.title}</a>
+      <a href={`/subjects/${subjectId}/worksheets/${wsSlug}/`}>
+        Worksheet: {guide.data.title} →
+      </a>
+    </div>
+  )}
+
+  <span class="pill">{pillText}</span>
+  <h1>{guide.data.title}</h1>
+  <p class="sub">{guide.data.subtitle}</p>
+
+  {guide.data.fixes && (
+    <Callout variant="info" label="Fixes these misses:">
+      {guide.data.fixes}
+    </Callout>
+  )}
+
+  <Content />
+
+  {guide.data.videos && guide.data.videos.length > 0 && (
+    <VideoList videos={guide.data.videos} />
+  )}
+
+  {wsSlug && (
+    <div class="callout" style="margin-top:20px">
+      Ready to practice?{' '}
+      <b>
+        <a href={`/subjects/${subjectId}/worksheets/${wsSlug}/`} style="color:var(--accent)">
+          Open the {guide.data.title} worksheet →
+        </a>
+      </b>
+    </div>
+  )}
+
+  {guide.data.footer && <footer class="page-footer">{guide.data.footer}</footer>}
+</BaseLayout>

@@ -1,0 +1,64 @@
+---
+subject: "psat-prep"
+title: "Percent Change & Exponent Rules"
+subtitle: "Multiplying by 1.07 for +7% · fractional exponents & radicals"
+priority: 5
+fixes: "M1 Q17 (percent), M1 Q16 (fractional exponents)."
+relatedWorksheet: "percent-exponents"
+footer: "PSAT 1 · Math study guide"
+videos:
+  - source: "Khan Academy"
+    title: "Percent increase as a multiplier"
+    subtitle: "Why $+7\\%$ means $\\times 1.07$ — fixes M1 Q17"
+    url: "https://www.youtube.com/results?search_query=khan+academy+percent+increase+multiplier"
+  - source: "Organic Chemistry Tutor"
+    title: "Exponent rules explained"
+    subtitle: "Product, quotient, power & negative exponents"
+    url: "https://www.youtube.com/results?search_query=organic+chemistry+tutor+exponent+rules"
+  - source: "Khan Academy"
+    title: "Fractional exponents & radicals"
+    subtitle: "$x^{a/b} = \\sqrt[b]{x^a}$ — fixes M1 Q16"
+    url: "https://www.youtube.com/results?search_query=khan+academy+fractional+exponents+radicals"
+  - source: "SAT/PSAT prep"
+    title: "Successive percent changes"
+    subtitle: "Why $+10\\%$ then $+20\\%$ is not $+30\\%$"
+    url: "https://www.youtube.com/results?search_query=SAT+successive+percent+change"
+---
+
+import ConceptBlock from '../../../components/ConceptBlock.astro';
+import WorkedExample from '../../../components/WorkedExample.astro';
+import Callout from '../../../components/Callout.astro';
+
+## Core concepts
+
+<ConceptBlock title="Percent change as a multiplier">
+  <ul>
+    <li>Increase by $p\% \to$ multiply by <b>$(1 + p/100)$</b>. A $7\%$ increase $\to \times 1.07$.</li>
+    <li>Decrease by $p\% \to$ multiply by $(1 - p/100)$. A $7\%$ decrease $\to \times 0.93$.</li>
+    <li>Successive changes multiply: $+10\%$ then $+20\% \to \times 1.10 \times 1.20 = \times 1.32$ (not $+30\%$).</li>
+  </ul>
+</ConceptBlock>
+
+<ConceptBlock title="Exponent rules">
+  <ul>
+    <li>$x^a \cdot x^b = x^{a+b} \quad\cdot\quad x^a / x^b = x^{a-b} \quad\cdot\quad (x^a)^b = x^{ab}$.</li>
+    <li>$(xy)^a = x^a y^a$.</li>
+  </ul>
+</ConceptBlock>
+
+<ConceptBlock title="Fractional exponents & radicals" formula="$x^{1/n} = \sqrt[n]{x}, \quad x^{a/b} = \sqrt[b]{x^a}$">
+  <ul>
+    <li>Rewrite radicals as fractional exponents to combine them cleanly.</li>
+    <li>$\sqrt[7]{x^9 y^9} = (x^9 y^9)^{1/7} = x^{9/7} y^{9/7}$.</li>
+  </ul>
+</ConceptBlock>
+
+<WorkedExample title="Worked example — a clean percent multiplier">
+  <div class="step"><b>Problem.</b> City A’s population rose $7\%$ from 2015 to 2016. If $2016 = k \times 2015$, what is $k$?</div>
+  <div class="step">A $7\%$ increase means multiply by $1 + 0.07 = 1.07$.</div>
+  <div class="step">So $k = 1.07$ (this is the M1 Q17 answer).</div>
+</WorkedExample>
+
+<Callout variant="trap" label="Watch out:">
+  "$+7\%$" is <b>$\times 1.07$</b>, not $\times 0.07$ and not $\times 1.7$. This is a one-line idea but it cost a point on M1 Q17. For exponents, rewrite every radical as a fractional power before combining — don’t guess.
+</Callout>

@@ -1,0 +1,34 @@
+---
+import { renderMath } from '../utils/math';
+
+interface VideoItem {
+  source: string;
+  title: string;
+  subtitle: string;
+  url: string;
+}
+
+interface Props {
+  videos: VideoItem[];
+}
+
+const { videos } = Astro.props;
+---
+
+{videos.length > 0 && (
+  <section>
+    <h2>Video lessons</h2>
+    <p class="sub">
+      Curated walkthroughs from trusted math channels — watch one or two before doing the worksheet.
+    </p>
+    <div class="vids">
+      {videos.map((v) => (
+        <a class="vid" href={v.url} target="_blank" rel="noopener">
+          <div class="vlbl">{v.source}</div>
+          <div class="vt" set:html={renderMath(v.title)} />
+          <div class="vs" set:html={renderMath(v.subtitle)} />
+        </a>
+      ))}
+    </div>
+  </section>
+)}

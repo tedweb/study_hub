@@ -1,0 +1,267 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../../../layouts/BaseLayout.astro';
+import ScoreCards from '../../../../../components/ScoreCards.astro';
+import { SITE } from '../../../../../config/site';
+import { getEntrySlug } from '../../../../../utils/math';
+
+export async function getStaticPaths() {
+  const [subjects, tests] = await Promise.all([
+    getCollection('subjects'),
+    getCollection('tests'),
+  ]);
+  const subjectMap = new Map(subjects.map((s) => [s.id, s]));
+
+  return tests.map((test) => {
+    const subject = subjectMap.get(test.data.subject);
+    if (!subject) {
+      throw new Error(`Unknown subject "${test.data.subject}" in test "${test.id}"`);
+    }
+    return {
+      params: {
+        subject: subject.id,
+        slug: getEntrySlug(test.id),
+      },
+      props: { subject, test },
+    };
+  });
+}
+
+const { subject, test } = Astro.props;
+const subjectId = subject.id;
+const testSlug = getEntrySlug(test.id);
+const qs = test.data.questions;
+const LETTERS = 'ABCDEFGH';
+
+function pct(c: number, n: number): number {
+  return n > 0 ? Math.round((100 * c) / n) : 0;
+}
+
+const overallCorrect = qs.filter((q) => q.status === 'correct').length;
+const wrong = qs.filter((q) => q.status !== 'correct');
+const omittedCount = qs.filter((q) => q.selected === '(omitted)').length;
+
+const sectionStats = test.data.sections.map((secName) => {
+  const items = qs.filter((q) => q.section === secName);
+  const correct = items.filter((q) => q.status === 'correct').length;
+  const modules = Array.from(new Set(items.map((q) => q.module)))
+    .sort((a, b) => a - b)
+    .map((m) => {
+      const mItems = items.filter((q) => q.module === m);
+      const mCorrect = mItems.filter((q) => q.status === 'correct').length;
+      return { module: m, correct: mCorrect, total: mItems.length };
+    });
+  return { name: secName, items, correct, total: items.length, modules };
+});
+
+const scoreCards = [
+  {
+    label: 'Overall',
+    correct: overallCorrect,
+    total: qs.length,
+    color: subject.data.accentColor,
+  },
+  ...sectionStats.map((s) => ({
+    label: s.name,
+    correct: s.correct,
+    total: s.total,
+    color:
+      pct(s.correct, s.total) >= 70
+        ? 'var(--good)'
+        : pct(s.correct, s.total) < 60
+          ? 'var(--bad)'
+          : subject.data.accentColor,
+  })),
+];
+
+const gridIns = qs.filter((q) => q.options.length === 0);
+const gridInsWrong = gridIns.filter((q) => q.status !== 'correct').length;
+const lowestSection = [...sectionStats].sort(
+  (a, b) => pct(a.correct, a.total) - pct(b.correct, b.total)
+)[0];
+const highestSection = [...sectionStats].sort(
+  (a, b) => pct(b.correct, b.total) - pct(a.correct, a.total)
+)[0];
+
+let runningIndex = 0;
+---
+
+<BaseLayout
+  title={`${test.data.title} — Results Overview`}
+  description={test.data.subtitle}
+  accentColor={subject.data.accentColor}
+  breadcrumbs={[
+    { label: SITE.title, href: '/' },
+    { label: subject.data.title, href: `/subjects/${subjectId}/` },
+    { label: test.data.title, href: `/subjects/${subjectId}/tests/${testSlug}/` },
+    { label: 'Summary Report' },
+  ]}
+>
+  <div class="nav">
+    <a href={`/subjects/${subjectId}/`}>← {subject.data.title}</a>
+    {test.data.studyPlanSlug && (
+      <a href={`/subjects/${subjectId}/tests/${testSlug}/study-plan/`}>Study Plan →</a>
+    )}
+  </div>
+
+  <h1>{test.data.title} — Results Overview</h1>
+  <p class="sub">
+    {test.data.sections.join(' + ')} · {qs.length} questions · {test.data.date}
+  </p>
+
+  <ScoreCards items={scoreCards} />
+
+  <h2>What stands out</h2>
+  <div class="callout">
+    {lowestSection && highestSection && lowestSection.name !== highestSection.name && (
+      <p>
+        <b>{lowestSection.name} is the priority.</b> {highestSection.name} sits at{' '}
+        {pct(highestSection.correct, highestSection.total)}% while {lowestSection.name} is at{' '}
+        {pct(lowestSection.correct, lowestSection.total)}% — the bigger opportunity is in{' '}
+        {lowestSection.name}.
+      </p>
+    )}
+    {omittedCount > 0 && (
+      <p>
+        <b>{omittedCount} questions were left blank.</b> When there is no wrong-answer penalty, every
+        omitted question is a free guess left on the table.
+      </p>
+    )}
+    {gridIns.length > 0 && (
+      <p>
+        <b>Grid-in (student-produced response) questions need extra focus:</b> {gridInsWrong} of{' '}
+        {gridIns.length} were missed — worth targeted practice on free-response computation questions.
+      </p>
+    )}
+  </div>
+
+  <h2>Section &amp; module breakdown</h2>
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Section</th>
+        <th>Module</th>
+        <th>Correct</th>
+        <th>Score</th>
+      </tr>
+    </thead>
+    <tbody>
+      {sectionStats.flatMap((sec) =>
+        sec.modules.map((mod) => (
+          <tr>
+            <td>{sec.name}</td>
+            <td>Module {mod.module}</td>
+            <td>
+              {mod.correct} / {mod.total}
+            </td>
+            <td>{pct(mod.correct, mod.total)}%</td>
+          </tr>
+        ))
+      )}
+    </tbody>
+  </table>
+
+  <h2>All {wrong.length} missed questions</h2>
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Section</th>
+        <th>Item</th>
+        <th>Your ans.</th>
+        <th>Correct</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      {wrong.map((q, i) => {
+        const isOmit = q.selected === '(omitted)';
+        return (
+          <tr>
+            <td>{i + 1}</td>
+            <td>{q.section}</td>
+            <td>
+              M{q.module} Q{q.qnum}
+            </td>
+            <td>{isOmit ? 'blank' : q.selected}</td>
+            <td>{q.correct}</td>
+            <td>
+              <span class={isOmit ? 'tag t-omit' : 'tag t-bad'}>
+                {isOmit ? 'omit' : 'wrong'}
+              </span>
+            </td>
+          </tr>
+        );
+      })}
+    </tbody>
+  </table>
+
+  <h2>Missed questions — detail &amp; rationale</h2>
+  {sectionStats.map((sec) => {
+    const sw = wrong.filter((q) => q.section === sec.name);
+    if (sw.length === 0) return null;
+    return (
+      <section>
+        <h3 style="margin:22px 0 4px">
+          {sec.name} ({sw.length} missed)
+        </h3>
+        {sw.map((q) => {
+          runningIndex += 1;
+          const isOmit = q.selected === '(omitted)';
+          const chosenLetter = LETTERS.includes(q.selected) ? q.selected : null;
+          return (
+            <div class={isOmit ? 'q omit' : 'q wrong'}>
+              <div class="qhead">
+                <span class="qref">
+                  {runningIndex}. {q.section} — Module {q.module}, Q{q.qnum}
+                  {q.dup && <span style="color:var(--muted)"> (dup #)</span>}
+                </span>
+                <span class={isOmit ? 'tag t-omit' : 'tag t-bad'}>
+                  {isOmit ? 'Omitted' : 'Incorrect'}
+                </span>
+              </div>
+              <div class="stem">{q.stem}</div>
+              {q.options.length > 0 && (
+                <ul class="opts">
+                  {q.options.map((opt, idx) => {
+                    const ltr = LETTERS[idx] ?? String(idx + 1);
+                    const cls = [
+                      opt.correct ? 'correct' : '',
+                      ltr === chosenLetter ? 'chosen' : '',
+                    ]
+                      .filter(Boolean)
+                      .join(' ');
+                    return (
+                      <li class={cls}>
+                        <span class="optltr">{ltr}.</span>
+                        {opt.text}
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
+              <div class="pick">
+                {isOmit ? (
+                  <>
+                    Left blank — correct answer: <b class="good">{q.correct}</b>
+                  </>
+                ) : (
+                  <>
+                    Your answer: <b class="bad">{q.selected}</b> &nbsp;·&nbsp; Correct:{' '}
+                    <b class="good">{q.correct}</b>
+                  </>
+                )}
+              </div>
+              <div class="rat">
+                <div class="rl">Rationale</div>
+                {q.rationale.map((para) => (
+                  <p>{para}</p>
+                ))}
+              </div>
+            </div>
+          );
+        })}
+      </section>
+    );
+  })}
+</BaseLayout>

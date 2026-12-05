@@ -1,0 +1,101 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../../../layouts/BaseLayout.astro';
+import ScoreCards from '../../../../../components/ScoreCards.astro';
+import { SITE } from '../../../../../config/site';
+import { getEntrySlug } from '../../../../../utils/math';
+
+export async function getStaticPaths() {
+  const [subjects, tests] = await Promise.all([
+    getCollection('subjects'),
+    getCollection('tests'),
+  ]);
+  const subjectMap = new Map(subjects.map((s) => [s.id, s]));
+
+  return tests.map((test) => {
+    const subject = subjectMap.get(test.data.subject);
+    if (!subject) {
+      throw new Error(`Unknown subject "${test.data.subject}" in test "${test.id}"`);
+    }
+    return {
+      params: {
+        subject: subject.id,
+        slug: getEntrySlug(test.id),
+      },
+      props: { subject, test },
+    };
+  });
+}
+
+const { subject, test } = Astro.props;
+const subjectId = subject.id;
+const testSlug = getEntrySlug(test.id);
+const qs = test.data.questions;
+const totalCorrect = qs.filter((q) => q.status === 'correct').length;
+const wrongCount = qs.length - totalCorrect;
+
+const scoreCards = [
+  {
+    label: 'Overall',
+    correct: totalCorrect,
+    total: qs.length,
+    color: subject.data.accentColor,
+  },
+  ...test.data.sections.map((secName) => {
+    const secQs = qs.filter((q) => q.section === secName);
+    const secCorrect = secQs.filter((q) => q.status === 'correct').length;
+    const pct = secQs.length > 0 ? Math.round((100 * secCorrect) / secQs.length) : 0;
+    return {
+      label: secName,
+      correct: secCorrect,
+      total: secQs.length,
+      color: pct >= 70 ? 'var(--good)' : pct < 60 ? 'var(--bad)' : subject.data.accentColor,
+    };
+  }),
+];
+---
+
+<BaseLayout
+  title={`${test.data.title} — ${subject.data.title}`}
+  description={test.data.subtitle}
+  accentColor={subject.data.accentColor}
+  breadcrumbs={[
+    { label: SITE.title, href: '/' },
+    { label: subject.data.title, href: `/subjects/${subjectId}/` },
+    { label: test.data.title },
+  ]}
+>
+  <div class="exam-event-header">
+    <h1 style="font-size:28px;margin:0">{test.data.title}</h1>
+    <div class="exam-event-subheader">
+      {test.data.date}
+      <br />
+      {qs.length} questions · {test.data.sections.join(' + ')}
+    </div>
+  </div>
+  <p class="sub">{test.data.subtitle}</p>
+
+  <ScoreCards items={scoreCards} />
+
+  <div class="grid three">
+    {test.data.rawHtmlPath && (
+      <a class="tile raw" href={test.data.rawHtmlPath}>
+        <span class="badge">Raw source</span>
+        <h3>Original Test HTML →</h3>
+        <p>The full source of {test.data.title}, including every question, choice, and answer key.</p>
+      </a>
+    )}
+    <a class="tile" href={`/subjects/${subjectId}/tests/${testSlug}/summary/`}>
+      <span class="badge">Results overview</span>
+      <h3>Summary Report →</h3>
+      <p>Full dashboard: section and module scores, all {wrongCount} missed questions, and rationales.</p>
+    </a>
+    {test.data.studyPlanSlug && (
+      <a class="tile" href={`/subjects/${subjectId}/tests/${testSlug}/study-plan/`}>
+        <span class="badge">Your path moving forward</span>
+        <h3>Study Plan →</h3>
+        <p>Personalized study plan built from the misses, with prioritized topics and weekly schedule.</p>
+      </a>
+    )}
+  </div>
+</BaseLayout>

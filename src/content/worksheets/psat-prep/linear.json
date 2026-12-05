@@ -1,0 +1,101 @@
+{
+  "subject": "psat-prep",
+  "title": "Linear Equations & Systems",
+  "relatedGuide": "linear",
+  "footer": "PSAT 1 · Math worksheet",
+  "sections": [
+    {
+      "heading": "Section A — the questions you missed",
+      "variant": "missed",
+      "problems": [
+        {
+          "ref": "Original — Math M1 Q9 (you answered 1)",
+          "original": true,
+          "stem": "If $4x - 4 = 112$, what is the positive value of $x - 1$?",
+          "steps": [
+            "$4x = 116 \\to x = 29$.",
+            "The question asks for $x - 1 = 28$ (not $x$). Read the ask!"
+          ],
+          "answer": "$28$"
+        },
+        {
+          "ref": "Original — Math M1 Q22 (you answered 5)",
+          "original": true,
+          "stem": "The graph of $9x - 10y = 19$ is translated down 4 units. What is the $x$-coordinate of the $x$-intercept of the resulting graph?",
+          "steps": [
+            "$y \\to y + 4$: $9x - 10(y + 4) = 19 \\to 9x - 10y = 59$.",
+            "Set $y = 0$: $x = \\frac{59}{9} \\approx 6.556$."
+          ],
+          "answer": "$\\frac{59}{9}$ ($\\approx 6.556$)"
+        },
+        {
+          "ref": "Original — Math M2 Q11 (you answered 2)",
+          "original": true,
+          "stem": "In $2kx - n = (-\\frac{28}{15})x - \\frac{36}{19}$, $k$ and $n$ are constants with $n > 1$. The equation has no solution. What is $k$?",
+          "steps": [
+            "No solution $\\to$ the $x$-coefficients must match while constants differ.",
+            "$2k = -\\frac{28}{15} \\to k = -\\frac{14}{15}$."
+          ],
+          "answer": "$-\\frac{14}{15}$ ($\\approx -0.933$)"
+        },
+        {
+          "ref": "Original — Math M2 Q4 (you answered B; correct C)",
+          "original": true,
+          "stem": "A line passes through $(0, 7)$ and $(8, 0)$. The point $(d, 4)$ lies on the line. What is $d$?",
+          "options": [
+            { "label": "A", "text": "$\\frac{7}{2}$" },
+            { "label": "B", "text": "$\\frac{26}{7}$" },
+            { "label": "C", "text": "$\\frac{24}{7}$" },
+            { "label": "D", "text": "$\\frac{27}{8}$" }
+          ],
+          "steps": [
+            "Slope $= \\frac{0 - 7}{8 - 0} = -\\frac{7}{8}$, so $y = 7 - \\frac{7}{8}x$.",
+            "Set $y = 4$: $4 = 7 - \\frac{7}{8}d \\to \\frac{7}{8}d = 3 \\to d = \\frac{24}{7}$."
+          ],
+          "answer": "C) $\\frac{24}{7}$"
+        }
+      ]
+    },
+    {
+      "heading": "Section B — new practice (same skills)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Practice 1",
+          "stem": "For what value of $a$ does the system $y = 3x + 1$ and $y = ax - 4$ have no solution?",
+          "steps": [
+            "No solution $\\to$ equal slopes, different intercepts.",
+            "$a = 3$ (intercepts $1 \\ne -4$, so parallel). $a = 3$."
+          ],
+          "answer": "$3$"
+        },
+        {
+          "ref": "Practice 2",
+          "stem": "The line $2x + 5y = 20$ is translated down 3 units. Find the new $x$-intercept.",
+          "steps": [
+            "$y \\to y + 3$: $2x + 5(y + 3) = 20 \\to 2x + 5y = 5$.",
+            "$y = 0 \\to x = \\frac{5}{2} = 2.5$."
+          ],
+          "answer": "$2.5$"
+        },
+        {
+          "ref": "Practice 3",
+          "stem": "If $6x + 3 = 39$, what is the value of $2x + 1$?",
+          "steps": [
+            "$6x = 36 \\to x = 6$. Then $2x + 1 = 13$. (Read what’s asked.)"
+          ],
+          "answer": "$13$"
+        },
+        {
+          "ref": "Practice 4",
+          "stem": "A line passes through $(0, -3)$ and $(4, 5)$. Find the $x$-intercept.",
+          "steps": [
+            "Slope $= \\frac{5 - (-3)}{4 - 0} = \\frac{8}{4} = 2$, so $y = 2x - 3$.",
+            "$y = 0 \\to x = \\frac{3}{2} = 1.5$."
+          ],
+          "answer": "$1.5$"
+        }
+      ]
+    }
+  ]
+}

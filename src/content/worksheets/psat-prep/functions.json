@@ -1,0 +1,87 @@
+{
+  "subject": "psat-prep",
+  "title": "Function Evaluation & Asymptotes",
+  "relatedGuide": "functions",
+  "footer": "PSAT 1 · Math worksheet",
+  "sections": [
+    {
+      "heading": "Section A — the questions you missed",
+      "variant": "missed",
+      "problems": [
+        {
+          "ref": "Original — Math M2 Q6 (you answered B; correct C)",
+          "original": true,
+          "stem": "The function $f$ is defined by $f(x) = \\frac{x + 15}{5}$, and $f(a) = 10$, where $a$ is a constant. What is $a$?",
+          "options": [
+            { "label": "A", "text": "$2$" },
+            { "label": "B", "text": "$25$" },
+            { "label": "C", "text": "$35$" },
+            { "label": "D", "text": "$65$" }
+          ],
+          "steps": [
+            "$\\frac{a + 15}{5} = 10 \\to a + 15 = 50 \\to a = 35$."
+          ],
+          "answer": "C) $35$"
+        },
+        {
+          "ref": "Original — Math M2 Q18 (you answered B; correct C)",
+          "original": true,
+          "stem": "A curve is in quadrant 3, trending down sharply. As $x$ increases it approaches the line $x = -4$; as $x$ decreases it approaches $y = 0$. Which equation could define the curve?",
+          "options": [
+            { "label": "A", "text": "$y = \\frac{1}{x - 4}$" },
+            { "label": "B", "text": "$y = \\frac{1}{x} - 4$" },
+            { "label": "C", "text": "$y = -\\frac{1}{x + 4}$" },
+            { "label": "D", "text": "$y = -\\frac{1}{x} + 4$" }
+          ],
+          "steps": [
+            "Vertical asymptote at $x = -4 \\to$ denominator $(x + 4)$. Eliminates A, B, D.",
+            "Horizontal asymptote $y = 0$ (no constant added) matches C.",
+            "The negative sign puts the relevant branch in quadrant 3."
+          ],
+          "answer": "C) $y = -\\frac{1}{x + 4}$"
+        }
+      ]
+    },
+    {
+      "heading": "Section B — new practice (same skills)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Practice 1",
+          "stem": "$f(x) = \\frac{2x - 6}{4}$ and $f(a) = 5$. Find $a$.",
+          "steps": [
+            "$\\frac{2a - 6}{4} = 5 \\to 2a - 6 = 20 \\to 2a = 26 \\to a = 13$."
+          ],
+          "answer": "$13$"
+        },
+        {
+          "ref": "Practice 2",
+          "stem": "$g(x) = 3x^2 - x + 2$. What is $g(-2)$?",
+          "steps": [
+            "$3(-2)^2 - (-2) + 2 = 12 + 2 + 2 = 16$."
+          ],
+          "answer": "$16$"
+        },
+        {
+          "ref": "Practice 3",
+          "stem": "A rational function has a vertical asymptote at $x = 3$ and a horizontal asymptote at $y = 0$. Which could it be: $y = \\frac{1}{x - 3}$, $y = \\frac{1}{x + 3}$, or $y = \\frac{1}{x} + 3$?",
+          "steps": [
+            "Vertical asymptote at $x = 3 \\to$ denominator $(x - 3)$.",
+            "Horizontal asymptote $y = 0 \\to$ no added constant.",
+            "So $y = \\frac{1}{x - 3}$."
+          ],
+          "answer": "$y = \\frac{1}{x - 3}$"
+        },
+        {
+          "ref": "Practice 4",
+          "stem": "$h(x) = \\frac{x + 1}{x - 2}$. For large $x$, what value does $h$ approach?",
+          "steps": [
+            "Ratio of leading coefficients $= \\frac{1}{1} = 1$.",
+            "Horizontal asymptote $y = 1$."
+          ],
+          "answer": "$1$"
+        }
+      ]
+    }
+  ]
+}
