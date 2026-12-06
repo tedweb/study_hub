@@ -3,8 +3,8 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE } from '../config/site';
 
-const subjects = (await getCollection('subjects')).sort(
-  (a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title)
+const subjects = (await getCollection('subjects')).sort((a, b) =>
+  a.data.title.localeCompare(b.data.title)
 );
 
 const [guides, worksheets, quizzes, tests] = await Promise.all([
