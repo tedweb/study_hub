@@ -1,0 +1,386 @@
+{
+  "subject": "7th-grade-science",
+  "title": "7th Grade Science — Semester 1 Practice Exam",
+  "subtitle": "30 exam-style questions covering Day 1 (Cells, Organelles & Cell Processes) and Day 2 (Skeletal, Muscular, Integumentary & Lymphatic Systems).",
+  "intro": "Read each question carefully, select A–D, and click Check answer to unlock the explanation and memory tip. Answer choices shuffle on every page load.",
+  "shuffleByDefault": true,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is the smallest unit of life, and how many of them make up a living organism?",
+      "options": [
+        { "label": "A", "text": "An atom; every organism is made of billions of atoms only" },
+        { "label": "B", "text": "A cell; every living organism is made of one or more cells" },
+        { "label": "C", "text": "An organ; every organism must have at least two organs" },
+        { "label": "D", "text": "A tissue; every organism is made of at least 100 cells" }
+      ],
+      "answer": "B",
+      "explanation": "The cell is the smallest unit that can carry out all life processes. Some organisms are unicellular (1 cell, like bacteria), while others are multicellular (many cells, like plants and animals)."
+    },
+    {
+      "id": "q2",
+      "prompt": "A bird has lightweight, hollow bones that allow it to fly easily. Which statement correctly pairs structure and function?",
+      "options": [
+        { "label": "A", "text": "Structure is flying easily; function is having hollow bones" },
+        { "label": "B", "text": "Structure is the bird's habitat; function is its diet" },
+        { "label": "C", "text": "Structure is how the hollow bones are built; function is the job of helping the bird fly" },
+        { "label": "D", "text": "Structure and function both mean the exact same thing: how an organism reproduces" }
+      ],
+      "answer": "C",
+      "explanation": "Remember: Structure = how something is shaped or built (hollow bones), and Function = the job it does (helping the bird fly). Shape decides the job!"
+    },
+    {
+      "id": "q3",
+      "prompt": "When you walk out of a dark movie theater into bright sunlight, your pupils quickly shrink. In this scenario, what is the stimulus and what is the response?",
+      "options": [
+        { "label": "A", "text": "Stimulus: pupils shrinking; Response: walking into the dark theater" },
+        { "label": "B", "text": "Stimulus: bright sunlight; Response: pupils shrinking" },
+        { "label": "C", "text": "Stimulus: the movie ending; Response: homeostasis stopping" },
+        { "label": "D", "text": "Stimulus: your eyelids; Response: bright sunlight" }
+      ],
+      "answer": "B",
+      "explanation": "A stimulus is the change that triggers a reaction (bright sunlight hitting your eyes), and the response is what your body does because of it (pupils shrinking to protect your eyes)."
+    },
+    {
+      "id": "q4",
+      "prompt": "On a hot summer afternoon during soccer practice, your body sweats so your internal temperature stays near $98.6^\\circ\\text{F}$. Which life process does this demonstrate?",
+      "options": [
+        { "label": "A", "text": "Photosynthesis" },
+        { "label": "B", "text": "Homeostasis" },
+        { "label": "C", "text": "Endocytosis" },
+        { "label": "D", "text": "Binary fission" }
+      ],
+      "answer": "B",
+      "explanation": "Homeostasis means keeping inside body conditions steady and balanced (like temperature, water, and blood sugar) even when the outside environment changes."
+    },
+    {
+      "id": "q5",
+      "prompt": "Which list includes ONLY true characteristics of all living things?",
+      "options": [
+        { "label": "A", "text": "Made of cells, have DNA, use energy, and grow and develop" },
+        { "label": "B", "text": "Made of cells, breathe with lungs, have bones, and walk on two legs" },
+        { "label": "C", "text": "Make their own food from sunlight, have chloroplasts, and never change" },
+        { "label": "D", "text": "Contain blood vessels, have skin, and reproduce only with two parents" }
+      ],
+      "answer": "A",
+      "explanation": "All living things share 6 characteristics: made of cells, sense and respond to change, reproduce, have DNA, use energy, and grow and develop. Not all organisms have lungs, bones, or chloroplasts."
+    },
+    {
+      "id": "q6",
+      "prompt": "Which group lists the 4 basic necessities of life that every living organism needs to survive?",
+      "options": [
+        { "label": "A", "text": "Water, air, a place to live, and food" },
+        { "label": "B", "text": "Soil, sunlight, blood, and bones" },
+        { "label": "C", "text": "Water, electricity, shelter, and oxygen masks" },
+        { "label": "D", "text": "Chloroplasts, muscle tissue, air, and sugar" }
+      ],
+      "answer": "A",
+      "explanation": "Every organism needs the 4 necessities of life: water, air (gases), a place to live (shelter and space), and food (for energy and building materials)."
+    },
+    {
+      "id": "q7",
+      "prompt": "In a forest, mushrooms grow on a fallen oak log and break down the dead wood into simple nutrients. Which way of getting energy do the mushrooms show?",
+      "options": [
+        { "label": "A", "text": "Producer — making food directly from sunlight" },
+        { "label": "B", "text": "Consumer — hunting and eating living animals" },
+        { "label": "C", "text": "Decomposer — breaking down dead organisms and waste" },
+        { "label": "D", "text": "Photosynthesizer — turning carbon dioxide into oxygen" }
+      ],
+      "answer": "C",
+      "explanation": "The 3 ways organisms get energy are as producers (make their own food, like plants), consumers (eat other organisms, like animals), and decomposers (break down dead organisms and waste, like mushrooms/fungi and bacteria)."
+    },
+    {
+      "id": "q8",
+      "prompt": "An athlete eats chicken and eggs to help repair sore muscles and build enzymes after training. Which of the 4 components of food mainly builds and repairs body tissues?",
+      "options": [
+        { "label": "A", "text": "Carbohydrates" },
+        { "label": "B", "text": "Proteins" },
+        { "label": "C", "text": "Lipids" },
+        { "label": "D", "text": "Nucleic acids" }
+      ],
+      "answer": "B",
+      "explanation": "Proteins (made of amino acids) are the body's builders and helpers—they build and repair tissues and form enzymes. Carbohydrates give quick energy, lipids store long-term energy and build cell membranes, and nucleic acids (DNA/RNA) hold genetic instructions."
+    },
+    {
+      "id": "q9",
+      "prompt": "A scientist compares two unknown cells under a microscope in the table above. Which statement correctly identifies Cell X and Cell Y?",
+      "table": {
+        "headers": ["Cell Feature", "Cell X", "Cell Y"],
+        "rows": [
+          { "cells": ["Has a Nucleus?", "No", "Yes"] },
+          { "cells": ["Membrane-Bound Organelles?", "No", "Yes"] },
+          { "cells": ["Has DNA & Ribosomes?", "Yes", "Yes"] }
+        ]
+      },
+      "options": [
+        { "label": "A", "text": "Cell X is eukaryotic and Cell Y is prokaryotic" },
+        { "label": "B", "text": "Cell X is prokaryotic and Cell Y is eukaryotic" },
+        { "label": "C", "text": "Both Cell X and Cell Y are animal cells" },
+        { "label": "D", "text": "Both Cell X and Cell Y are bacterial cells" }
+      ],
+      "answer": "B",
+      "explanation": "Use the memory trick: Pro = NO nucleus (Cell X is prokaryotic, like bacteria), and Eu = TRUE nucleus (Cell Y is eukaryotic, like plant or animal cells). Both still have DNA and ribosomes!"
+    },
+    {
+      "id": "q10",
+      "prompt": "Which three structures are found in plant cells but are NOT found in typical animal cells?",
+      "options": [
+        { "label": "A", "text": "Nucleus, ribosomes, and cytoplasm" },
+        { "label": "B", "text": "Mitochondria, cell membrane, and Golgi complex" },
+        { "label": "C", "text": "Cell wall, chloroplasts, and a single large central vacuole" },
+        { "label": "D", "text": "Lysosomes, cytoskeleton, and endoplasmic reticulum" }
+      ],
+      "answer": "C",
+      "explanation": "Plant cells have a rigid cell wall for support, chloroplasts to capture sunlight for photosynthesis, and one giant central vacuole to store water and keep the plant firm."
+    },
+    {
+      "id": "q11",
+      "prompt": "Heart muscle cells need a nonstop supply of ATP energy, while pancreas cells constantly build proteins like insulin. Which pair of organelles matches those two jobs?",
+      "options": [
+        { "label": "A", "text": "Mitochondria make ATP energy; ribosomes make proteins" },
+        { "label": "B", "text": "Vacuoles make ATP energy; lysosomes make proteins" },
+        { "label": "C", "text": "Chloroplasts make ATP for hearts; cell walls make proteins" },
+        { "label": "D", "text": "Cytoplasm makes ATP energy; vesicles make DNA" }
+      ],
+      "answer": "A",
+      "explanation": "Mitochondria are the cell's 'powerhouse' that turn sugar into ATP energy, and ribosomes are the tiny 'protein factories' that assemble proteins."
+    },
+    {
+      "id": "q12",
+      "prompt": "Which organelle acts like the cell's 'post office'—modifying, packaging, and shipping proteins inside vesicles to where they need to go?",
+      "options": [
+        { "label": "A", "text": "Cytoskeleton" },
+        { "label": "B", "text": "Golgi complex (apparatus)" },
+        { "label": "C", "text": "Cell wall" },
+        { "label": "D", "text": "Nucleolus" }
+      ],
+      "answer": "B",
+      "explanation": "The Golgi complex (Golgi apparatus) packages, labels, and ships proteins and other materials inside vesicles. The endoplasmic reticulum (ER) is the internal delivery highway that brings materials to the Golgi."
+    },
+    {
+      "id": "q13",
+      "prompt": "A white blood cell swallows a harmful bacterium and needs to digest it and recycle worn-out cell parts. Which organelle acts as the cell's 'cleanup crew'?",
+      "options": [
+        { "label": "A", "text": "Chloroplast" },
+        { "label": "B", "text": "Ribosome" },
+        { "label": "C", "text": "Lysosome" },
+        { "label": "D", "text": "Cell wall" }
+      ],
+      "answer": "C",
+      "explanation": "Lysosomes contain strong digestive enzymes that break down food particles, worn-out organelles, wastes, and invading bacteria."
+    },
+    {
+      "id": "q14",
+      "prompt": "Which pairing correctly matches the organelle to its main function?",
+      "options": [
+        { "label": "A", "text": "Cell membrane — stores the cell's DNA and directs cell activities" },
+        { "label": "B", "text": "Nucleus — acts as the security gate controlling what enters and leaves the cell" },
+        { "label": "C", "text": "Cell membrane — controls what enters and leaves the cell; Nucleus — stores DNA and directs activities" },
+        { "label": "D", "text": "Cytoplasm — provides a rigid outer armor around animal cells" }
+      ],
+      "answer": "C",
+      "explanation": "The cell membrane is the flexible 'security gate' controlling what enters and exits the cell, while the nucleus is the 'control center' holding DNA."
+    },
+    {
+      "id": "q15",
+      "prompt": "Which sequence puts the levels of organization of a multicellular living thing in the correct order from SMALLEST to LARGEST?",
+      "options": [
+        { "label": "A", "text": "Tissue → Cell → Organ → Organ System → Organism" },
+        { "label": "B", "text": "Cell → Tissue → Organ → Organ System → Organism" },
+        { "label": "C", "text": "Organelle → Tissue → Cell → Organ → Organism" },
+        { "label": "D", "text": "Cell → Organ → Tissue → Organism → Organ System" }
+      ],
+      "answer": "B",
+      "explanation": "From smallest to largest in the body: Atom → Molecule → Organelle → Cell → Tissue → Organ → Organ System → Organism. Similar cells form tissues, tissues form organs, and organs form organ systems."
+    },
+    {
+      "id": "q16",
+      "prompt": "Which of the 4 types of animal tissue sends rapid electrical signals between your brain, spinal cord, and toes?",
+      "options": [
+        { "label": "A", "text": "Epithelial tissue" },
+        { "label": "B", "text": "Connective tissue" },
+        { "label": "C", "text": "Muscle tissue" },
+        { "label": "D", "text": "Nervous tissue" }
+      ],
+      "answer": "D",
+      "explanation": "Nervous tissue carries electrical messages throughout the body. Epithelial tissue covers/lines surfaces, muscle tissue contracts to move parts, and connective tissue (like bone and blood) supports and connects."
+    },
+    {
+      "id": "q17",
+      "prompt": "Crisp carrot sticks placed in a cup of plain water absorb water and become firmer without the cells spending any ATP energy. Which process moved the water into the carrot cells?",
+      "options": [
+        { "label": "A", "text": "Osmosis (a type of passive transport)" },
+        { "label": "B", "text": "Exocytosis (a type of active transport)" },
+        { "label": "C", "text": "Endocytosis (a type of active transport)" },
+        { "label": "D", "text": "Mitosis (cell division)" }
+      ],
+      "answer": "A",
+      "explanation": "Osmosis is the diffusion of water across a semipermeable cell membrane from high water concentration to low water concentration. Like all passive transport, it requires zero ATP energy."
+    },
+    {
+      "id": "q18",
+      "prompt": "An amoeba wraps its cell membrane around a large food particle to pull it INTO the cell inside a vesicle, using ATP energy. What is this process called?",
+      "options": [
+        { "label": "A", "text": "Diffusion" },
+        { "label": "B", "text": "Osmosis" },
+        { "label": "C", "text": "Endocytosis" },
+        { "label": "D", "text": "Exocytosis" }
+      ],
+      "answer": "C",
+      "explanation": "Remember: ENdo = ENter! Endocytosis uses active transport (ATP energy) to wrap the cell membrane around large particles and bring them INTO the cell. Exocytosis (EXo = EXit) pushes large cargo OUT."
+    },
+    {
+      "id": "q19",
+      "prompt": "How are photosynthesis and cellular respiration related in a green leaf cell?",
+      "options": [
+        { "label": "A", "text": "Plants perform photosynthesis only, while animals perform cellular respiration only" },
+        { "label": "B", "text": "Photosynthesis uses $\\text{CO}_2$, water, and sunlight to make glucose and $\\text{O}_2$; cellular respiration breaks down glucose and $\\text{O}_2$ to release $\\text{CO}_2$, water, and $\\text{ATP}$" },
+        { "label": "C", "text": "Both processes happen inside chloroplasts and release sunlight" },
+        { "label": "D", "text": "Cellular respiration creates sugar from carbon dioxide without using mitochondria" }
+      ],
+      "answer": "B",
+      "explanation": "Photosynthesis (in chloroplasts) and cellular respiration (in mitochondria) are mirror opposites! Plants perform BOTH: they build glucose with photosynthesis and break it down into ATP with cellular respiration."
+    },
+    {
+      "id": "q20",
+      "prompt": "During which stage of the cell cycle does a cell copy its DNA, and during which phase of mitosis do chromosomes line up down the middle of the cell?",
+      "options": [
+        { "label": "A", "text": "DNA is copied in Telophase; chromosomes line up in Prophase" },
+        { "label": "B", "text": "DNA is copied in Interphase; chromosomes line up in Metaphase" },
+        { "label": "C", "text": "DNA is copied in Cytokinesis; chromosomes line up in Anaphase" },
+        { "label": "D", "text": "DNA is copied in Anaphase; chromosomes line up in Interphase" }
+      ],
+      "answer": "B",
+      "explanation": "The cell spends most of its life in Interphase growing and copying its DNA. Then during Mitosis (PMAT), M = Metaphase is when chromosomes line up down the Middle before Anaphase pulls them Apart."
+    },
+    {
+      "id": "q21",
+      "prompt": "When you reach out to pick up a backpack, your bones give your arm structure and levers while your muscles contract to pull those bones. Which idea does this best show?",
+      "options": [
+        { "label": "A", "text": "Body systems work independently and never need each other" },
+        { "label": "B", "text": "Different organ systems team up together to perform life functions" },
+        { "label": "C", "text": "Only the skeletal system is made of living cells" },
+        { "label": "D", "text": "Bones contract and relax without help from muscles" }
+      ],
+      "answer": "B",
+      "explanation": "Human body systems always work as a team to maintain homeostasis and perform tasks—the skeletal and muscular systems collaborate directly to create movement."
+    },
+    {
+      "id": "q22",
+      "prompt": "Which job is a major function of the skeletal system INSIDE the hollow centers of long bones?",
+      "options": [
+        { "label": "A", "text": "Making sweat to cool down the skin" },
+        { "label": "B", "text": "Producing new red and white blood cells in bone marrow" },
+        { "label": "C", "text": "Digesting carbohydrates into glucose" },
+        { "label": "D", "text": "Pumping blood through cardiac muscle" }
+      ],
+      "answer": "B",
+      "explanation": "Besides supporting your body, protecting organs, storing calcium, and helping you move, the skeletal system produces new blood cells inside soft bone marrow!"
+    },
+    {
+      "id": "q23",
+      "prompt": "Use the joint comparison table above. Which row correctly matches ALL 4 joint types to where they are found in the human body?",
+      "table": {
+        "headers": ["Joint Type", "Movement"],
+        "rows": [
+          { "cells": ["Ball-and-Socket", "Rotates in almost all directions"] },
+          { "cells": ["Hinge", "Swings back and forth in one direction"] },
+          { "cells": ["Gliding", "Flat surfaces slide over each other"] },
+          { "cells": ["Pivot", "Twists around a central bone"] }
+        ]
+      },
+      "options": [
+        { "label": "A", "text": "Ball-and-Socket: Elbow; Hinge: Shoulder; Gliding: Neck; Pivot: Wrist" },
+        { "label": "B", "text": "Ball-and-Socket: Shoulder & Hip; Hinge: Elbow & Knee; Gliding: Wrist & Ankle; Pivot: Top of Neck" },
+        { "label": "C", "text": "Ball-and-Socket: Skull; Hinge: Hip; Gliding: Knee; Pivot: Ribs" },
+        { "label": "D", "text": "Ball-and-Socket: Wrist; Hinge: Neck; Gliding: Shoulder; Pivot: Knee" }
+      ],
+      "answer": "B",
+      "explanation": "Ball-and-socket joints are at your shoulder and hip; hinge joints swing back and forth at your elbow and knee; gliding joints slide at your wrist and ankle; and a pivot joint lets your neck twist."
+    },
+    {
+      "id": "q24",
+      "prompt": "A basketball player twists an ankle and stretches the tough band holding two bones together, while a runner strains the cord connecting her calf muscle to her heel bone. Which structures were injured?",
+      "options": [
+        { "label": "A", "text": "The ankle band is a tendon (bone to bone); the heel cord is a ligament (muscle to bone)" },
+        { "label": "B", "text": "The ankle band is a ligament (bone to bone); the heel cord is a tendon (muscle to bone)" },
+        { "label": "C", "text": "Both injuries happened to cartilage only" },
+        { "label": "D", "text": "Both injuries happened to smooth muscle fibers" }
+      ],
+      "answer": "B",
+      "explanation": "Memory trick: Ligaments Link Like-to-Like (Bone to Bone), while Tendons Tie muscle To bone!"
+    },
+    {
+      "id": "q25",
+      "prompt": "Why do skeletal muscles like your biceps and triceps work in opposing pairs?",
+      "options": [
+        { "label": "A", "text": "Because muscles can ONLY pull when they contract—they can never push" },
+        { "label": "B", "text": "Because one muscle is voluntary and the other is cardiac" },
+        { "label": "C", "text": "Because muscles push bones forward and ligaments pull them back" },
+        { "label": "D", "text": "Because one muscle makes bone marrow while the other makes sweat" }
+      ],
+      "answer": "A",
+      "explanation": "Muscles ONLY pull by contracting (shortening); they cannot push! So one muscle (like the biceps) pulls the arm up, and its partner on the opposite side (the triceps) pulls it back straight."
+    },
+    {
+      "id": "q26",
+      "prompt": "Which option correctly describes the 3 types of muscle found in animals?",
+      "options": [
+        { "label": "A", "text": "Skeletal (voluntary, moves bones); Smooth (involuntary, lines stomach & blood vessels); Cardiac (involuntary, found only in the heart)" },
+        { "label": "B", "text": "Skeletal (involuntary, found in the heart); Smooth (voluntary, moves bones); Cardiac (voluntary, moves food in the stomach)" },
+        { "label": "C", "text": "Skeletal (involuntary, lines intestines); Smooth (voluntary, attached to tendons); Cardiac (voluntary, tires very quickly)" },
+        { "label": "D", "text": "All three muscle types are voluntary and attached to bones by ligaments" }
+      ],
+      "answer": "A",
+      "explanation": "Skeletal muscles are voluntary and move your bones; smooth muscles are involuntary and line hollow organs like the stomach and blood vessels; cardiac muscle is involuntary and found ONLY in the heart."
+    },
+    {
+      "id": "q27",
+      "prompt": "What is the main organ of the integumentary system, and what are its primary jobs?",
+      "options": [
+        { "label": "A", "text": "The spleen; filtering old blood cells and producing T-cells" },
+        { "label": "B", "text": "The skin; protecting the body from germs and injury, controlling temperature, sensing touch, and releasing sweat" },
+        { "label": "C", "text": "The ribs; protecting the lungs and making ATP in chloroplasts" },
+        { "label": "D", "text": "The lymph nodes; pulling bones back and forth at hinge joints" }
+      ],
+      "answer": "B",
+      "explanation": "Your skin (along with hair and nails) makes up the integumentary system. Skin is your largest organ and protects you from germs/UV rays, helps regulate temperature with sweat, and senses touch, heat, and pain."
+    },
+    {
+      "id": "q28",
+      "prompt": "Which statement correctly matches each of the 3 layers of skin to its main parts?",
+      "options": [
+        { "label": "A", "text": "Epidermis contains fat for insulation; Dermis has melanin only; Hypodermis has dead surface cells" },
+        { "label": "B", "text": "Epidermis is the outer shield with melanin; Dermis is the middle layer with blood vessels, nerves, sweat & oil glands, and hair follicles; Hypodermis is the bottom fat layer for cushion & warmth" },
+        { "label": "C", "text": "Epidermis has sweat glands and hair follicles; Dermis is made only of bone marrow; Hypodermis has no fat" },
+        { "label": "D", "text": "Blood vessels and sweat glands are located only in the outer epidermis" }
+      ],
+      "answer": "B",
+      "explanation": "From top to bottom: Epidermis (outer armor + melanin, no blood vessels) → Dermis (thick middle layer with blood vessels, nerves, sweat/oil glands, and hair roots) → Hypodermis (deep fat layer that cushions and insulates)."
+    },
+    {
+      "id": "q29",
+      "prompt": "When you catch a cold, small bean-shaped structures in your neck often swell and feel tender. What are these structures, and what does the lymphatic system do?",
+      "options": [
+        { "label": "A", "text": "Tendons; they pull your neck bones up and down" },
+        { "label": "B", "text": "Lymph nodes; the lymphatic system returns leaked fluid to the bloodstream and filters out germs with white blood cells" },
+        { "label": "C", "text": "Sweat glands; they release melanin to fight viruses" },
+        { "label": "D", "text": "Chloroplasts; they make extra glucose during a fever" }
+      ],
+      "answer": "B",
+      "explanation": "Lymph nodes are germ-trapping filters filled with white blood cells. They swell when your body makes extra white blood cells to fight an infection. Overall, the lymphatic system returns leaked tissue fluid to blood and defends against germs."
+    },
+    {
+      "id": "q30",
+      "prompt": "Which option correctly matches the lymphatic organs to their main functions?",
+      "options": [
+        { "label": "A", "text": "Bone marrow makes new white blood cells; Thymus matures T-cells; Spleen filters blood & recycles old red blood cells; Tonsils trap germs in the throat" },
+        { "label": "B", "text": "Spleen produces melanin; Tonsils connect bone to bone; Thymus pumps blood; Bone marrow digests food" },
+        { "label": "C", "text": "Thymus traps germs in the nose; Spleen stores fat under the skin; Tonsils make skeletal muscle" },
+        { "label": "D", "text": "Lymph nodes pump blood through cardiac muscle; Spleen stores calcium for the skull" }
+      ],
+      "answer": "A",
+      "explanation": "Each lymphatic organ has a clear defense job: bone marrow builds white blood cells, the thymus trains T-cells, lymph nodes filter lymph fluid, the spleen (largest lymphatic organ) filters blood and removes old red blood cells, and tonsils guard your throat and nose."
+    }
+  ]
+}
