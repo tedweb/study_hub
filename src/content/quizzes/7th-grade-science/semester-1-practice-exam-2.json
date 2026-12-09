@@ -1,0 +1,395 @@
+{
+  "subject": "7th-grade-science",
+  "title": "7th Grade Science — Semester 1 Practice Exam 2",
+  "subtitle": "30 brand-new exam-style questions with fresh scenarios covering Day 1 (Cells, Organelles & Cell Processes) and Day 2 (Human Body Systems).",
+  "intro": "Try this second set of 30 fresh questions to double-check your exam readiness. Select A–D and click Check answer to unlock each explanation. Answer choices shuffle on every page load.",
+  "shuffleByDefault": true,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "A single bacterium living in pond water is a complete living organism, while an oak tree is made of trillions of cells working together. Which statement correctly describes both organisms?",
+      "options": [
+        { "label": "A", "text": "The bacterium is unicellular (1 cell) and the oak tree is multicellular (many cells)" },
+        { "label": "B", "text": "The bacterium is multicellular and the oak tree is unicellular" },
+        { "label": "C", "text": "Only the oak tree is made of cells because bacteria are too small to have cells" },
+        { "label": "D", "text": "Both organisms must contain at least 100 cells to be considered alive" }
+      ],
+      "answer": "A",
+      "explanation": "Living organisms are made of one or more cells. Unicellular organisms (uni = 1, like bacteria) consist of a single cell, while multicellular organisms (multi = many, like oak trees and humans) have many specialized cells."
+    },
+    {
+      "id": "q2",
+      "prompt": "Human red blood cells are flat, disc-shaped, and flexible so they can squeeze through narrow blood vessels and carry oxygen efficiently. In this example, how do structure and function connect?",
+      "options": [
+        { "label": "A", "text": "Structure is carrying oxygen; function is being flat and flexible" },
+        { "label": "B", "text": "Structure is the cell's flat, flexible shape; function is squeezing through vessels to deliver oxygen" },
+        { "label": "C", "text": "Structure only applies to bones; function only applies to blood" },
+        { "label": "D", "text": "Structure means the cell's job; function means what color the cell is" }
+      ],
+      "answer": "B",
+      "explanation": "Remember: Structure = how something is built or shaped (flat and flexible disc), and Function = the job it performs (squeezing through tiny vessels to transport oxygen)."
+    },
+    {
+      "id": "q3",
+      "prompt": "While cooking dinner, a chef accidentally brushes her fingers against a hot frying pan and immediately yanks her hand away. What are the stimulus and the response?",
+      "options": [
+        { "label": "A", "text": "Stimulus: yanking her hand away; Response: the hot frying pan" },
+        { "label": "B", "text": "Stimulus: cooking dinner; Response: feeling hungry" },
+        { "label": "C", "text": "Stimulus: the heat from the pan; Response: yanking her hand away" },
+        { "label": "D", "text": "Stimulus: her skin cells; Response: the frying pan cooling down" }
+      ],
+      "answer": "C",
+      "explanation": "A stimulus is the trigger or change (heat from the pan touching her skin), and the response is the reaction to that trigger (pulling her hand back to avoid getting burned)."
+    },
+    {
+      "id": "q4",
+      "prompt": "When you wait outside at a freezing winter bus stop, your muscles begin to shiver automatically to generate heat and keep your core body temperature steady. This is an example of:",
+      "options": [
+        { "label": "A", "text": "Exocytosis" },
+        { "label": "B", "text": "Fermentation" },
+        { "label": "C", "text": "Homeostasis" },
+        { "label": "D", "text": "Mitosis" }
+      ],
+      "answer": "C",
+      "explanation": "Homeostasis is keeping your internal body conditions steady and balanced even when outside temperatures drop or rise. Shivering warms you up so your body temperature stays near normal."
+    },
+    {
+      "id": "q5",
+      "prompt": "A salt crystal in a science jar grows larger when more salt is added, and a battery-powered toy car uses energy to roll across the floor. Why are neither of these living things?",
+      "options": [
+        { "label": "A", "text": "Living things must have all 6 characteristics of life, including being made of cells, having DNA, and reproducing" },
+        { "label": "B", "text": "Nonliving things cannot grow or use energy of any kind" },
+        { "label": "C", "text": "Living things never respond to changes in their environment" },
+        { "label": "D", "text": "Only organisms with skeletons and lungs count as living things" }
+      ],
+      "answer": "A",
+      "explanation": "An object is only alive if it has ALL 6 characteristics of living things: made of cells, senses/responds to change, reproduces, has DNA, uses energy, and grows/develops. Crystals and toy cars have no cells and no DNA."
+    },
+    {
+      "id": "q6",
+      "prompt": "Why are water and air included among the 4 basic necessities of life for living cells?",
+      "options": [
+        { "label": "A", "text": "Water powers the cell's chemical reactions, and air provides gases like $\\text{O}_2$ and $\\text{CO}_2$" },
+        { "label": "B", "text": "Water turns animal cells green, and air gives bones their hardness" },
+        { "label": "C", "text": "Cells only need water for swimming and do not use gases at all" },
+        { "label": "D", "text": "Air provides proteins and lipids, while water replaces DNA" }
+      ],
+      "answer": "A",
+      "explanation": "The 4 necessities of life are water, air, a place to live, and food. Cells are mostly water (needed for chemical reactions) and rely on gases in air ($\\text{O}_2$ for cellular respiration and $\\text{CO}_2$ for photosynthesis)."
+    },
+    {
+      "id": "q7",
+      "prompt": "Use the pond ecosystem table above to identify the 3 ways organisms get energy.",
+      "table": {
+        "headers": ["Organism", "How It Gets Energy"],
+        "rows": [
+          { "cells": ["Pond Algae", "Uses sunlight to make its own sugar"] },
+          { "cells": ["Snapping Turtle", "Eats fish, frogs, and water plants"] },
+          { "cells": ["Water Bacteria", "Breaks down dead leaves and fish waste"] }
+        ]
+      },
+      "options": [
+        { "label": "A", "text": "Algae = Consumer; Turtle = Producer; Bacteria = Decomposer" },
+        { "label": "B", "text": "Algae = Producer; Turtle = Consumer; Bacteria = Decomposer" },
+        { "label": "C", "text": "Algae = Decomposer; Turtle = Consumer; Bacteria = Producer" },
+        { "label": "D", "text": "Algae = Producer; Turtle = Decomposer; Bacteria = Consumer" }
+      ],
+      "answer": "B",
+      "explanation": "Producers (algae, plants) make their own food using sunlight; consumers (turtles, animals) eat other organisms; decomposers (bacteria, fungi) break down dead organisms and wastes."
+    },
+    {
+      "id": "q8",
+      "prompt": "Use the food-component table above. Which row correctly matches the remaining 3 components of food (Carbohydrates, Lipids, Nucleic Acids) and the cell's usable energy molecule?",
+      "table": {
+        "headers": ["Component", "Main Role in Cells"],
+        "rows": [
+          { "cells": ["Proteins", "Build/repair tissues & work as enzymes"] },
+          { "cells": ["?", "Quick, main energy source (sugars & starches)"] },
+          { "cells": ["?", "Long-term energy storage & building cell membranes"] },
+          { "cells": ["?", "DNA & RNA blueprints for making proteins"] }
+        ]
+      },
+      "options": [
+        { "label": "A", "text": "Quick fuel = Lipids; Long-term storage = Carbohydrates; Blueprints = Proteins; Cell battery = DNA" },
+        { "label": "B", "text": "Quick fuel = Carbohydrates; Long-term storage = Lipids; Blueprints = Nucleic acids; Cell battery = ATP" },
+        { "label": "C", "text": "Quick fuel = Nucleic acids; Long-term storage = Proteins; Blueprints = Lipids; Cell battery = Glucose" },
+        { "label": "D", "text": "Quick fuel = Carbohydrates; Long-term storage = Nucleic acids; Blueprints = Lipids; Cell battery = Melanin" }
+      ],
+      "answer": "B",
+      "explanation": "Carbohydrates are quick fuel, lipids (fats/oils) store long-term energy and build cell membranes, nucleic acids (DNA/RNA) are the blueprints for proteins, and ATP is the rechargeable energy battery cells run on."
+    },
+    {
+      "id": "q9",
+      "prompt": "Which set of 4 cell parts is shared by BOTH prokaryotic cells (bacteria) AND eukaryotic cells (plants and animals)?",
+      "options": [
+        { "label": "A", "text": "Nucleus, mitochondria, chloroplasts, and Golgi complex" },
+        { "label": "B", "text": "Cell membrane, cytoplasm, ribosomes, and DNA" },
+        { "label": "C", "text": "Cell wall, nucleus, lysosomes, and endoplasmic reticulum" },
+        { "label": "D", "text": "Nucleus, cell membrane, central vacuole, and vesicles" }
+      ],
+      "answer": "B",
+      "explanation": "Even though prokaryotes have NO nucleus or membrane-bound organelles (Pro = NO, Eu = TRUE), ALL cells still have a cell membrane, cytoplasm, ribosomes (to make proteins), and DNA."
+    },
+    {
+      "id": "q10",
+      "prompt": "Looking through a microscope, a student sees boxy, rectangular cells surrounded by a thick outer wall, filled with green discs, and containing one giant central water sac. What kind of organism did this sample come from?",
+      "options": [
+        { "label": "A", "text": "An animal, such as a frog or dog" },
+        { "label": "B", "text": "A bacterium with no organelles" },
+        { "label": "C", "text": "A plant, such as a leaf or stem" },
+        { "label": "D", "text": "A human cheek swab" }
+      ],
+      "answer": "C",
+      "explanation": "A rigid cell wall (boxy shape), green chloroplasts (solar panels), and one giant central vacuole are the 3 hallmark structures of a plant cell!"
+    },
+    {
+      "id": "q11",
+      "prompt": "Inside a eukaryotic cell, which organelle acts as the 'delivery highway' moving proteins (Rough) and making lipids (Smooth), and which small sacs act as 'delivery trucks' carrying materials around?",
+      "options": [
+        { "label": "A", "text": "Endoplasmic reticulum (ER) is the delivery highway; vesicles are the delivery trucks" },
+        { "label": "B", "text": "Cell wall is the delivery highway; mitochondria are the delivery trucks" },
+        { "label": "C", "text": "Lysosome is the delivery highway; chloroplasts are the delivery trucks" },
+        { "label": "D", "text": "Nucleus is the delivery highway; ribosomes are the delivery trucks" }
+      ],
+      "answer": "A",
+      "explanation": "The endoplasmic reticulum (ER) is a folded tube system that moves proteins (Rough ER) and builds lipids (Smooth ER), while small bubble-like vesicles act like delivery trucks transporting cargo."
+    },
+    {
+      "id": "q12",
+      "prompt": "If you forget to water a potted fern for a week, its leaves droop and wilt. Which plant organelle shrinks when water leaves it, causing the plant to lose firmness?",
+      "options": [
+        { "label": "A", "text": "The ribosome" },
+        { "label": "B", "text": "The large central vacuole" },
+        { "label": "C", "text": "The cytoskeleton" },
+        { "label": "D", "text": "The Golgi complex" }
+      ],
+      "answer": "B",
+      "explanation": "A plant cell's giant central vacuole acts as a water storage tank that pushes outward against the cell wall to keep leaves crisp and upright. When it loses water, the plant wilts!"
+    },
+    {
+      "id": "q13",
+      "prompt": "Which pair correctly matches the cell's 'jelly filling' and its 'internal protein scaffolding'?",
+      "options": [
+        { "label": "A", "text": "Cytoplasm is the jelly-like fluid holding organelles; cytoskeleton is the web of protein fibers supporting shape and tracks" },
+        { "label": "B", "text": "Cytoskeleton is the jelly-like fluid; cytoplasm is the rigid outer plant wall" },
+        { "label": "C", "text": "Chloroplast is the jelly-like fluid; vesicle is the internal protein scaffolding" },
+        { "label": "D", "text": "Vacuole is the jelly-like fluid; cell membrane is the internal protein scaffolding" }
+      ],
+      "answer": "A",
+      "explanation": "Cytoplasm is the gel-like filling that holds all organelles in place, while the cytoskeleton is a network of protein fibers inside the cell that maintains its shape and acts as tracks for movement."
+    },
+    {
+      "id": "q14",
+      "prompt": "How is a cell wall different from a cell membrane?",
+      "options": [
+        { "label": "A", "text": "Only animal cells have a cell wall, while only plant cells have a cell membrane" },
+        { "label": "B", "text": "A cell membrane is the flexible security gate in ALL cells; a cell wall is rigid outer armor found outside the membrane in plant cells" },
+        { "label": "C", "text": "A cell wall pumps ATP inside mitochondria, while a cell membrane makes chlorophyll" },
+        { "label": "D", "text": "Cell walls and cell membranes are two names for the exact same organelle" }
+      ],
+      "answer": "B",
+      "explanation": "Every cell has a cell membrane controlling what enters and leaves. Plant cells ALSO have a tough cell wall outside the membrane for extra strength and boxy structure."
+    },
+    {
+      "id": "q15",
+      "prompt": "Which example correctly follows the levels of organization in a human body from SMALLEST to LARGEST?",
+      "options": [
+        { "label": "A", "text": "Heart → Cardiac muscle cell → Muscle tissue → Circulatory system → Human" },
+        { "label": "B", "text": "Cardiac muscle cell → Muscle tissue → Heart → Circulatory system → Human" },
+        { "label": "C", "text": "Muscle tissue → Cardiac muscle cell → Circulatory system → Heart → Human" },
+        { "label": "D", "text": "Circulatory system → Heart → Muscle tissue → Cardiac muscle cell → Human" }
+      ],
+      "answer": "B",
+      "explanation": "The core levels go: Cell (cardiac muscle cell) → Tissue (muscle tissue) → Organ (heart) → Organ System (circulatory system) → Organism (human). Zooming even smaller starts at Atom → Molecule → Organelle → Cell."
+    },
+    {
+      "id": "q16",
+      "prompt": "Blood, bone, cartilage, fat, tendons, and ligaments look very different from one another, yet they all belong to which of the 4 animal tissue types?",
+      "options": [
+        { "label": "A", "text": "Epithelial tissue" },
+        { "label": "B", "text": "Nervous tissue" },
+        { "label": "C", "text": "Connective tissue" },
+        { "label": "D", "text": "Muscle tissue" }
+      ],
+      "answer": "C",
+      "explanation": "Connective tissue joins, supports, cushions, and connects parts of the body—including bone, blood, cartilage, fat, tendons, and ligaments. Epithelial tissue covers/lines surfaces (like outer skin and stomach lining)."
+    },
+    {
+      "id": "q17",
+      "prompt": "Someone sprays vanilla air freshener in one corner of a classroom, and soon the scent spreads evenly across the room without anyone fanning it. If a cell moves molecules the opposite way—pumping them from LOW concentration to HIGH concentration—what process is that?",
+      "options": [
+        { "label": "A", "text": "The air freshener shows diffusion (passive); pumping low to high requires active transport (uses ATP energy)" },
+        { "label": "B", "text": "The air freshener shows active transport; pumping low to high is passive osmosis" },
+        { "label": "C", "text": "Both moving high to low and moving low to high require zero energy" },
+        { "label": "D", "text": "The air freshener shows cytokinesis; pumping low to high is mitosis" }
+      ],
+      "answer": "A",
+      "explanation": "Diffusion (passive transport) coasts downhill from high to low concentration with no energy needed. Pumping molecules uphill from low to high concentration is active transport and requires ATP energy."
+    },
+    {
+      "id": "q18",
+      "prompt": "A pancreas cell builds large insulin proteins inside vesicles, and those vesicles merge with the cell membrane to push the insulin OUT of the cell into the bloodstream. Which active-transport process is this?",
+      "options": [
+        { "label": "A", "text": "Osmosis" },
+        { "label": "B", "text": "Endocytosis" },
+        { "label": "C", "text": "Exocytosis" },
+        { "label": "D", "text": "Diffusion" }
+      ],
+      "answer": "C",
+      "explanation": "Remember: EXo = EXit! Exocytosis uses ATP energy to fuse a vesicle with the cell membrane and push large cargo OUT of the cell (opposite of ENdocytosis = ENter)."
+    },
+    {
+      "id": "q19",
+      "prompt": "At midnight in complete darkness, a green bean plant stops photosynthesis—yet its cells still stay alive and release $\\text{CO}_2$. Why?",
+      "options": [
+        { "label": "A", "text": "Plant cells still run cellular respiration inside their mitochondria day and night to turn glucose into $\\text{ATP}$" },
+        { "label": "B", "text": "Chloroplasts switch to making sunlight from water in the dark" },
+        { "label": "C", "text": "Plants use endocytosis to absorb light from the moon" },
+        { "label": "D", "text": "Plant cells do not contain mitochondria and never use cellular respiration" }
+      ],
+      "answer": "A",
+      "explanation": "Plants perform BOTH photosynthesis (in chloroplasts when light is available) AND cellular respiration (in mitochondria 24/7) to break down glucose with $\\text{O}_2$ and release $\\text{CO}_2$, water, and $\\text{ATP}$!"
+    },
+    {
+      "id": "q20",
+      "prompt": "During mitosis, sister chromatids are pulled APART toward opposite ends of the cell, then TWO new nuclei form, and finally a plant cell builds a cell plate down the middle to split into two cells. Which sequence names these three steps in order?",
+      "options": [
+        { "label": "A", "text": "Metaphase → Prophase → Interphase" },
+        { "label": "B", "text": "Anaphase → Telophase → Cytokinesis" },
+        { "label": "C", "text": "Interphase → Anaphase → Binary fission" },
+        { "label": "D", "text": "Prophase → Metaphase → Telophase" }
+      ],
+      "answer": "B",
+      "explanation": "Use PMAT + Cytokinesis: A = Anaphase (chromosomes pulled Apart), T = Telophase (Two new nuclear membranes form), and Cytokinesis cuts the cytoplasm into two identical cells (using a cell plate in plants)."
+    },
+    {
+      "id": "q21",
+      "prompt": "You scrape your knee on a sidewalk. Your skin blocks most dirt from entering, while white blood cells inside your body destroy the bacteria that slipped into the scrape. Which two body systems are teaming up here?",
+      "options": [
+        { "label": "A", "text": "Skeletal system and muscular system" },
+        { "label": "B", "text": "Integumentary system and lymphatic system" },
+        { "label": "C", "text": "Muscular system and integumentary system" },
+        { "label": "D", "text": "Skeletal system and smooth muscle system" }
+      ],
+      "answer": "B",
+      "explanation": "The integumentary system (skin) is your outer waterproof shield against germs, and the lymphatic system defends the inside using white blood cells."
+    },
+    {
+      "id": "q22",
+      "prompt": "Which statement correctly matches major skeletal bones to the vital organs they protect and the minerals bones store?",
+      "options": [
+        { "label": "A", "text": "Skull protects the brain, ribs protect the heart and lungs, backbone protects the spinal cord; bones store calcium and phosphorus" },
+        { "label": "B", "text": "Ribs protect the brain, skull protects the stomach, and bones store melanin and glucose" },
+        { "label": "C", "text": "Backbone protects the skin, skull protects the heart, and bones store chlorophyll" },
+        { "label": "D", "text": "Bones only help with movement and do not protect organs or store minerals" }
+      ],
+      "answer": "A",
+      "explanation": "Besides giving shape, allowing movement, and making blood cells in bone marrow, the skeletal system shields key organs (skull/brain, ribs/heart & lungs, vertebrae/spinal cord) and stores calcium and phosphorus."
+    },
+    {
+      "id": "q23",
+      "prompt": "You turn your head to look left and right (shaking your head 'no'), bend your knee to climb stairs, and protect your brain inside fused skull bones that cannot move. Which joint types match those three examples in order?",
+      "options": [
+        { "label": "A", "text": "Hinge (neck), Ball-and-Socket (knee), Gliding (skull)" },
+        { "label": "B", "text": "Pivot (neck), Hinge (knee), Fixed/Immovable (skull)" },
+        { "label": "C", "text": "Gliding (neck), Pivot (knee), Ball-and-Socket (skull)" },
+        { "label": "D", "text": "Fixed (neck), Gliding (knee), Hinge (skull)" }
+      ],
+      "answer": "B",
+      "explanation": "Top of the neck uses a pivot joint for twisting; the knee (and elbow) uses a hinge joint swinging back and forth; and skull bones meet at fixed (immovable) joints."
+    },
+    {
+      "id": "q24",
+      "prompt": "Why does tearing an Achilles tendon (behind the heel) stop a runner from pointing their toes downward, even if the ankle bones are unbroken?",
+      "options": [
+        { "label": "A", "text": "Tendons connect muscle to bone, so a torn tendon keeps the calf muscle from pulling on the heel bone" },
+        { "label": "B", "text": "Tendons connect bone to bone, so tearing one dissolves the bone marrow" },
+        { "label": "C", "text": "Tendons are voluntary cardiac muscles that pump blood to the foot" },
+        { "label": "D", "text": "Tendons make sweat glands release heat in the dermis" }
+      ],
+      "answer": "A",
+      "explanation": "Tendons Tie muscle To bone. Without an intact tendon, a contracting muscle cannot pull the bone it is attached to! (By contrast, Ligaments Link bone to bone.)"
+    },
+    {
+      "id": "q25",
+      "prompt": "Suppose you are holding a heavy book with a bent elbow, and now you want to lower the book and straighten your arm. What must your biceps and triceps muscles do?",
+      "options": [
+        { "label": "A", "text": "Your biceps pushes your forearm down while your triceps relaxes" },
+        { "label": "B", "text": "Your triceps contracts (pulls) while your biceps relaxes" },
+        { "label": "C", "text": "Both your biceps and triceps push outward at the same time" },
+        { "label": "D", "text": "Your ligaments contract to straighten your elbow without using muscles" }
+      ],
+      "answer": "B",
+      "explanation": "Remember: muscles ONLY pull—they never push! Bending your arm uses the biceps pulling; straightening your arm back down requires the opposite partner (the triceps) to contract and pull while the biceps relaxes."
+    },
+    {
+      "id": "q26",
+      "prompt": "After you swallow lunch, muscles automatically squeeze food through your stomach and intestines without you thinking about it. Which type of muscle does this, and how does it compare to heart muscle?",
+      "options": [
+        { "label": "A", "text": "Smooth muscle (involuntary, lines internal organs); cardiac muscle is also involuntary but found ONLY in the heart" },
+        { "label": "B", "text": "Skeletal muscle (voluntary, moves food in the stomach); cardiac muscle is voluntary" },
+        { "label": "C", "text": "Cardiac muscle moves food through the stomach; smooth muscle is attached to bones by tendons" },
+        { "label": "D", "text": "Smooth muscle is voluntary and tires faster than skeletal muscle" }
+      ],
+      "answer": "A",
+      "explanation": "Smooth muscle is involuntary and lines hollow internal organs (stomach, intestines, blood vessels). Cardiac muscle is also involuntary and never tires, but it is found ONLY in the heart."
+    },
+    {
+      "id": "q27",
+      "prompt": "After running a mile on a warm day, your face looks flushed (red) and damp with sweat. How do these two skin responses help cool your body?",
+      "options": [
+        { "label": "A", "text": "Blood vessels widen near the skin to release heat, and evaporating sweat pulls heat away from the body" },
+        { "label": "B", "text": "The hypodermis melts fat to block all heat from leaving the skin" },
+        { "label": "C", "text": "The epidermis opens bone marrow pores to release carbon dioxide" },
+        { "label": "D", "text": "Melanin absorbs cold air and turns it into ATP" }
+      ],
+      "answer": "A",
+      "explanation": "Your skin controls temperature in two ways: blood vessels in the dermis widen to bring warm blood near the surface (releasing heat), and sweat glands release sweat that cools you as it evaporates."
+    },
+    {
+      "id": "q28",
+      "prompt": "A shallow paper cut scratches only the top layer of skin without bleeding, while a deeper cut bleeds and stings. Why did the shallow cut not bleed, and what is the deepest skin layer underneath?",
+      "options": [
+        { "label": "A", "text": "The outer epidermis has no blood vessels (blood vessels and nerves live in the middle dermis); the deepest layer is the fatty hypodermis" },
+        { "label": "B", "text": "The outer dermis has no blood vessels; the middle epidermis contains sweat glands; the bottom layer is cartilage" },
+        { "label": "C", "text": "Only the hypodermis has nerve endings, while the epidermis contains hair follicles and oil glands" },
+        { "label": "D", "text": "The epidermis is made of bone tissue, and the dermis only holds melanin" }
+      ],
+      "answer": "A",
+      "explanation": "Skin has 3 layers from top to bottom: Epidermis (thin outer layer with dead cells + melanin, NO blood vessels) → Dermis (middle living layer with blood vessels, nerves, sweat/oil glands, and hair follicles) → Hypodermis (bottom fat layer for insulation and cushioning)."
+    },
+    {
+      "id": "q29",
+      "prompt": "Besides fighting germs with white blood cells, what is the second essential job of the lymphatic system's network of lymph vessels?",
+      "options": [
+        { "label": "A", "text": "Pumping oxygen directly from the lungs into bone marrow" },
+        { "label": "B", "text": "Collecting extra watery fluid that leaks out of blood capillaries into tissues and returning it to the bloodstream" },
+        { "label": "C", "text": "Attaching skeletal muscles to hinge joints at the knee" },
+        { "label": "D", "text": "Making digestive glucose inside chloroplasts" }
+      ],
+      "answer": "B",
+      "explanation": "A small amount of watery fluid constantly leaks out of tiny blood capillaries into body tissues. Lymph vessels collect this clear fluid (lymph), filter it through lymph nodes, and return it to the bloodstream so tissues don't swell."
+    },
+    {
+      "id": "q30",
+      "prompt": "Use the lymphatic organ table above. Which row correctly matches the Spleen, Thymus, and Tonsils?",
+      "table": {
+        "headers": ["Organ", "Key Clue"],
+        "rows": [
+          { "cells": ["Bone Marrow", "Makes brand-new white blood cells inside bones"] },
+          { "cells": ["Organ 1", "Largest lymphatic organ; filters blood & recycles old red blood cells"] },
+          { "cells": ["Organ 2", "Behind the breastbone; matures/trains T-cells"] },
+          { "cells": ["Organ 3", "Back of throat; traps germs entering mouth & nose"] }
+        ]
+      },
+      "options": [
+        { "label": "A", "text": "Organ 1 = Thymus; Organ 2 = Tonsils; Organ 3 = Spleen" },
+        { "label": "B", "text": "Organ 1 = Spleen; Organ 2 = Thymus; Organ 3 = Tonsils" },
+        { "label": "C", "text": "Organ 1 = Tonsils; Organ 2 = Spleen; Organ 3 = Thymus" },
+        { "label": "D", "text": "Organ 1 = Lymph Node; Organ 2 = Spleen; Organ 3 = Epidermis" }
+      ],
+      "answer": "B",
+      "explanation": "The spleen is the largest lymphatic organ (filters blood and recycles worn-out red blood cells); the thymus trains/matures T-cells behind your breastbone; and the tonsils guard your throat and nose against incoming germs."
+    }
+  ]
+}

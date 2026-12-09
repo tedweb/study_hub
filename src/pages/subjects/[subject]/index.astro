@@ -39,7 +39,9 @@ const standaloneWorksheets = worksheets
       a.data.title.localeCompare(b.data.title)
   );
 
-const quizzes = allQuizzes.filter((q) => q.data.subject === subjectId);
+const quizzes = allQuizzes
+  .filter((q) => q.data.subject === subjectId)
+  .sort((a, b) => a.data.title.localeCompare(b.data.title, undefined, { numeric: true }));
 const tests = allTests.filter((t) => t.data.subject === subjectId);
 
 function buildTestScoreCards(test: (typeof tests)[number]) {
