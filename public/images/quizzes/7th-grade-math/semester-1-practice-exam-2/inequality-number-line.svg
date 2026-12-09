@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 110" width="640" height="110" role="img" aria-label="Number line showing an open circle at -3 with a shaded ray pointing right">
+  <rect width="640" height="110" fill="#ffffff" rx="8" />
+  <!-- Base number line -->
+  <line x1="28" y1="54" x2="612" y2="54" stroke="#334155" stroke-width="2.5" />
+  <polygon points="20,54 32,48 32,60" fill="#334155" />
+  <polygon points="620,54 608,48 608,60" fill="#334155" />
+
+  <!-- Tick marks and labels (-6 to 6) -->
+  <g stroke="#334155" stroke-width="2">
+    <line x1="68" y1="45" x2="68" y2="63" />
+    <line x1="110" y1="45" x2="110" y2="63" />
+    <line x1="152" y1="45" x2="152" y2="63" />
+    <line x1="194" y1="45" x2="194" y2="63" />
+    <line x1="236" y1="45" x2="236" y2="63" />
+    <line x1="278" y1="45" x2="278" y2="63" />
+    <line x1="320" y1="45" x2="320" y2="63" />
+    <line x1="362" y1="45" x2="362" y2="63" />
+    <line x1="404" y1="45" x2="404" y2="63" />
+    <line x1="446" y1="45" x2="446" y2="63" />
+    <line x1="488" y1="45" x2="488" y2="63" />
+    <line x1="530" y1="45" x2="530" y2="63" />
+    <line x1="572" y1="45" x2="572" y2="63" />
+  </g>
+
+  <g font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">
+    <text x="68" y="84">-6</text>
+    <text x="110" y="84">-5</text>
+    <text x="152" y="84">-4</text>
+    <text x="194" y="84">-3</text>
+    <text x="236" y="84">-2</text>
+    <text x="278" y="84">-1</text>
+    <text x="320" y="84">0</text>
+    <text x="362" y="84">1</text>
+    <text x="404" y="84">2</text>
+    <text x="446" y="84">3</text>
+    <text x="488" y="84">4</text>
+    <text x="530" y="84">5</text>
+    <text x="572" y="84">6</text>
+  </g>
+
+  <!-- Solution ray: open circle at -3 pointing right -->
+  <line x1="194" y1="54" x2="612" y2="54" stroke="#0f766e" stroke-width="6" stroke-linecap="round" />
+  <polygon points="624,54 606,44 606,64" fill="#0f766e" />
+  <circle cx="194" cy="54" r="8" fill="#ffffff" stroke="#0f766e" stroke-width="3.5" />
+</svg>

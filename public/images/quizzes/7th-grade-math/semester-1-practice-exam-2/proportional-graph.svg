@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" width="420" height="320" role="img" aria-label="Proportional graph of hours vs miles passing through (0, 0) and (4, 24)">
+  <rect width="420" height="320" fill="#ffffff" rx="8" />
+
+  <!-- Gridlines -->
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="130" y1="35" x2="130" y2="260" />
+    <line x1="190" y1="35" x2="190" y2="260" />
+    <line x1="250" y1="35" x2="250" y2="260" />
+    <line x1="310" y1="35" x2="310" y2="260" />
+    <line x1="370" y1="35" x2="370" y2="260" />
+
+    <line x1="70" y1="215" x2="370" y2="215" />
+    <line x1="70" y1="170" x2="370" y2="170" />
+    <line x1="70" y1="125" x2="370" y2="125" />
+    <line x1="70" y1="80" x2="370" y2="80" />
+    <line x1="70" y1="35" x2="370" y2="35" />
+  </g>
+
+  <!-- Axes -->
+  <line x1="70" y1="260" x2="378" y2="260" stroke="#1e293b" stroke-width="2" />
+  <line x1="70" y1="260" x2="70" y2="27" stroke="#1e293b" stroke-width="2" />
+
+  <!-- Tick labels -->
+  <g font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#334155">
+    <text x="70" y="280" text-anchor="middle">0</text>
+    <text x="130" y="280" text-anchor="middle">1</text>
+    <text x="190" y="280" text-anchor="middle">2</text>
+    <text x="250" y="280" text-anchor="middle">3</text>
+    <text x="310" y="280" text-anchor="middle">4</text>
+    <text x="370" y="280" text-anchor="middle">5</text>
+
+    <text x="60" y="264" text-anchor="end">0</text>
+    <text x="60" y="219" text-anchor="end">6</text>
+    <text x="60" y="174" text-anchor="end">12</text>
+    <text x="60" y="129" text-anchor="end">18</text>
+    <text x="60" y="84" text-anchor="end">24</text>
+    <text x="60" y="39" text-anchor="end">30</text>
+  </g>
+
+  <!-- Axis titles -->
+  <text x="220" y="304" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">Hours (x)</text>
+  <text x="22" y="148" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle" transform="rotate(-90 22 148)">Miles (y)</text>
+
+  <!-- Line y = 6x from (0,0) to (5,30) -->
+  <line x1="70" y1="260" x2="370" y2="35" stroke="#0f766e" stroke-width="3.5" />
+
+  <!-- Highlighted point (4, 24) -->
+  <circle cx="310" cy="80" r="5.5" fill="#0f766e" stroke="#ffffff" stroke-width="2" />
+  <rect x="252" y="56" width="52" height="22" rx="4" fill="#ffffff" fill-opacity="0.92" />
+  <text x="278" y="72" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">(4, 24)</text>
+</svg>

@@ -1,0 +1,343 @@
+{
+  "subject": "7th-grade-math",
+  "title": "7th Grade Math — Semester 1 Practice Exam 2",
+  "subtitle": "27 brand-new exam-style questions with fresh numbers and scenarios covering integers, equations & inequalities, and ratios, proportions & scale drawings.",
+  "intro": "Try this second set of 27 fresh questions to double-check your exam readiness. Select A–D and click Check answer to unlock each step-by-step explanation. Answer choices shuffle on every page load.",
+  "shuffleByDefault": true,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Evaluate: $19 + (-31)$",
+      "options": [
+        { "label": "A", "text": "$-50$" },
+        { "label": "B", "text": "$-12$" },
+        { "label": "C", "text": "$12$" },
+        { "label": "D", "text": "$50$" }
+      ],
+      "answer": "B",
+      "explanation": "The signs are different, so subtract the smaller absolute value from the larger one ($31 - 19 = 12$) and keep the sign of the number with the larger absolute value ($-31$). The answer is $-12$."
+    },
+    {
+      "id": "q2",
+      "prompt": "Evaluate: $-9 - (-16)$",
+      "options": [
+        { "label": "A", "text": "$-25$" },
+        { "label": "B", "text": "$-7$" },
+        { "label": "C", "text": "$7$" },
+        { "label": "D", "text": "$25$" }
+      ],
+      "answer": "C",
+      "explanation": "Use Keep–Change–Change: subtracting $-16$ is the same as adding $+16$. So $-9 - (-16) = -9 + 16 = 7$."
+    },
+    {
+      "id": "q3",
+      "prompt": "Evaluate: $(-48) \\div (-8) \\times (-3)$",
+      "options": [
+        { "label": "A", "text": "$-18$" },
+        { "label": "B", "text": "$18$" },
+        { "label": "C", "text": "$-2$" },
+        { "label": "D", "text": "$2$" }
+      ],
+      "answer": "A",
+      "explanation": "Work left to right: $(-48) \\div (-8) = 6$ (same signs give a positive). Then $6 \\times (-3) = -18$ (different signs give a negative)."
+    },
+    {
+      "id": "q4",
+      "prompt": "Evaluate: $-\\frac{5}{6} + \\frac{1}{4}$",
+      "options": [
+        { "label": "A", "text": "$-\\frac{7}{12}$" },
+        { "label": "B", "text": "$-\\frac{2}{5}$" },
+        { "label": "C", "text": "$\\frac{7}{12}$" },
+        { "label": "D", "text": "$-\\frac{13}{12}$" }
+      ],
+      "answer": "A",
+      "explanation": "Use a common denominator of $12$: $-\\frac{5}{6} = -\\frac{10}{12}$ and $\\frac{1}{4} = \\frac{3}{12}$. Adding gives $-\\frac{10}{12} + \\frac{3}{12} = -\\frac{7}{12}$."
+    },
+    {
+      "id": "q5",
+      "prompt": "At 5 a.m., the temperature was $-8^\\circ\\text{F}$. By 7 a.m., it dropped $5^\\circ\\text{F}$, and by noon it rose $21^\\circ\\text{F}$. What was the temperature at noon?",
+      "options": [
+        { "label": "A", "text": "$-34^\\circ\\text{F}$" },
+        { "label": "B", "text": "$-8^\\circ\\text{F}$" },
+        { "label": "C", "text": "$8^\\circ\\text{F}$" },
+        { "label": "D", "text": "$18^\\circ\\text{F}$" }
+      ],
+      "answer": "C",
+      "explanation": "Start at $-8$, drop $5$ ($-5$), and rise $21$ ($+21$): $-8 - 5 + 21 = -13 + 21 = 8^\\circ\\text{F}$."
+    },
+    {
+      "id": "q6",
+      "prompt": "A checking account balance is $-\\$42$. After a deposit of $\\$135$ and a withdrawal of $\\$56.25$, what is the new balance?",
+      "options": [
+        { "label": "A", "text": "$\\$36.75$" },
+        { "label": "B", "text": "$-\\$36.75$" },
+        { "label": "C", "text": "$\\$120.75$" },
+        { "label": "D", "text": "$\\$49.25$" }
+      ],
+      "answer": "A",
+      "explanation": "Start at $-42$, add $135$ ($-42 + 135 = 93$), and subtract $56.25$: $93 - 56.25 = \\$36.75$."
+    },
+    {
+      "id": "q7",
+      "prompt": "Evaluate using order of operations: $-7 + 5(-3) - (-10)$",
+      "options": [
+        { "label": "A", "text": "$-32$" },
+        { "label": "B", "text": "$-12$" },
+        { "label": "C", "text": "$16$" },
+        { "label": "D", "text": "$-4$" }
+      ],
+      "answer": "B",
+      "explanation": "Multiply first: $5(-3) = -15$. Change $-(-10)$ to $+10$: $-7 + (-15) + 10 = -22 + 10 = -12$."
+    },
+    {
+      "id": "q8",
+      "prompt": "Which list orders the numbers from least to greatest: $-\\frac{5}{2}$, $0.6$, $-1.8$, $-\\frac{3}{4}$, $0$?",
+      "options": [
+        { "label": "A", "text": "$-1.8,\\ -\\frac{5}{2},\\ -\\frac{3}{4},\\ 0,\\ 0.6$" },
+        { "label": "B", "text": "$-\\frac{3}{4},\\ -1.8,\\ -\\frac{5}{2},\\ 0,\\ 0.6$" },
+        { "label": "C", "text": "$-\\frac{5}{2},\\ -1.8,\\ -\\frac{3}{4},\\ 0,\\ 0.6$" },
+        { "label": "D", "text": "$-\\frac{5}{2},\\ -\\frac{3}{4},\\ -1.8,\\ 0,\\ 0.6$" }
+      ],
+      "answer": "C",
+      "explanation": "Convert the fractions to decimals: $-\\frac{5}{2} = -2.5$ and $-\\frac{3}{4} = -0.75$. Ordered from left to right on a number line: $-2.5 < -1.8 < -0.75 < 0 < 0.6$."
+    },
+    {
+      "id": "q9",
+      "prompt": "A runner jogs $4\\frac{2}{3}\\text{ miles}$ on Thursday and $2\\frac{5}{6}\\text{ miles}$ on Friday. What is the total distance jogged?",
+      "options": [
+        { "label": "A", "text": "$6\\frac{7}{9}\\text{ miles}$" },
+        { "label": "B", "text": "$7\\frac{1}{6}\\text{ miles}$" },
+        { "label": "C", "text": "$7\\frac{1}{2}\\text{ miles}$" },
+        { "label": "D", "text": "$6\\frac{1}{2}\\text{ miles}$" }
+      ],
+      "answer": "C",
+      "explanation": "Use a common denominator of $6$: $4\\frac{2}{3} = 4\\frac{4}{6}$. Add whole numbers ($4 + 2 = 6$) and fractions ($\\frac{4}{6} + \\frac{5}{6} = \\frac{9}{6} = 1\\frac{3}{6} = 1\\frac{1}{2}$), giving $6 + 1\\frac{1}{2} = 7\\frac{1}{2}\\text{ miles}$."
+    },
+    {
+      "id": "q10",
+      "prompt": "Student A evaluates $-10 + 3(-4)$ and gets $-22$. Student B evaluates the same expression and gets $28$. Who is correct, and what error did the other student make?",
+      "options": [
+        { "label": "A", "text": "Student A is correct; Student B added $-10 + 3$ before multiplying by $-4$." },
+        { "label": "B", "text": "Student A is correct; Student B subtracted $3$ instead of adding $3$." },
+        { "label": "C", "text": "Student B is correct; Student A forgot that two negatives make a positive." },
+        { "label": "D", "text": "Student B is correct; Student A multiplied before adding." }
+      ],
+      "answer": "A",
+      "explanation": "Order of operations (PEMDAS) requires multiplying first: $3(-4) = -12$, then $-10 + (-12) = -22$, so Student A is correct. Student B wrongly added $-10 + 3 = -7$ first and then multiplied $(-7)(-4) = 28$."
+    },
+    {
+      "id": "q11",
+      "prompt": "An elevator starts on the lobby floor ($0$), goes up $11$ floors, down $15$ floors, down $3$ floors, and up $4$ floors. The operator claims going up $3$ more floors will return it to the lobby. Is the operator correct?",
+      "options": [
+        { "label": "A", "text": "Yes; the net change is $-3$ floors, and $-3 + 3 = 0$." },
+        { "label": "B", "text": "No; the net change is $-5$ floors, so it needs $5$ floors up." },
+        { "label": "C", "text": "No; the elevator is already $3$ floors above the lobby." },
+        { "label": "D", "text": "No; the net change is $-7$ floors, so it needs $7$ floors up." }
+      ],
+      "answer": "A",
+      "explanation": "Track the net change: $+11 - 15 - 3 + 4 = -3$. The elevator is $3$ floors below the lobby, so going up $3$ floors ($-3 + 3 = 0$) returns it to the lobby."
+    },
+    {
+      "id": "q12",
+      "prompt": "Simplify: $3(4x - 5) + 2x + 9$",
+      "options": [
+        { "label": "A", "text": "$14x + 4$" },
+        { "label": "B", "text": "$14x - 6$" },
+        { "label": "C", "text": "$12x - 6$" },
+        { "label": "D", "text": "$14x - 24$" }
+      ],
+      "answer": "B",
+      "explanation": "Distribute $3$ across $(4x - 5)$ to get $12x - 15$. Then combine like terms: $(12x + 2x) + (-15 + 9) = 14x - 6$."
+    },
+    {
+      "id": "q13",
+      "prompt": "Which expression is equivalent to $6(2x + 4) - 8x - 7$?",
+      "options": [
+        { "label": "A", "text": "$4x - 3$" },
+        { "label": "B", "text": "$4x + 17$" },
+        { "label": "C", "text": "$20x + 17$" },
+        { "label": "D", "text": "$4x + 31$" }
+      ],
+      "answer": "B",
+      "explanation": "Distribute $6$: $6(2x + 4) = 12x + 24$. Then combine like terms: $(12x - 8x) + (24 - 7) = 4x + 17$."
+    },
+    {
+      "id": "q14",
+      "prompt": "Solve for $x$: $5x + 14 = -11$",
+      "options": [
+        { "label": "A", "text": "$x = -5$" },
+        { "label": "B", "text": "$x = 5$" },
+        { "label": "C", "text": "$x = -\\frac{3}{5}$" },
+        { "label": "D", "text": "$x = -25$" }
+      ],
+      "answer": "A",
+      "explanation": "Subtract $14$ from both sides: $5x = -25$. Divide both sides by $5$: $x = -5$."
+    },
+    {
+      "id": "q15",
+      "prompt": "Solve for $x$: $\\frac{3}{4}x - 2 = 13$",
+      "options": [
+        { "label": "A", "text": "$x = 11.25$" },
+        { "label": "B", "text": "$x = 15$" },
+        { "label": "C", "text": "$x = 20$" },
+        { "label": "D", "text": "$x = 14\\frac{2}{3}$" }
+      ],
+      "answer": "C",
+      "explanation": "Add $2$ to both sides: $\\frac{3}{4}x = 15$. Multiply both sides by the reciprocal $\\frac{4}{3}$: $x = 15 \\cdot \\frac{4}{3} = 20$."
+    },
+    {
+      "id": "q16",
+      "prompt": "A streaming music service charges a $\\$22$ setup fee plus $\\$14$ per month. If a customer has paid $\\$120$ in total, how many months $m$ has the customer paid for?",
+      "options": [
+        { "label": "A", "text": "$6$ months" },
+        { "label": "B", "text": "$7$ months" },
+        { "label": "C", "text": "$8$ months" },
+        { "label": "D", "text": "$9$ months" }
+      ],
+      "answer": "B",
+      "explanation": "Write the equation $22 + 14m = 120$. Subtract $22$: $14m = 98$. Divide by $14$: $m = 7$ months."
+    },
+    {
+      "id": "q17",
+      "prompt": "A student solves $-6x + 4 \\le 22$ as follows: Step 1: $-6x \\le 18$. Step 2: $x \\le -3$. What is the error and the correct solution?",
+      "options": [
+        { "label": "A", "text": "In Step 1, subtracting $4$ should give $-6x \\le 26$; correct answer: $x \\le -\\frac{13}{3}$." },
+        { "label": "B", "text": "In Step 2, dividing by $-6$ requires flipping the sign; correct answer: $x \\ge -3$." },
+        { "label": "C", "text": "In Step 2, $18 \\div (-6)$ is $3$, not $-3$; correct answer: $x \\le 3$." },
+        { "label": "D", "text": "There is no error; $x \\le -3$ is correct." }
+      ],
+      "answer": "B",
+      "explanation": "Step 1 is right ($22 - 4 = 18$). In Step 2, dividing both sides by a negative number ($-6$) triggers the Negative Flip Rule, so $\\le$ must flip to $\\ge$, giving $x \\ge -3$."
+    },
+    {
+      "id": "q18",
+      "image": "/images/quizzes/7th-grade-math/semester-1-practice-exam-2/inequality-number-line.svg",
+      "imageAlt": "Number line showing an open circle at -3 with a shaded ray pointing right",
+      "prompt": "Which inequality has the solution shown on the number line?",
+      "options": [
+        { "label": "A", "text": "$-3x + 2 < 11$" },
+        { "label": "B", "text": "$-3x + 2 \\le 11$" },
+        { "label": "C", "text": "$-3x + 2 > 11$" },
+        { "label": "D", "text": "$3x + 2 < -7$" }
+      ],
+      "answer": "A",
+      "explanation": "The open circle at $-3$ pointing right represents $x > -3$. Solving $-3x + 2 < 11$: subtract $2$ to get $-3x < 9$, then divide by $-3$ and flip the sign to get $x > -3$."
+    },
+    {
+      "id": "q19",
+      "prompt": "A band wants to raise at least $\\$450$. It already has $\\$130$ and earns $\\$16$ per T-shirt sold. Which inequality and evaluation of the claim \"19 shirts are enough\" are correct?",
+      "options": [
+        { "label": "A", "text": "$130 + 16s \\ge 450 \\implies s \\ge 20$; $19$ shirts is NOT enough ($\\$434 < \\$450$)." },
+        { "label": "B", "text": "$130 + 16s \\le 450 \\implies s \\le 20$; $19$ shirts is enough." },
+        { "label": "C", "text": "$130 + 16s \\ge 450 \\implies s \\ge 19$; $19$ shirts is enough." },
+        { "label": "D", "text": "$130 + 16s \\ge 450 \\implies s \\ge 21$; $19$ shirts is NOT enough." }
+      ],
+      "answer": "A",
+      "explanation": "Write $130 + 16s \\ge 450$. Subtract $130$ ($16s \\ge 320$) and divide by $16$ to get $s \\ge 20$. Selling $19$ shirts only raises $130 + 16(19) = \\$434$, which is $\\$16$ short of $\\$450$."
+    },
+    {
+      "id": "q20",
+      "prompt": "Print Shop X charges $\\$30$ plus $\\$5$ per poster. Print Shop Y charges $\\$66$ plus $\\$2$ per poster. When do they cost the same, and which shop is cheaper for $15$ posters?",
+      "options": [
+        { "label": "A", "text": "Same at $12$ posters ($\\$90$); Shop X is cheaper for $15$ posters." },
+        { "label": "B", "text": "Same at $12$ posters ($\\$90$); Shop Y is cheaper for $15$ posters ($\\$96$ vs. $\\$105$)." },
+        { "label": "C", "text": "Same at $10$ posters ($\\$80$); Shop Y is cheaper for $15$ posters." },
+        { "label": "D", "text": "Same at $18$ posters ($\\$120$); Shop X is cheaper for $15$ posters." }
+      ],
+      "answer": "B",
+      "explanation": "Set equal: $30 + 5p = 66 + 2p \\to 3p = 36 \\to p = 12$ posters (both cost $\\$90$). For $15$ posters: Shop X costs $30 + 5(15) = \\$105$, while Shop Y costs $66 + 2(15) = \\$96$, so Shop Y is cheaper."
+    },
+    {
+      "id": "q21",
+      "prompt": "What is the simplified ratio of $24:36$, and what is $x$ in the proportion $\\frac{3}{7} = \\frac{x}{35}$?",
+      "options": [
+        { "label": "A", "text": "$2:3$ and $x = 15$" },
+        { "label": "B", "text": "$4:6$ and $x = 15$" },
+        { "label": "C", "text": "$2:3$ and $x = 21$" },
+        { "label": "D", "text": "$3:4$ and $x = 12$" }
+      ],
+      "answer": "A",
+      "explanation": "Divide $24$ and $36$ by their GCF ($12$) to get $2:3$. For $\\frac{3}{7} = \\frac{x}{35}$, since $7 \\times 5 = 35$, multiply the top by $5$: $x = 3 \\times 5 = 15$."
+    },
+    {
+      "id": "q22",
+      "prompt": "A smoothie recipe uses $2\\frac{1}{4}\\text{ cups}$ of berries to make $6$ smoothies. How many cups of berries are needed for $10$ smoothies?",
+      "options": [
+        { "label": "A", "text": "$3\\frac{1}{4}\\text{ cups}$" },
+        { "label": "B", "text": "$3\\frac{1}{2}\\text{ cups}$" },
+        { "label": "C", "text": "$3\\frac{3}{4}\\text{ cups}$" },
+        { "label": "D", "text": "$4\\frac{1}{2}\\text{ cups}$" }
+      ],
+      "answer": "C",
+      "explanation": "Find the amount per smoothie: $2.25 \\div 6 = 0.375\\text{ cups}$ per smoothie. Multiply by $10$: $0.375 \\times 10 = 3.75 = 3\\frac{3}{4}\\text{ cups}$."
+    },
+    {
+      "id": "q23",
+      "prompt": "Market A sells $15\\text{ ounces}$ of almonds for $\\$4.20$. Market B sells $20\\text{ ounces}$ of almonds for $\\$5.20$. Which is the better buy and what is its unit price?",
+      "options": [
+        { "label": "A", "text": "Market A at $\\$0.28$ per ounce" },
+        { "label": "B", "text": "Market A at $\\$0.26$ per ounce" },
+        { "label": "C", "text": "Market B at $\\$0.28$ per ounce" },
+        { "label": "D", "text": "Market B at $\\$0.26$ per ounce" }
+      ],
+      "answer": "D",
+      "explanation": "Divide price by ounces: Market A is $\\$4.20 \\div 15 = \\$0.28\\text{/oz}$, while Market B is $\\$5.20 \\div 20 = \\$0.26\\text{/oz}$. Market B costs less per ounce, so it is the better buy."
+    },
+    {
+      "id": "q24",
+      "table": {
+        "rows": [
+          { "header": "$x$", "cells": ["$3$", "$6$", "$9$", "$12$"] },
+          { "header": "$y$", "cells": ["$12$", "$24$", "$36$", "$48$"] }
+        ]
+      },
+      "prompt": "Is the relationship in the table proportional? If so, what is the constant of proportionality $k$ and equation?",
+      "options": [
+        { "label": "A", "text": "Yes; $k = 4$ and $y = 4x$" },
+        { "label": "B", "text": "Yes; $k = 3$ and $y = 3x$" },
+        { "label": "C", "text": "Yes; $k = 12$ and $y = 12x$" },
+        { "label": "D", "text": "No; the relationship is not proportional." }
+      ],
+      "answer": "A",
+      "explanation": "Check $\\frac{y}{x}$ for every column: $\\frac{12}{3} = 4$, $\\frac{24}{6} = 4$, $\\frac{36}{9} = 4$, and $\\frac{48}{12} = 4$. Since every ratio equals $4$, the relationship is proportional with $k = 4$ and $y = 4x$."
+    },
+    {
+      "id": "q25",
+      "image": "/images/quizzes/7th-grade-math/semester-1-practice-exam-2/proportional-graph.svg",
+      "imageAlt": "Proportional graph of hours vs miles passing through (0, 0) and (4, 24)",
+      "prompt": "Use the graph of a bike ride to write the equation and explain the meaning of the point $(4, 24)$.",
+      "options": [
+        { "label": "A", "text": "$y = 4x$; biking $4$ miles takes $24$ hours." },
+        { "label": "B", "text": "$y = 6x$; biking for $4$ hours covers $24$ miles." },
+        { "label": "C", "text": "$y = 24x$; biking for $4$ hours covers $24$ miles." },
+        { "label": "D", "text": "$y = \\frac{1}{6}x$; biking for $24$ hours covers $4$ miles." }
+      ],
+      "answer": "B",
+      "explanation": "The line passes through $(0, 0)$ and $(4, 24)$, so $k = \\frac{24}{4} = 6$ miles per hour and the equation is $y = 6x$. Because $x$ is hours and $y$ is miles, $(4, 24)$ means $4$ hours of biking covers $24$ miles."
+    },
+    {
+      "id": "q26",
+      "prompt": "A blueprint uses the scale $1\\text{ inch} = 10\\text{ feet}$. A school library measures $2.5\\text{ inches}$ by $4\\text{ inches}$ on the blueprint. What are its actual dimensions and area?",
+      "options": [
+        { "label": "A", "text": "$25\\text{ ft}$ by $40\\text{ ft}$; area $= 130\\text{ ft}^2$" },
+        { "label": "B", "text": "$25\\text{ ft}$ by $40\\text{ ft}$; area $= 100\\text{ ft}^2$" },
+        { "label": "C", "text": "$20\\text{ ft}$ by $40\\text{ ft}$; area $= 800\\text{ ft}^2$" },
+        { "label": "D", "text": "$25\\text{ ft}$ by $40\\text{ ft}$; area $= 1{,}000\\text{ ft}^2$" }
+      ],
+      "answer": "D",
+      "explanation": "Multiply each blueprint measurement by $10$: $2.5 \\times 10 = 25\\text{ ft}$ and $4 \\times 10 = 40\\text{ ft}$. Actual area $= 25 \\times 40 = 1{,}000\\text{ ft}^2$."
+    },
+    {
+      "id": "q27",
+      "prompt": "A $3\\text{ m}$ by $5\\text{ m}$ garden bed is scaled by a factor of $4$. Which statement accurately describes the new perimeter and area?",
+      "options": [
+        { "label": "A", "text": "Both perimeter and area multiply by $4$." },
+        { "label": "B", "text": "Perimeter multiplies by $4$ ($16 \\to 64\\text{ m}$), and area multiplies by $16$ ($15 \\to 240\\text{ m}^2$)." },
+        { "label": "C", "text": "Perimeter multiplies by $4$ ($16 \\to 64\\text{ m}$), and area multiplies by $8$ ($15 \\to 120\\text{ m}^2$)." },
+        { "label": "D", "text": "Perimeter multiplies by $16$ ($16 \\to 256\\text{ m}$), and area multiplies by $4$ ($15 \\to 60\\text{ m}^2$)." }
+      ],
+      "answer": "B",
+      "explanation": "The new dimensions are $12\\text{ m}$ by $20\\text{ m}$. Original perimeter $= 2(3 + 5) = 16\\text{ m}$; new perimeter $= 2(12 + 20) = 64\\text{ m}$ ($4\\times$). Original area $= 3 \\times 5 = 15\\text{ m}^2$; new area $= 12 \\times 20 = 240\\text{ m}^2$ ($4^2 = 16\\times$)."
+    }
+  ]
+}
