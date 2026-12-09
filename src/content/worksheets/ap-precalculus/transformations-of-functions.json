@@ -1,0 +1,456 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Transformations of Functions",
+  "subtitle": "Identify and apply translations, reflections, and dilations across equations, value tables, piecewise graphs, domains, and ranges.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Topic 1.12 · Sep 30",
+  "order": 11,
+  "footer": "11th Grade Precalculus · Transformations of Functions",
+  "keyConcepts": [
+    {
+      "term": "Transformation Form $a\\,f(b(x - h)) + k$",
+      "definition": "Changes outside $f$ ($a$ and $k$) act vertically on $y$-values in the order written. Changes inside $f$ ($b$ and $h$) act horizontally on $x$-values in the opposite direction."
+    },
+    {
+      "term": "Horizontal Dilations Work by Reciprocal",
+      "definition": "In $f(bx)$, every $x$-coordinate is multiplied by $\\frac{1}{b}$. For example, $f(2x)$ compresses horizontally by $\\frac{1}{2}$, while $f\\left(\\frac{x}{3}\\right)$ stretches horizontally by $3$."
+    },
+    {
+      "term": "Reflections",
+      "definition": "A negative sign outside, $-f(x)$, negates $y$-values and reflects the graph over the $x$-axis. A negative sign inside, $f(-x)$, negates $x$-values and reflects the graph over the $y$-axis."
+    },
+    {
+      "term": "Additive vs. Multiplicative Transformations",
+      "definition": "Translations ($+k$ or $x - h$) are additive shifts, whereas dilations and reflections ($a\\cdot f$ or $b\\cdot x$) are multiplicative scalings."
+    },
+    {
+      "term": "Transforming Domain & Range",
+      "definition": "For the domain of $f(b(x - h))$, place $b(x - h)$ between the original domain endpoints and solve for $x$. For the range of $a\\,f(\\dots) + k$, apply $y \\mapsto ay + k$ to both original range endpoints (and swap the bounds if $a < 0$)."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Describing Transformations from Equations",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1",
+          "stem": "Describe the transformations applied to the graph of $f$ to obtain $g(x) = \\frac{1}{2}f(x + 2) + 5$.",
+          "answer": "Vertical dilation by a factor of $\\frac{1}{2}$, horizontal translation left $2$ units, and vertical translation up $5$ units",
+          "steps": [
+            "The factor $\\frac{1}{2}$ outside $f$ multiplies every output by $\\frac{1}{2}$, giving a vertical dilation by a factor of $\\frac{1}{2}$.",
+            "The $+2$ inside the parentheses ($x + 2 = x - (-2)$) shifts inputs in the opposite direction, giving a horizontal translation left $2$ units.",
+            "The $+5$ outside $f$ adds $5$ to every output, giving a vertical translation up $5$ units."
+          ]
+        },
+        {
+          "ref": "Question 2",
+          "stem": "Describe the transformations applied to the graph of $h$ to obtain $k(x) = 4h\\left(\\frac{x}{3}\\right) - 1$.",
+          "answer": "Vertical dilation by a factor of $4$, horizontal dilation by a factor of $3$, and vertical translation down $1$ unit",
+          "steps": [
+            "The factor $4$ outside $h$ produces a vertical dilation by a factor of $4$.",
+            "Inside $h$, we have $b = \\frac{1}{3}$. Because horizontal dilations use the reciprocal $\\frac{1}{b}$, the horizontal dilation factor is $\\frac{1}{1/3} = 3$.",
+            "The $-1$ outside $h$ gives a vertical translation down $1$ unit."
+          ],
+          "tip": "Horizontal changes work opposite to what appears inside the parentheses: $\\frac{x}{3}$ stretches the graph horizontally by a factor of $3$, not $\\frac{1}{3}$."
+        },
+        {
+          "ref": "Question 3",
+          "stem": "Describe the transformations applied to the graph of $p$ to obtain $r(x) = -3p(4x)$.",
+          "answer": "Vertical dilation by a factor of $3$ with a reflection over the $x$-axis (vertical dilation by $-3$), and a horizontal dilation by a factor of $\\frac{1}{4}$",
+          "steps": [
+            "The $-3$ outside $p$ scales outputs by $3$ and flips their signs, giving a vertical dilation by a factor of $3$ and a reflection over the $x$-axis.",
+            "Inside $p$, $b = 4$, so taking the reciprocal $\\frac{1}{b} = \\frac{1}{4}$ gives a horizontal dilation by a factor of $\\frac{1}{4}$."
+          ]
+        },
+        {
+          "ref": "Question 4",
+          "stem": "Describe the transformations applied to the graph of $m$ to obtain $n(x) = 5 - m(-x)$.",
+          "answer": "Reflection over the $y$-axis, reflection over the $x$-axis, and vertical translation up $5$ units",
+          "steps": [
+            "Rewrite the equation in standard order: $n(x) = -m(-x) + 5$.",
+            "The negative sign inside, $-x$, negates the input and reflects the graph over the $y$-axis.",
+            "The negative sign outside, $-m(\\dots)$, negates the output and reflects the graph over the $x$-axis.",
+            "The $+5$ outside shifts every output up $5$ units."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Evaluating Tables & Writing Equations",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 5a",
+          "stem": "Use the table of values for $f$ below. Let $g(x) = 2f\\left(\\frac{x}{2}\\right) - 3$. Find $g(-10)$.",
+          "table": {
+            "headers": ["$x$", "$-20$", "$-10$", "$-5$", "$0$", "$2$", "$4$", "$6$"],
+            "rows": [
+              {
+                "header": "$f(x)$",
+                "cells": ["$8$", "$-3$", "$2$", "$6$", "$-4$", "$-1$", "$9$"]
+              }
+            ]
+          },
+          "answer": "$1$",
+          "steps": [
+            "Substitute $x = -10$ into the formula for $g$: $g(-10) = 2f\\left(\\frac{-10}{2}\\right) - 3 = 2f(-5) - 3$.",
+            "Look up $f(-5)$ in the table: $f(-5) = 2$.",
+            "Evaluate the expression: $2(2) - 3 = 4 - 3 = 1$."
+          ],
+          "tip": "Always replace $f(-5)$ with the table's output value $2$ before multiplying—never multiply the input $-5$ directly."
+        },
+        {
+          "ref": "Question 5b",
+          "stem": "Use the same table of values for $f$ below, with $g(x) = 2f\\left(\\frac{x}{2}\\right) - 3$. Find $g(0)$.",
+          "table": {
+            "headers": ["$x$", "$-20$", "$-10$", "$-5$", "$0$", "$2$", "$4$", "$6$"],
+            "rows": [
+              {
+                "header": "$f(x)$",
+                "cells": ["$8$", "$-3$", "$2$", "$6$", "$-4$", "$-1$", "$9$"]
+              }
+            ]
+          },
+          "answer": "$9$",
+          "steps": [
+            "Substitute $x = 0$: $g(0) = 2f\\left(\\frac{0}{2}\\right) - 3 = 2f(0) - 3$.",
+            "From the table, $f(0) = 6$.",
+            "Compute $2(6) - 3 = 12 - 3 = 9$."
+          ]
+        },
+        {
+          "ref": "Question 6a",
+          "stem": "Use the table of values for $f$ below. Let $h(x) = 4 - f(x - 2)$. Find $h(2)$.",
+          "table": {
+            "headers": ["$x$", "$-20$", "$-10$", "$-5$", "$0$", "$2$", "$4$", "$6$"],
+            "rows": [
+              {
+                "header": "$f(x)$",
+                "cells": ["$8$", "$-3$", "$2$", "$6$", "$-4$", "$-1$", "$9$"]
+              }
+            ]
+          },
+          "answer": "$-2$",
+          "steps": [
+            "Substitute $x = 2$: $h(2) = 4 - f(2 - 2) = 4 - f(0)$.",
+            "From the table, $f(0) = 6$.",
+            "Subtract: $4 - 6 = -2$."
+          ]
+        },
+        {
+          "ref": "Question 6b",
+          "stem": "Use the same table of values for $f$ below, with $h(x) = 4 - f(x - 2)$. Find $h(4)$.",
+          "table": {
+            "headers": ["$x$", "$-20$", "$-10$", "$-5$", "$0$", "$2$", "$4$", "$6$"],
+            "rows": [
+              {
+                "header": "$f(x)$",
+                "cells": ["$8$", "$-3$", "$2$", "$6$", "$-4$", "$-1$", "$9$"]
+              }
+            ]
+          },
+          "answer": "$8$",
+          "steps": [
+            "Substitute $x = 4$: $h(4) = 4 - f(4 - 2) = 4 - f(2)$.",
+            "From the table, $f(2) = -4$.",
+            "Subtract carefully: $4 - (-4) = 4 + 4 = 8$."
+          ]
+        },
+        {
+          "ref": "Question 7",
+          "stem": "Write an equation for $k(x)$ in the form $k(x) = a\\,h(bx) + c$ after applying a horizontal dilation by a factor of $4$, a vertical dilation by a factor of $\\frac{1}{2}$, and a vertical translation up $3$ units to $h(x)$. State the values of $a$, $b$, and $c$.",
+          "answer": "$k(x) = \\frac{1}{2}h\\left(\\frac{1}{4}x\\right) + 3$, with $a = \\frac{1}{2}$, $b = \\frac{1}{4}$, and $c = 3$",
+          "steps": [
+            "A horizontal dilation by a factor of $4$ means $b$ is the reciprocal $\\frac{1}{4}$, giving $h\\left(\\frac{1}{4}x\\right)$.",
+            "A vertical dilation by a factor of $\\frac{1}{2}$ puts $a = \\frac{1}{2}$ in front: $\\frac{1}{2}h\\left(\\frac{1}{4}x\\right)$.",
+            "A vertical translation up $3$ units adds $c = 3$ at the end: $k(x) = \\frac{1}{2}h\\left(\\frac{1}{4}x\\right) + 3$."
+          ],
+          "tip": "When writing $k(x)$ in terms of $h$, make sure the function name inside the formula is the original function $h$, not $k$."
+        }
+      ]
+    },
+    {
+      "heading": "Transforming Piecewise Graphs, Domains & Ranges",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 8",
+          "stem": "The graph of $f$ consists of a horizontal segment from $(-4, 1)$ to $(-2, 1)$, a lower semicircle centered at $(0, 1)$ with radius $2$ passing through $(0, -1)$ and ending at $(2, 1)$, and a line segment from $(2, 1)$ to $(3, -3)$. Find the transformed key points, new domain, and semicircle center for $g(x) = f(x - 2)$.",
+          "answer": "Key points: $(-2, 1), (0, 1), (2, -1), (4, 1), (5, -3)$; domain: $-2 \\le x \\le 5$; semicircle centered at $(2, 1)$",
+          "steps": [
+            "The expression $f(x - 2)$ translates the graph right $2$ units, so each point transforms by $(x, y) \\mapsto (x + 2, y)$.",
+            "Apply the rule to the five key points: $(-4, 1) \\to (-2, 1)$, $(-2, 1) \\to (0, 1)$, $(0, -1) \\to (2, -1)$, $(2, 1) \\to (4, 1)$, and $(3, -3) \\to (5, -3)$.",
+            "The domain shifts from $-4 \\le x \\le 3$ to $-2 \\le x \\le 5$, and the lower semicircle of radius $2$ is now centered at $(2, 1)$."
+          ]
+        },
+        {
+          "ref": "Question 9",
+          "stem": "Using the same graph of $f$ with key points $(-4, 1)$, $(-2, 1)$, $(0, -1)$, $(2, 1)$, and $(3, -3)$, find the transformed key points, new domain, and shape description for $h(x) = 2f(x + 1)$.",
+          "answer": "Key points: $(-5, 2), (-3, 2), (-1, -2), (1, 2), (2, -6)$; domain: $-5 \\le x \\le 2$; lower half-ellipse centered at $(-1, 2)$ with bottom at $(-1, -2)$",
+          "steps": [
+            "The $+1$ inside shifts left $1$ unit ($x \\mapsto x - 1$), and the $2$ outside stretches vertically by $2$ ($y \\mapsto 2y$), giving $(x, y) \\mapsto (x - 1, 2y)$.",
+            "Transform each key point: $(-4, 1) \\to (-5, 2)$, $(-2, 1) \\to (-3, 2)$, $(0, -1) \\to (-1, -2)$, $(2, 1) \\to (1, 2)$, and $(3, -3) \\to (2, -6)$.",
+            "The domain becomes $-5 \\le x \\le 2$, and the lower semicircle stretches vertically into a lower half-ellipse centered at $(-1, 2)$ reaching down to $(-1, -2)$."
+          ]
+        },
+        {
+          "ref": "Question 10",
+          "stem": "Using the same graph of $f$ with key points $(-4, 1)$, $(-2, 1)$, $(0, -1)$, $(2, 1)$, and $(3, -3)$, find the transformed key points and curve orientation for $k(x) = -2f(x) + 1$.",
+          "answer": "Key points: $(-4, -1), (-2, -1), (0, 3), (2, -1), (3, 7)$; domain stays $-4 \\le x \\le 3$; upper half-ellipse opening downward with top at $(0, 3)$",
+          "steps": [
+            "Both transformations are outside $f$, so $x$-values stay unchanged and $y$-values follow $(x, y) \\mapsto (x, -2y + 1)$.",
+            "Transform each key point: $(-4, 1) \\to (-4, -1)$, $(-2, 1) \\to (-2, -1)$, $(0, -1) \\to (0, 3)$, $(2, 1) \\to (2, -1)$, and $(3, -3) \\to (3, 7)$.",
+            "Because multiplying by $-2$ reflects the graph over the $x$-axis, the half-ellipse flips upside down and opens downward with its peak at $(0, 3)$."
+          ]
+        },
+        {
+          "ref": "Question 11",
+          "stem": "Using the same graph of $f$ with key points $(-4, 1)$, $(-2, 1)$, $(0, -1)$, $(2, 1)$, and $(3, -3)$, find the transformed key points and new domain for $p(x) = f(-x)$.",
+          "answer": "Key points: $(-3, -3), (-2, 1), (0, -1), (2, 1), (4, 1)$; domain: $-3 \\le x \\le 4$",
+          "steps": [
+            "The negative sign inside, $f(-x)$, reflects the graph across the $y$-axis using $(x, y) \\mapsto (-x, y)$.",
+            "Negate each $x$-coordinate: $(-4, 1) \\to (4, 1)$, $(-2, 1) \\to (2, 1)$, $(0, -1) \\to (0, -1)$, $(2, 1) \\to (-2, 1)$, and $(3, -3) \\to (-3, -3)$.",
+            "Reading left to right, the domain flips from $-4 \\le x \\le 3$ to $-3 \\le x \\le 4$."
+          ]
+        },
+        {
+          "ref": "Question 12",
+          "stem": "Using the same graph of $f$ with key points $(-4, 1)$, $(-2, 1)$, $(0, -1)$, $(2, 1)$, and $(3, -3)$, find the transformed key points and new domain for $m(x) = f(2x)$.",
+          "answer": "Key points: $(-2, 1), (-1, 1), (0, -1), (1, 1), (1.5, -3)$; domain: $-2 \\le x \\le 1.5$",
+          "steps": [
+            "The coefficient $b = 2$ inside $f$ creates a horizontal dilation by $\\frac{1}{2}$, transforming points via $(x, y) \\mapsto \\left(\\frac{x}{2}, y\\right)$.",
+            "Halve each $x$-coordinate: $(-4, 1) \\to (-2, 1)$, $(-2, 1) \\to (-1, 1)$, $(0, -1) \\to (0, -1)$, $(2, 1) \\to (1, 1)$, and $(3, -3) \\to (1.5, -3)$.",
+            "The domain compresses from $-4 \\le x \\le 3$ to $-2 \\le x \\le 1.5$."
+          ],
+          "tip": "Check the rightmost endpoint on the original graph carefully: its coordinates are $(3, -3)$, so halving its $x$-value gives $(1.5, -3)$."
+        },
+        {
+          "ref": "Question 13",
+          "stem": "Suppose $h$ has domain $-4 \\le x \\le 7$ and range $-6 \\le y \\le 0$. Find the domain and range of $g(x) = 3h(x - 2)$.",
+          "answer": "Domain: $-2 \\le x \\le 9$; Range: $-18 \\le y \\le 0$",
+          "steps": [
+            "For the domain, place the inner expression $x - 2$ between the original domain bounds: $-4 \\le x - 2 \\le 7$.",
+            "Add $2$ to all three parts: $-2 \\le x \\le 9$.",
+            "For the range, multiply the original range endpoints by $3$: $3(-6) = -18$ and $3(0) = 0$, giving $-18 \\le y \\le 0$."
+          ]
+        },
+        {
+          "ref": "Question 14",
+          "stem": "Suppose $k$ has domain $2 \\le x \\le 14$ and range $-3 \\le y \\le 2$. Find the domain and range of $r(x) = -2k(2x)$.",
+          "answer": "Domain: $1 \\le x \\le 7$; Range: $-4 \\le y \\le 6$",
+          "steps": [
+            "For the domain, set $2 \\le 2x \\le 14$ and divide by $2$ to get $1 \\le x \\le 7$.",
+            "For the range, multiply the original range endpoints by $-2$: $-2(-3) = 6$ and $-2(2) = -4$.",
+            "Write the range from least to greatest: $-4 \\le y \\le 6$."
+          ]
+        },
+        {
+          "ref": "Question 15",
+          "stem": "Suppose $f$ has domain $-6 \\le x \\le 4$ and range $-10 \\le y \\le 3$. Find the domain and range of $p(x) = 5 - 3f(2(x + 1))$.",
+          "answer": "Domain: $-4 \\le x \\le 1$; Range: $-4 \\le y \\le 35$",
+          "steps": [
+            "For the domain, solve $-6 \\le 2(x + 1) \\le 4$.",
+            "Divide by $2$ to get $-3 \\le x + 1 \\le 2$, then subtract $1$ to get $-4 \\le x \\le 1$.",
+            "For the range, substitute both original range endpoints into $5 - 3y$: at $y = -10$, $5 - 3(-10) = 35$; at $y = 3$, $5 - 3(3) = -4$.",
+            "Ordering from least to greatest gives $-4 \\le y \\le 35$."
+          ],
+          "tip": "Be sure to finish solving the two-sided inequality for $x$ and evaluate both range endpoints completely, then write the final range from smallest to largest."
+        }
+      ]
+    },
+    {
+      "heading": "Mixed Six — Topic 1.12 Review",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Mixed Six Q1a",
+          "stem": "Identify the transformation applied to $f(x)$ to produce $g(x) = f(x) + 4$.",
+          "answer": "Vertical translation up $4$ units",
+          "steps": [
+            "Adding $4$ outside $f(x)$ increases every output value by $4$, shifting the graph up $4$ units."
+          ]
+        },
+        {
+          "ref": "Mixed Six Q1b",
+          "stem": "Identify the transformation applied to $f(x)$ to produce $g(x) = f(x - 4)$.",
+          "answer": "Horizontal translation right $4$ units",
+          "steps": [
+            "Subtracting $4$ inside $f(x - 4)$ shifts the graph in the positive $x$-direction, $4$ units to the right."
+          ]
+        },
+        {
+          "ref": "Mixed Six Q1c",
+          "stem": "Identify the transformation applied to $f(x)$ to produce $g(x) = 4f(x)$.",
+          "answer": "Vertical dilation by a factor of $4$",
+          "steps": [
+            "Multiplying $f(x)$ by $4$ on the outside scales every output by $4$, stretching the graph vertically by a factor of $4$."
+          ]
+        },
+        {
+          "ref": "Mixed Six Q2a",
+          "stem": "Use the table of values for $g$ below. Let $f(x) = 2g(x) + 3$. Find $f(-1)$.",
+          "table": {
+            "headers": ["$x$", "$-2$", "$-1$", "$0$", "$1$", "$2$"],
+            "rows": [
+              {
+                "header": "$g(x)$",
+                "cells": ["$-1$", "$2$", "$3$", "$-2$", "$-4$"]
+              }
+            ]
+          },
+          "answer": "$7$",
+          "steps": [
+            "Substitute $x = -1$: $f(-1) = 2g(-1) + 3$.",
+            "From the table, $g(-1) = 2$, so $f(-1) = 2(2) + 3 = 7$."
+          ]
+        },
+        {
+          "ref": "Mixed Six Q2b",
+          "stem": "Use the same table of values for $g$ below, with $f(x) = 2g(x) + 3$. Find the value of $a$ such that $f(a) = -5$.",
+          "table": {
+            "headers": ["$x$", "$-2$", "$-1$", "$0$", "$1$", "$2$"],
+            "rows": [
+              {
+                "header": "$g(x)$",
+                "cells": ["$-1$", "$2$", "$3$", "$-2$", "$-4$"]
+              }
+            ]
+          },
+          "answer": "$a = 2$",
+          "steps": [
+            "Set the formula equal to $-5$: $2g(a) + 3 = -5$.",
+            "Solve for $g(a)$: $2g(a) = -8 \\implies g(a) = -4$.",
+            "Look in the $g(x)$ row of the table for $-4$: $g(2) = -4$, so $a = 2$."
+          ]
+        },
+        {
+          "ref": "Mixed Six Q3a",
+          "stem": "Given the parent function $f(x) = \\frac{1}{x}$, classify the transformed function $g(x) = \\frac{3}{x + 1}$ as involving additive transformations only (A), multiplicative transformations only (M), or both (B).",
+          "options": [
+            { "label": "A", "text": "Additive transformation only (translation)" },
+            { "label": "M", "text": "Multiplicative transformation only (dilation or reflection)" },
+            { "label": "B", "text": "Both additive and multiplicative transformations" }
+          ],
+          "answer": "B — Both additive and multiplicative transformations",
+          "steps": [
+            "Rewrite $g(x)$ in terms of $f$: $g(x) = \\frac{3}{x + 1} = 3f(x + 1)$.",
+            "Multiplying by $3$ is a multiplicative transformation (vertical dilation), and adding $1$ inside is an additive transformation (left shift).",
+            "Since both types appear, the answer is B."
+          ]
+        },
+        {
+          "ref": "Mixed Six Q3b",
+          "stem": "Given the parent function $f(x) = \\frac{1}{x}$, classify the transformed function $g(x) = \\frac{1}{x} - 5$ as involving additive transformations only (A), multiplicative transformations only (M), or both (B).",
+          "options": [
+            { "label": "A", "text": "Additive transformation only (translation)" },
+            { "label": "M", "text": "Multiplicative transformation only (dilation or reflection)" },
+            { "label": "B", "text": "Both additive and multiplicative transformations" }
+          ],
+          "answer": "A — Additive transformation only",
+          "steps": [
+            "Rewrite $g(x)$ in terms of $f$: $g(x) = \\frac{1}{x} - 5 = f(x) - 5$.",
+            "Subtracting $5$ outside is solely an additive shift down $5$ units, so the answer is A."
+          ]
+        },
+        {
+          "ref": "Mixed Six Q3c",
+          "stem": "Given the parent function $f(x) = \\frac{1}{x}$, classify the transformed function $g(x) = \\frac{5}{x + 1} - 2$ as involving additive transformations only (A), multiplicative transformations only (M), or both (B).",
+          "options": [
+            { "label": "A", "text": "Additive transformation only (translation)" },
+            { "label": "M", "text": "Multiplicative transformation only (dilation or reflection)" },
+            { "label": "B", "text": "Both additive and multiplicative transformations" }
+          ],
+          "answer": "B — Both additive and multiplicative transformations",
+          "steps": [
+            "Rewrite $g(x)$ in terms of $f$: $g(x) = \\frac{5}{x + 1} - 2 = 5f(x + 1) - 2$.",
+            "Multiplying by $5$ is multiplicative, while $+1$ inside and $-2$ outside are additive shifts, so the answer is B."
+          ]
+        },
+        {
+          "ref": "Mixed Six Q3d",
+          "stem": "Given the parent function $f(x) = \\frac{1}{x}$, classify the transformed function $g(x) = \\frac{1}{5x}$ as involving additive transformations only (A), multiplicative transformations only (M), or both (B).",
+          "options": [
+            { "label": "A", "text": "Additive transformation only (translation)" },
+            { "label": "M", "text": "Multiplicative transformation only (dilation or reflection)" },
+            { "label": "B", "text": "Both additive and multiplicative transformations" }
+          ],
+          "answer": "M — Multiplicative transformation only",
+          "steps": [
+            "Rewrite $g(x)$ in terms of $f$: $g(x) = \\frac{1}{5x} = f(5x)$.",
+            "Multiplying the input $x$ by $5$ is solely a multiplicative transformation (horizontal dilation by $\\frac{1}{5}$), so the answer is M."
+          ]
+        },
+        {
+          "ref": "Mixed Six Q4",
+          "stem": "Use the table of values for $h$ below. The function $g$ is formed from $h$ by a horizontal dilation by a factor of $3$ and a vertical dilation by a factor of $2$. Write an equation for $g(x)$ in terms of $h$, and verify that $g(3) = 16$.",
+          "table": {
+            "headers": ["$x$", "$-1$", "$0$", "$1$", "$2$", "$3$"],
+            "rows": [
+              {
+                "header": "$h(x)$",
+                "cells": ["$17$", "$13$", "$8$", "$5$", "$2$"]
+              }
+            ]
+          },
+          "answer": "$g(x) = 2h\\left(\\frac{1}{3}x\\right)$, and $g(3) = 2h(1) = 2(8) = 16$",
+          "steps": [
+            "A horizontal dilation by a factor of $3$ uses $b = \\frac{1}{3}$ inside the function, and a vertical dilation by a factor of $2$ uses $a = 2$ outside.",
+            "This gives the equation $g(x) = 2h\\left(\\frac{1}{3}x\\right)$.",
+            "Verify at $x = 3$: $g(3) = 2h\\left(\\frac{1}{3} \\cdot 3\\right) = 2h(1)$.",
+            "From the table, $h(1) = 8$, so $g(3) = 2(8) = 16$."
+          ]
+        },
+        {
+          "ref": "Mixed Six Q5a",
+          "stem": "Use the table of values for $g$ below. Let $f(x) = 3g(2(x + 1)) + 4$. Find $f(-2)$.",
+          "table": {
+            "headers": ["$x$", "$-2$", "$-1$", "$0$", "$1$", "$2$"],
+            "rows": [
+              {
+                "header": "$g(x)$",
+                "cells": ["$-1$", "$2$", "$3$", "$-2$", "$-4$"]
+              }
+            ]
+          },
+          "answer": "$1$",
+          "steps": [
+            "Substitute $x = -2$: $f(-2) = 3g(2(-2 + 1)) + 4 = 3g(2(-1)) + 4 = 3g(-2) + 4$.",
+            "From the table, $g(-2) = -1$.",
+            "Compute $3(-1) + 4 = -3 + 4 = 1$."
+          ]
+        },
+        {
+          "ref": "Mixed Six Q5b",
+          "stem": "Use the same table of values for $g$ below, with $f(x) = 3g(2(x + 1)) + 4$. Find the value of $a$ such that $f(a) = -8$.",
+          "table": {
+            "headers": ["$x$", "$-2$", "$-1$", "$0$", "$1$", "$2$"],
+            "rows": [
+              {
+                "header": "$g(x)$",
+                "cells": ["$-1$", "$2$", "$3$", "$-2$", "$-4$"]
+              }
+            ]
+          },
+          "answer": "$a = 0$",
+          "steps": [
+            "Set the equation equal to $-8$: $3g(2(a + 1)) + 4 = -8$.",
+            "Isolate $g$: $3g(2(a + 1)) = -12 \\implies g(2(a + 1)) = -4$.",
+            "From the table, $g(2) = -4$, so the input inside $g$ must equal $2$: $2(a + 1) = 2$.",
+            "Divide by $2$ to get $a + 1 = 1$, which gives $a = 0$."
+          ]
+        },
+        {
+          "ref": "Mixed Six Q6",
+          "stem": "Sophie wanted to transform $f(x)$ using a horizontal dilation by a factor of $5$, a vertical dilation by a factor of $3$, and a horizontal translation right $4$ units, and she wrote $g(x) = 3f(5(x - 4))$. Identify Sophie's error and write the correct equation for $g(x)$.",
+          "answer": "Sophie used $b = 5$ instead of $b = \\frac{1}{5}$; the correct equation is $g(x) = 3f\\left(\\frac{1}{5}(x - 4)\\right)$",
+          "steps": [
+            "A horizontal dilation by a factor of $5$ stretches $x$-values by $5$, which requires the reciprocal coefficient $b = \\frac{1}{5}$ inside $f$.",
+            "Sophie wrote $b = 5$, which would compress the graph horizontally by a factor of $\\frac{1}{5}$ instead of stretching it by $5$.",
+            "Keeping the vertical dilation $a = 3$ and the shift right $4$ ($x - 4$), the corrected equation is $g(x) = 3f\\left(\\frac{1}{5}(x - 4)\\right)$."
+          ]
+        }
+      ]
+    }
+  ]
+}

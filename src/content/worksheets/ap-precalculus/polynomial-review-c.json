@@ -1,0 +1,194 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Polynomial Review (Set C)",
+  "subtitle": "Use turning points, endpoints, and x-intercepts to find extrema, intervals of increase and decrease, and zeros of polynomial functions on restricted domains.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Unit 1 Review · Aug 31",
+  "order": 8,
+  "footer": "11th Grade Precalculus · Polynomial Review (Set C)",
+  "keyConcepts": [
+    {
+      "term": "Relative (Local) Minimum & Maximum",
+      "definition": "A turning point where a graph changes direction. A relative minimum is a valley where the graph switches from decreasing to increasing, while a relative maximum is a peak where it switches from increasing to decreasing."
+    },
+    {
+      "term": "Absolute Minimum & Maximum",
+      "definition": "The lowest or highest output value across the entire stated domain. On a closed interval, an absolute extremum can occur either at an interior turning point or at one of the interval's endpoints."
+    },
+    {
+      "term": "Intervals of Increase & Decrease",
+      "definition": "The open $x$-intervals where a graph moves upward (increasing) or downward (decreasing) as you trace from left to right. Turning points divide the domain into these intervals."
+    },
+    {
+      "term": "Zeros ($x$-Intercepts)",
+      "definition": "The input values $x$ where $f(x) = 0$. Graphically, they are the $x$-coordinates where the curve crosses or touches the $x$-axis within the given domain."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Question 1 — Cubic Polynomial on [-3, 3]",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1a",
+          "stem": "Consider the cubic polynomial $f(x) = -1.215x^3 + 2.31x^2 + 5.2x + 3.1$ on the restricted domain $-3 \\le x \\le 3$. Its graph has two turning points at approximately $(-0.718, 1.007)$ and $(1.986, 13.021)$, starting high near $x = -3$, dipping to the first turning point, rising to the second turning point, and falling toward $x = 3$. At what $x$-value does $f$ have a relative minimum?",
+          "answer": "$x \\approx -0.718$",
+          "steps": [
+            "A relative minimum occurs at a turning point where the graph changes from decreasing (moving down) to increasing (moving up).",
+            "Tracing from left to right, the graph decreases from $x = -3$ down to $(-0.718, 1.007)$ and then rises toward $(1.986, 13.021)$.",
+            "Because the graph switches from decreasing to increasing at the valley $(-0.718, 1.007)$, the relative minimum occurs at $x \\approx -0.718$."
+          ]
+        },
+        {
+          "ref": "Question 1b",
+          "stem": "For the same cubic polynomial $f(x) = -1.215x^3 + 2.31x^2 + 5.2x + 3.1$ on $-3 \\le x \\le 3$, with turning points at approximately $(-0.718, 1.007)$ (a valley) and $(1.986, 13.021)$ (a peak), at what $x$-value does $f$ have a relative maximum?",
+          "answer": "$x \\approx 1.986$",
+          "steps": [
+            "A relative maximum occurs at a turning point where the graph changes from increasing (moving up) to decreasing (moving down).",
+            "The graph rises to the peak $(1.986, 13.021)$ and then falls toward the right endpoint $x = 3$.",
+            "Therefore, the relative maximum occurs at $x \\approx 1.986$."
+          ]
+        },
+        {
+          "ref": "Question 1c",
+          "stem": "For $f(x) = -1.215x^3 + 2.31x^2 + 5.2x + 3.1$ on $-3 \\le x \\le 3$, with turning points at approximately $(-0.718, 1.007)$ and $(1.986, 13.021)$, on what open interval(s) is $f$ increasing?",
+          "answer": "$(-0.718, 1.986)$",
+          "steps": [
+            "Trace the graph from left to right across the domain $-3 \\le x \\le 3$ and look for where the $y$-values go up.",
+            "The curve falls from $x = -3$ to $x \\approx -0.718$, then rises from $x \\approx -0.718$ to $x \\approx 1.986$, and finally falls from $x \\approx 1.986$ to $x = 3$.",
+            "Writing the rising section as an open $x$-interval gives $(-0.718, 1.986)$."
+          ]
+        },
+        {
+          "ref": "Question 1d",
+          "stem": "For $f(x) = -1.215x^3 + 2.31x^2 + 5.2x + 3.1$ on $-3 \\le x \\le 3$, with turning points at approximately $(-0.718, 1.007)$ and $(1.986, 13.021)$, on what open interval(s) is $f$ decreasing?",
+          "answer": "$(-3, -0.718) \\cup (1.986, 3)$",
+          "steps": [
+            "Look for the $x$-intervals where the graph moves downward as you trace from left to right.",
+            "Before the first turning point, the curve moves downward on $(-3, -0.718)$.",
+            "After the second turning point, the curve moves downward again on $(1.986, 3)$.",
+            "Join the two intervals with a union: $(-3, -0.718) \\cup (1.986, 3)$."
+          ],
+          "tip": "Always state increasing and decreasing intervals using $x$-values (not $y$-values), and stop at the restricted domain endpoints $-3$ and $3$ rather than writing $-\\infty$ or $\\infty$."
+        }
+      ]
+    },
+    {
+      "heading": "Question 2 — Quartic Polynomial on [-3, 3]",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 2a",
+          "stem": "Consider the quartic polynomial $g(x) = 0.645x^4 - 2.67x^2 + 1.34x - 2.91$ on $-3 \\le x \\le 3$. Its graph has three turning points at approximately $(-1.551, -7.679)$, $(0.259, -2.739)$, and $(1.291, -3.838)$, opening upward at both ends. Find the $x$-value(s) where $g$ has a local minimum.",
+          "answer": "$x \\approx -1.551$ and $x \\approx 1.291$",
+          "steps": [
+            "A local minimum occurs wherever the graph switches from decreasing to increasing.",
+            "At $(-1.551, -7.679)$, the graph finishes falling from $x = -3$ and starts rising, giving a local minimum at $x \\approx -1.551$.",
+            "At $(1.291, -3.838)$, the graph finishes falling from the middle peak and starts rising toward $x = 3$, giving a second local minimum at $x \\approx 1.291$."
+          ],
+          "tip": "Even when a prompt asks for 'a local minimum,' check every turning point—a W-shaped quartic has two valleys, so both $x$-values belong in the answer."
+        },
+        {
+          "ref": "Question 2b",
+          "stem": "For $g(x) = 0.645x^4 - 2.67x^2 + 1.34x - 2.91$ on $-3 \\le x \\le 3$, with turning points at approximately $(-1.551, -7.679)$, $(0.259, -2.739)$, and $(1.291, -3.838)$, find the $x$-value where $g$ has a local maximum.",
+          "answer": "$x \\approx 0.259$",
+          "steps": [
+            "A local maximum occurs at an interior peak where the graph changes from increasing to decreasing.",
+            "Between the two valleys, the graph rises to $(0.259, -2.739)$ and then decreases toward $(1.291, -3.838)$.",
+            "Thus, the local maximum occurs at $x \\approx 0.259$."
+          ]
+        },
+        {
+          "ref": "Question 2c",
+          "stem": "For $g(x) = 0.645x^4 - 2.67x^2 + 1.34x - 2.91$ on $-3 \\le x \\le 3$, with turning points at approximately $(-1.551, -7.679)$, $(0.259, -2.739)$, and $(1.291, -3.838)$, on what interval(s) is $g$ increasing?",
+          "answer": "$(-1.551, 0.259) \\cup (1.291, 3)$",
+          "steps": [
+            "Trace the curve from $x = -3$ to $x = 3$ and mark every section where the graph goes upward.",
+            "From $x \\approx -1.551$ to $x \\approx 0.259$, the graph rises from the first valley to the peak.",
+            "From $x \\approx 1.291$ to the right endpoint $x = 3$, the graph rises from the second valley.",
+            "Combining both intervals gives $(-1.551, 0.259) \\cup (1.291, 3)$."
+          ]
+        },
+        {
+          "ref": "Question 2d",
+          "stem": "For $g(x) = 0.645x^4 - 2.67x^2 + 1.34x - 2.91$ on $-3 \\le x \\le 3$, with turning points at approximately $(-1.551, -7.679)$, $(0.259, -2.739)$, and $(1.291, -3.838)$, on what interval(s) is $g$ decreasing?",
+          "answer": "$(-3, -1.551) \\cup (0.259, 1.291)$",
+          "steps": [
+            "Trace the curve from left to right and mark every section where the graph goes downward.",
+            "From $x = -3$ to $x \\approx -1.551$, the graph moves down into the first valley.",
+            "From $x \\approx 0.259$ to $x \\approx 1.291$, the graph moves down from the peak into the second valley.",
+            "Therefore, $g$ is decreasing on $(-3, -1.551) \\cup (0.259, 1.291)$."
+          ]
+        },
+        {
+          "ref": "Question 2e",
+          "stem": "For $g(x) = 0.645x^4 - 2.67x^2 + 1.34x - 2.91$ on $-3 \\le x \\le 3$, the graph crosses the $x$-axis twice within the domain: once to the left of the first turning point and once to the right of the third turning point. Find the approximate zeros of $g$ on this domain.",
+          "answer": "$x \\approx -2.405,\\ 2.049$",
+          "steps": [
+            "The zeros of $g$ are the $x$-intercepts, where $g(x) = 0$.",
+            "Using a graphing utility to find the $x$-intercepts of $g(x) = 0.645x^4 - 2.67x^2 + 1.34x - 2.91$ gives $x \\approx -2.405$ and $x \\approx 2.049$.",
+            "Both values lie inside the restricted domain $-3 \\le x \\le 3$, so both are valid zeros."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Question 3 — Quintic Polynomial on [0, 6.5]",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 3a",
+          "stem": "Consider the quintic polynomial $h(x) = -0.16x^5 + 1.07x^4 - 2.67x^2 - 1.3x - 3.14$ on the restricted domain $0 \\le x \\le 6.5$. On this interval, the graph has two interior turning points at approximately $(1.409, -6.944)$ and $(5.079, 92.641)$, with endpoints $(0, -3.14)$ and $(6.5, -70.846)$. At what $x$-value does $h$ have a local maximum?",
+          "answer": "$x \\approx 5.079$",
+          "steps": [
+            "Check the interior turning points to see where the graph switches from increasing to decreasing.",
+            "At $(1.409, -6.944)$, the graph changes from decreasing to increasing (a local minimum).",
+            "At $(5.079, 92.641)$, the graph changes from increasing to decreasing, so $h$ has a local maximum at $x \\approx 5.079$."
+          ]
+        },
+        {
+          "ref": "Question 3b",
+          "stem": "For $h(x) = -0.16x^5 + 1.07x^4 - 2.67x^2 - 1.3x - 3.14$ on $0 \\le x \\le 6.5$, with interior turning points at $(1.409, -6.944)$ and $(5.079, 92.641)$, find the absolute minimum value of $h$ and the $x$-value where it occurs.",
+          "answer": "$-70.846$ at $x = 6.5$",
+          "steps": [
+            "On a closed interval $0 \\le x \\le 6.5$, the absolute minimum can occur at a local minimum or at either endpoint.",
+            "Evaluate $h(x)$ at the candidates: the left endpoint $h(0) = -3.14$, the local minimum $h(1.409) \\approx -6.944$, and the right endpoint $h(6.5) \\approx -70.846$.",
+            "Compare the three outputs: $-70.846 < -6.944 < -3.14$.",
+            "The lowest output is $-70.846$, so the absolute minimum occurs at the right endpoint $x = 6.5$."
+          ],
+          "tip": "Never assume a local minimum is the absolute minimum on a closed interval—always test both endpoints too."
+        },
+        {
+          "ref": "Question 3c",
+          "stem": "For $h(x) = -0.16x^5 + 1.07x^4 - 2.67x^2 - 1.3x - 3.14$ on $0 \\le x \\le 6.5$, with interior turning points at approximately $(1.409, -6.944)$ and $(5.079, 92.641)$, on what interval is $h$ increasing?",
+          "answer": "$(1.409, 5.079)$",
+          "steps": [
+            "Trace the graph from $x = 0$ to $x = 6.5$.",
+            "The curve falls from $x = 0$ to $x \\approx 1.409$, rises from $x \\approx 1.409$ to $x \\approx 5.079$, and falls from $x \\approx 5.079$ to $x = 6.5$.",
+            "Thus, $h$ is increasing on the open interval $(1.409, 5.079)$."
+          ]
+        },
+        {
+          "ref": "Question 3d",
+          "stem": "For $h(x) = -0.16x^5 + 1.07x^4 - 2.67x^2 - 1.3x - 3.14$ on $0 \\le x \\le 6.5$, with interior turning points at approximately $(1.409, -6.944)$ and $(5.079, 92.641)$, on what interval(s) is $h$ decreasing?",
+          "answer": "$(0, 1.409) \\cup (5.079, 6.5)$",
+          "steps": [
+            "Identify the sections where the graph moves downward as $x$ increases from $0$ to $6.5$.",
+            "It moves downward before the local minimum on $(0, 1.409)$ and again after the local maximum on $(5.079, 6.5)$.",
+            "Combine both intervals as $(0, 1.409) \\cup (5.079, 6.5)$."
+          ]
+        },
+        {
+          "ref": "Question 3e",
+          "stem": "For $h(x) = -0.16x^5 + 1.07x^4 - 2.67x^2 - 1.3x - 3.14$ on the restricted domain $0 \\le x \\le 6.5$, find all approximate zeros of $h$ within the domain.",
+          "answer": "$x \\approx 2.337,\\ 6.207$",
+          "steps": [
+            "Solve $h(x) = 0$ using a graphing utility and check which $x$-intercepts fall inside $0 \\le x \\le 6.5$.",
+            "Within the stated domain, the curve crosses the $x$-axis at $x \\approx 2.337$ (while rising) and $x \\approx 6.207$ (while falling).",
+            "Any real zero outside $0 \\le x \\le 6.5$ is excluded by the domain restriction, leaving $x \\approx 2.337$ and $x \\approx 6.207$."
+          ]
+        }
+      ]
+    }
+  ]
+}

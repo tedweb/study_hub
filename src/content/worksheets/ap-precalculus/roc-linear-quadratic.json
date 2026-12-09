@@ -1,0 +1,346 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Rates of Change in Linear and Quadratic Functions",
+  "subtitle": "Classify linear and quadratic functions from tables, find missing table values using differences or slope, and determine concavity from changing rates.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Topic 1.3 · Aug 11",
+  "order": 2,
+  "footer": "11th Grade Precalculus · Rates of Change in Linear and Quadratic Functions",
+  "keyConcepts": [
+    {
+      "term": "Linear Function Test",
+      "definition": "A function is linear if it has a constant rate of change $\\frac{\\Delta y}{\\Delta x}$. When the input $x$-values are equally spaced, the first differences in $y$ are constant."
+    },
+    {
+      "term": "Quadratic Function Test",
+      "definition": "A function is quadratic if its rate of change changes at a constant rate. When the $x$-values are equally spaced, the second differences (differences of the first differences) are constant and nonzero."
+    },
+    {
+      "term": "Unequally Spaced Inputs",
+      "definition": "If the $x$-values do not jump by the same step size, do not compare raw $y$-differences alone. Calculate the actual rate of change $\\frac{\\Delta y}{\\Delta x}$ for each interval."
+    },
+    {
+      "term": "Concave Up",
+      "definition": "The slopes (rates of change) are increasing as $x$ increases, bending the graph upward like $\\cup$. Even negative slopes like $-8, -5, -2, 1$ are increasing and therefore concave up."
+    },
+    {
+      "term": "Concave Down",
+      "definition": "The slopes (rates of change) are decreasing as $x$ increases, bending the graph downward like $\\cap$. Even positive slopes like $8, 5, 2, 1$ are decreasing and therefore concave down."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Questions 1–6: Linear, Quadratic, or Neither",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1",
+          "stem": "Use the table of values for $f(x)$ to determine whether the function is linear, quadratic, or neither.",
+          "table": {
+            "rows": [
+              { "header": "$x$", "cells": ["$1$", "$4$", "$7$", "$10$", "$13$"] },
+              { "header": "$f(x)$", "cells": ["$1$", "$2$", "$4$", "$8$", "$16$"] }
+            ]
+          },
+          "answer": "Neither",
+          "steps": [
+            "Check the spacing of $x$: the $x$-values increase by $3$ each time, so we can compare differences directly.",
+            "Find the first differences in $f(x)$: $2 - 1 = 1$, $4 - 2 = 2$, $8 - 4 = 4$, and $16 - 8 = 8$. Since $1, 2, 4, 8$ are not constant, $f(x)$ is not linear.",
+            "Find the second differences: $2 - 1 = 1$, $4 - 2 = 2$, and $8 - 4 = 4$. Since $1, 2, 4$ are not constant either, $f(x)$ is not quadratic."
+          ]
+        },
+        {
+          "ref": "Question 2",
+          "stem": "Use the table of values for $g(x)$ to determine whether the function is linear, quadratic, or neither.",
+          "table": {
+            "rows": [
+              { "header": "$x$", "cells": ["$1$", "$2$", "$3$", "$4$", "$5$"] },
+              { "header": "$g(x)$", "cells": ["$-2$", "$-5$", "$-5$", "$-2$", "$4$"] }
+            ]
+          },
+          "answer": "Quadratic",
+          "steps": [
+            "The $x$-values increase by $1$ each step, so they are equally spaced.",
+            "Compute the first differences in $g(x)$: $-5 - (-2) = -3$, $-5 - (-5) = 0$, $-2 - (-5) = 3$, and $4 - (-2) = 6$. Since $-3, 0, 3, 6$ are not constant, it is not linear.",
+            "Compute the second differences: $0 - (-3) = 3$, $3 - 0 = 3$, and $6 - 3 = 3$. Because all second differences are constant ($3$), $g(x)$ is quadratic."
+          ]
+        },
+        {
+          "ref": "Question 3",
+          "stem": "Use the table of values for $h(x)$ to determine whether the function is linear, quadratic, or neither.",
+          "table": {
+            "rows": [
+              { "header": "$x$", "cells": ["$0$", "$2$", "$4$", "$6$", "$8$"] },
+              { "header": "$h(x)$", "cells": ["$0$", "$3$", "$7$", "$12$", "$18$"] }
+            ]
+          },
+          "answer": "Quadratic",
+          "steps": [
+            "The $x$-values increase by $2$ each time, so they are equally spaced.",
+            "Find the first differences in $h(x)$: $3 - 0 = 3$, $7 - 3 = 4$, $12 - 7 = 5$, and $18 - 12 = 6$. These ($3, 4, 5, 6$) are not constant, so $h(x)$ is not linear.",
+            "Find the second differences: $4 - 3 = 1$, $5 - 4 = 1$, and $6 - 5 = 1$. Constant second differences of $1$ mean $h(x)$ is quadratic."
+          ]
+        },
+        {
+          "ref": "Question 4",
+          "stem": "Use the table of values for $k(x)$ to determine whether the function is linear, quadratic, or neither.",
+          "table": {
+            "rows": [
+              { "header": "$x$", "cells": ["$0$", "$1$", "$4$", "$9$", "$16$"] },
+              { "header": "$k(x)$", "cells": ["$2$", "$3$", "$6$", "$11$", "$18$"] }
+            ]
+          },
+          "answer": "Linear",
+          "steps": [
+            "Notice the $x$-values are not equally spaced: the changes in $x$ are $1, 3, 5, 7$.",
+            "Find the changes in $k(x)$: $3 - 2 = 1$, $6 - 3 = 3$, $11 - 6 = 5$, and $18 - 11 = 7$.",
+            "Calculate the actual rate of change $\\frac{\\Delta k}{\\Delta x}$ for each interval: $\\frac{1}{1} = 1$, $\\frac{3}{3} = 1$, $\\frac{5}{5} = 1$, and $\\frac{7}{7} = 1$. Because the rate of change is always $1$, $k(x)$ is linear."
+          ],
+          "tip": "When $x$-values are not equally spaced, never compare raw $y$-differences alone—always divide by $\\Delta x$ to check the actual rate of change."
+        },
+        {
+          "ref": "Question 5",
+          "stem": "A function $m(x)$ is evaluated at equally spaced $x$-values that increase by $0.4$ at each step, producing the output values shown in the table. Determine whether $m(x)$ is linear, quadratic, or neither.",
+          "table": {
+            "rows": [
+              { "header": "$m(x)$", "cells": ["$12.5$", "$9$", "$5.5$", "$2$", "$-1.5$"] }
+            ]
+          },
+          "answer": "Linear",
+          "steps": [
+            "Because the $x$-values increase by the same step ($0.4$) each time, we can check first differences directly.",
+            "Compute the first differences: $9 - 12.5 = -3.5$, $5.5 - 9 = -3.5$, $2 - 5.5 = -3.5$, and $-1.5 - 2 = -3.5$.",
+            "Since the first differences are constant (giving a constant slope of $\\frac{-3.5}{0.4} = -8.75$), the function is linear."
+          ]
+        },
+        {
+          "ref": "Question 6",
+          "stem": "Use the table of values for $k(r)$ to determine whether the function is linear, quadratic, or neither.",
+          "table": {
+            "rows": [
+              { "header": "$r$", "cells": ["$1$", "$3$", "$5$", "$7$", "$9$"] },
+              { "header": "$k(r)$", "cells": ["$2$", "$3$", "$6$", "$7$", "$10$"] }
+            ]
+          },
+          "answer": "Neither",
+          "steps": [
+            "The $r$-values increase by $2$ each time, so they are equally spaced.",
+            "Find the first differences in $k(r)$: $3 - 2 = 1$, $6 - 3 = 3$, $7 - 6 = 1$, and $10 - 7 = 3$. Since $1, 3, 1, 3$ are not constant, $k(r)$ is not linear.",
+            "Find the second differences: $3 - 1 = 2$, $1 - 3 = -2$, and $3 - 1 = 2$. Because $2, -2, 2$ are not constant, $k(r)$ is not quadratic either."
+          ],
+          "tip": "Always compute every second difference before concluding a function is quadratic. Here the second differences alternate between $2$ and $-2$ rather than staying constant, so the function is neither linear nor quadratic."
+        }
+      ]
+    },
+    {
+      "heading": "Questions 7–9: Find k for a Quadratic Function",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 7",
+          "stem": "The table shows output values of a quadratic function at five equally spaced $x$-values. Find the value of $k$.",
+          "table": {
+            "rows": [
+              { "header": "Output", "cells": ["$0$", "$5$", "$8$", "$9$", "$k$"] }
+            ]
+          },
+          "answer": "$k = 8$",
+          "steps": [
+            "For a quadratic function with equally spaced inputs, second differences must be constant.",
+            "Write the first differences: $5 - 0 = 5$, $8 - 5 = 3$, $9 - 8 = 1$, and $k - 9$.",
+            "Find the constant second difference from the first three differences: $3 - 5 = -2$ and $1 - 3 = -2$.",
+            "Continue the pattern by adding $-2$ to the third first difference: $1 + (-2) = -1$.",
+            "Set $k - 9 = -1$, which gives $k = 8$."
+          ]
+        },
+        {
+          "ref": "Question 8",
+          "stem": "The table shows output values of a quadratic function at five equally spaced $x$-values. Find the value of $k$.",
+          "table": {
+            "rows": [
+              { "header": "Output", "cells": ["$4$", "$-1$", "$-4$", "$k$", "$-4$"] }
+            ]
+          },
+          "answer": "$k = -5$",
+          "steps": [
+            "Find the first two first differences: $-1 - 4 = -5$ and $-4 - (-1) = -3$.",
+            "The change between those first differences (the second difference) is $-3 - (-5) = 2$.",
+            "Since the second difference stays $2$, the sequence of first differences must increase by $2$ each time: $-5, -3, -1, 1$.",
+            "Use the third first difference: $k - (-4) = -1$, so $k + 4 = -1$ and $k = -5$.",
+            "Verify with the last value: $-4 - (-5) = 1$, which matches the fourth first difference."
+          ]
+        },
+        {
+          "ref": "Question 9",
+          "stem": "A quadratic function is evaluated at five equally spaced $x$-values that increase by $0.4$ each step, giving the outputs shown below. Find the value of $k$.",
+          "table": {
+            "rows": [
+              { "header": "Output", "cells": ["$-2$", "$k$", "$12$", "$16$", "$18$"] }
+            ]
+          },
+          "answer": "$k = 6$",
+          "steps": [
+            "Since the $x$-values are equally spaced (step $0.4$), the second differences in the outputs must be constant.",
+            "Compute the last two first differences: $16 - 12 = 4$ and $18 - 16 = 2$.",
+            "The first differences drop by $2$ each step ($2 - 4 = -2$). Working backward, the four first differences must be $8, 6, 4, 2$.",
+            "Set the first jump equal to $8$: $k - (-2) = 8$, so $k + 2 = 8$ and $k = 6$.",
+            "Check the next step: $12 - 6 = 6$, and the second differences are all $-2$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Questions 10–12: Find k for a Linear Function",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 10",
+          "stem": "Given that $g(x)$ is a linear function, find the value of $k$ in the table below.",
+          "table": {
+            "rows": [
+              { "header": "$x$", "cells": ["$1$", "$3$", "$5$", "$7$"] },
+              { "header": "$g(x)$", "cells": ["$-5$", "$-1$", "$k$", "$7$"] }
+            ]
+          },
+          "answer": "$k = 3$",
+          "steps": [
+            "The $x$-values increase by $2$ each time, so the output values of a linear function must change by the same amount each step.",
+            "From the first two pairs: $-1 - (-5) = 4$.",
+            "Add $4$ at each step: $-5, -1, 3, 7$, so $k = 3$ (and checking $3 + 4 = 7$ confirms it)."
+          ]
+        },
+        {
+          "ref": "Question 11",
+          "stem": "Given that $h(x)$ is a linear function, find the value of $k$ in the table below.",
+          "table": {
+            "rows": [
+              { "header": "$x$", "cells": ["$0$", "$1$", "$2$", "$3$"] },
+              { "header": "$h(x)$", "cells": ["$7$", "$5$", "$k$", "$1$"] }
+            ]
+          },
+          "answer": "$k = 3$",
+          "steps": [
+            "The $x$-values increase by $1$ at each step, and the first output change is $5 - 7 = -2$.",
+            "Because $h(x)$ is linear, subtract $2$ at each step: $7, 5, 3, 1$.",
+            "Therefore $k = 3$ (which also matches $3 - 2 = 1$)."
+          ]
+        },
+        {
+          "ref": "Question 12",
+          "stem": "Given that $j(x)$ is a linear function, find the value of $k$ in the table below.",
+          "table": {
+            "rows": [
+              { "header": "$x$", "cells": ["$0$", "$2$", "$5$", "$7$"] },
+              { "header": "$j(x)$", "cells": ["$1$", "$k$", "$16$", "$22$"] }
+            ]
+          },
+          "answer": "$k = 7$",
+          "steps": [
+            "Notice that the $x$-values are not equally spaced ($0, 2, 5, 7$), so we must use the constant slope $m = \\frac{\\Delta y}{\\Delta x}$.",
+            "Use the two known points $(5, 16)$ and $(7, 22)$ to find the slope: $m = \\frac{22 - 16}{7 - 5} = \\frac{6}{2} = 3$.",
+            "Starting from $j(0) = 1$, moving to $x = 2$ adds $3$ per unit of $x$: $k = j(2) = 1 + 3(2) = 7$."
+          ],
+          "tip": "Always check the spacing of $x$ before extending a pattern. Uneven $x$-steps require finding the unit slope $\\frac{\\Delta y}{\\Delta x}$ first."
+        }
+      ]
+    },
+    {
+      "heading": "Questions 13–18: Concave Up or Concave Down",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 13",
+          "stem": "A function $f(x)$ has equally spaced $x$-values increasing by $0.5$ each step and produces the values in the table. Determine whether $f(x)$ is concave up or concave down.",
+          "table": {
+            "rows": [
+              { "header": "$f(x)$", "cells": ["$1$", "$3$", "$6$", "$13$", "$23$"] }
+            ]
+          },
+          "answer": "Concave Up",
+          "steps": [
+            "Because the $x$-values increase by a constant step of $0.5$, comparing the first differences tells us whether the rates of change are increasing or decreasing.",
+            "Compute the first differences: $3 - 1 = 2$, $6 - 3 = 3$, $13 - 6 = 7$, and $23 - 13 = 10$.",
+            "Since $2 < 3 < 7 < 10$, the rates of change are increasing, so $f(x)$ is concave up."
+          ]
+        },
+        {
+          "ref": "Question 14",
+          "stem": "A function $g(t)$ has equally spaced $t$-values increasing by $4$ each step and produces the values in the table. Determine whether $g(t)$ is concave up or concave down.",
+          "table": {
+            "rows": [
+              { "header": "$g(t)$", "cells": ["$0$", "$8$", "$13$", "$15$", "$16$"] }
+            ]
+          },
+          "answer": "Concave Down",
+          "steps": [
+            "Since the $t$-values increase by $4$ each step, check how the first differences behave.",
+            "Compute the first differences: $8 - 0 = 8$, $13 - 8 = 5$, $15 - 13 = 2$, and $16 - 15 = 1$.",
+            "Because $8 > 5 > 2 > 1$, the slopes are getting smaller, which means $g(t)$ is concave down."
+          ],
+          "tip": "An increasing function is not automatically concave up! Here $g(t)$ keeps rising ($0 \\to 8 \\to 13 \\to 15 \\to 16$), but it rises more and more slowly, which is the shape of a concave-down curve."
+        },
+        {
+          "ref": "Question 15",
+          "stem": "A function $h(x)$ is evaluated at five equally spaced $x$-values and produces the values in the table. Determine whether $h(x)$ is concave up or concave down.",
+          "table": {
+            "rows": [
+              { "header": "$h(x)$", "cells": ["$5$", "$11$", "$14$", "$15$", "$12$"] }
+            ]
+          },
+          "answer": "Concave Down",
+          "steps": [
+            "Compute the first differences: $11 - 5 = 6$, $14 - 11 = 3$, $15 - 14 = 1$, and $12 - 15 = -3$.",
+            "Compare the differences: $6 > 3 > 1 > -3$.",
+            "Because the rates of change are steadily decreasing, $h(x)$ is concave down."
+          ],
+          "tip": "Concavity depends on how the slope itself is changing, not on whether the graph stays increasing or switches to decreasing."
+        },
+        {
+          "ref": "Question 16",
+          "stem": "A function $k(x)$ is evaluated at five equally spaced $x$-values and produces the values in the table. Determine whether $k(x)$ is concave up or concave down.",
+          "table": {
+            "rows": [
+              { "header": "$k(x)$", "cells": ["$0$", "$-6$", "$-10$", "$-11$", "$-11$"] }
+            ]
+          },
+          "answer": "Concave Up",
+          "steps": [
+            "Compute the first differences: $-6 - 0 = -6$, $-10 - (-6) = -4$, $-11 - (-10) = -1$, and $-11 - (-11) = 0$.",
+            "Compare the values on the number line: $-6 < -4 < -1 < 0$.",
+            "Even though the outputs are decreasing, the slopes are becoming less negative (increasing toward $0$), so $k(x)$ is concave up."
+          ]
+        },
+        {
+          "ref": "Question 17",
+          "stem": "A function $p(x)$ has equally spaced $x$-values increasing by $4$ each step and produces the values in the table. Determine whether $p(x)$ is concave up or concave down.",
+          "table": {
+            "rows": [
+              { "header": "$p(x)$", "cells": ["$18$", "$10$", "$5$", "$3$", "$2$"] }
+            ]
+          },
+          "answer": "Concave Up",
+          "steps": [
+            "Compute the first differences: $10 - 18 = -8$, $5 - 10 = -5$, $3 - 5 = -2$, and $2 - 3 = -1$.",
+            "Compare the differences: $-8 < -5 < -2 < -1$.",
+            "Because the rates of change are increasing (becoming less negative), $p(x)$ is concave up."
+          ]
+        },
+        {
+          "ref": "Question 18",
+          "stem": "A function $j(t)$ has equally spaced $t$-values increasing by $0.3$ each step and produces the values in the table. Determine whether $j(t)$ is concave up or concave down.",
+          "table": {
+            "rows": [
+              { "header": "$j(t)$", "cells": ["$22$", "$20$", "$15$", "$8$", "$0$"] }
+            ]
+          },
+          "answer": "Concave Down",
+          "steps": [
+            "Compute the first differences: $20 - 22 = -2$, $15 - 20 = -5$, $8 - 15 = -7$, and $0 - 8 = -8$.",
+            "Compare the differences: $-2 > -5 > -7 > -8$.",
+            "Because the slopes are decreasing (becoming more negative and steeper downward), $j(t)$ is concave down."
+          ]
+        }
+      ]
+    }
+  ]
+}

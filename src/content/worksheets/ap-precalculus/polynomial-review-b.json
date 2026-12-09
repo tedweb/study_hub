@@ -1,0 +1,593 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Polynomial Review (Set B)",
+  "subtitle": "Review local and absolute extrema, matching polynomial equations to graphs, polynomial inequalities, real zeros, end behavior, and rate-of-change graphs.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Unit 1 Review · Aug 31",
+  "order": 7,
+  "footer": "11th Grade Precalculus · Polynomial Review (Set B)",
+  "keyConcepts": [
+    {
+      "term": "Local vs. Absolute Extrema",
+      "definition": "A local maximum is a peak (changing from increasing to decreasing) and a local minimum is a valley (changing from decreasing to increasing). An absolute maximum or minimum is the greatest or least $y$-value on the entire domain—always check included endpoints, and remember there is no absolute extremum in a direction where arrows go to $\\pm\\infty$."
+    },
+    {
+      "term": "Multiplicity & Graph Behavior",
+      "definition": "At a real zero $x = r$, odd multiplicity means the graph crosses the $x$-axis; even multiplicity means the graph touches the $x$-axis and turns around. Extra nonreal factors like $(x^2 + 1)$ add degree without creating extra $x$-intercepts."
+    },
+    {
+      "term": "Leading Term & End Behavior",
+      "definition": "The term with the highest power of $x$ controls end behavior. Even degree sends both ends the same way (up if leading coefficient $> 0$, down if $< 0$); odd degree sends ends in opposite directions (down-left/up-right if $> 0$, up-left/down-right if $< 0$)."
+    },
+    {
+      "term": "Linear vs. Quadratic Tables",
+      "definition": "Over consecutive equal-length $x$-intervals, a constant rate of change (constant $1$st differences) models a linear function, whereas a linearly changing rate of change (constant $2$nd differences) models a quadratic function."
+    },
+    {
+      "term": "Rate of Change & Concavity",
+      "definition": "Rising graphs have a positive rate of change; falling graphs have a negative rate of change. Concave-up curves have an increasing rate of change; concave-down curves have a decreasing rate of change."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Local and Absolute Extrema from Graphs",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1a",
+          "stem": "The polynomial function $f$ is graphed on $-6 \\le x \\le 6$, starting at $(-6, 3)$, falling to a valley near $(-4, -4)$, rising to a peak near $(0, -1)$, falling to a valley near $(3, -3)$, and rising to $(6, 4)$. At what $x$-value(s) does $f$ have a local minimum?",
+          "answer": "$x = -4$ and $x = 3$",
+          "steps": [
+            "A local minimum occurs at any interior point where the graph changes from decreasing to increasing (forming a valley).",
+            "Looking at the graph of $f$, there are two valleys: one at $(-4, -4)$ and another at $(3, -3)$.",
+            "Thus $f$ has local minima at $x = -4$ and $x = 3$."
+          ]
+        },
+        {
+          "ref": "Question 1b",
+          "stem": "Using the same graph of $f$ on $-6 \\le x \\le 6$ (valleys at $(-4, -4)$ and $(3, -3)$, peak at $(0, -1)$, endpoints $(-6, 3)$ and $(6, 4)$), at what $x$-value(s) does $f$ have a local maximum?",
+          "answer": "$x = 0$",
+          "steps": [
+            "A local maximum occurs at an interior point where the graph changes from increasing to decreasing (forming a peak).",
+            "The graph rises from $x = -4$ to the peak at $(0, -1)$ and then decreases, so the local maximum is at $x = 0$."
+          ]
+        },
+        {
+          "ref": "Question 1c",
+          "stem": "Using the same graph of $f$ on $-6 \\le x \\le 6$ (endpoints $(-6, 3)$ and $(6, 4)$, local maximum $(0, -1)$, local minima $(-4, -4)$ and $(3, -3)$), find the absolute maximum of $f$ and the $x$-value where it occurs (or state \"None\").",
+          "answer": "$4$ at $x = 6$",
+          "steps": [
+            "Because the domain $-6 \\le x \\le 6$ includes both endpoints, compare the $y$-values of all local maxima and endpoints: $f(-6) = 3$, $f(0) = -1$, and $f(6) = 4$.",
+            "The greatest $y$-value on the entire graph is $4$, occurring at the right endpoint $x = 6$."
+          ],
+          "tip": "On a closed interval $[a, b]$, always check the endpoints—the absolute maximum or minimum often occurs at an endpoint rather than a local turning point."
+        },
+        {
+          "ref": "Question 1d",
+          "stem": "Using the same graph of $f$ on $-6 \\le x \\le 6$, find the absolute minimum of $f$ and the $x$-value where it occurs (or state \"None\").",
+          "answer": "$-4$ at $x = -4$",
+          "steps": [
+            "Compare the $y$-values of the valleys and endpoints: $f(-4) = -4$, $f(3) = -3$, $f(-6) = 3$, and $f(6) = 4$.",
+            "The lowest point on the entire graph is $(-4, -4)$, so the absolute minimum is $-4$ at $x = -4$."
+          ]
+        },
+        {
+          "ref": "Question 2a",
+          "stem": "The graph of $g$ has domain $-5 \\le x < \\infty$, starting at $(-5, -1)$, falling to a valley at $(-3, -2)$, rising to a peak at $(0, 1)$, falling to a valley at $(4, -3)$, and then rising with an arrow toward $+\\infty$. At what $x$-value(s) does $g$ have a local minimum?",
+          "answer": "$x = -3$ and $x = 4$",
+          "steps": [
+            "Identify the interior valleys where $g$ changes from decreasing to increasing.",
+            "The two valleys occur at $(-3, -2)$ and $(4, -3)$, so $g$ has local minima at $x = -3$ and $x = 4$."
+          ]
+        },
+        {
+          "ref": "Question 2b",
+          "stem": "Using the same graph of $g$ on $-5 \\le x < \\infty$, at what $x$-value(s) does $g$ have a local maximum?",
+          "answer": "$x = 0$",
+          "steps": [
+            "Identify the interior peak where $g$ changes from increasing to decreasing.",
+            "That peak occurs at $(0, 1)$, so $g$ has a local maximum at $x = 0$."
+          ]
+        },
+        {
+          "ref": "Question 2c",
+          "stem": "Using the same graph of $g$ on $-5 \\le x < \\infty$ (rising with an arrow toward $+\\infty$ on the right), find the absolute maximum of $g$ and where it occurs, or write \"None.\"",
+          "answer": "None",
+          "steps": [
+            "On the right side of the graph, the arrow points upward, meaning $g(x) \\to \\infty$ as $x \\to \\infty$.",
+            "Because $g(x)$ grows without bound, there is no greatest $y$-value, so the absolute maximum is None."
+          ]
+        },
+        {
+          "ref": "Question 2d",
+          "stem": "Using the same graph of $g$ on $-5 \\le x < \\infty$ (valleys at $(-3, -2)$ and $(4, -3)$, left endpoint $(-5, -1)$, right arrow rising to $+\\infty$), find the absolute minimum of $g$ and where it occurs, or write \"None.\"",
+          "answer": "$-3$ at $x = 4$",
+          "steps": [
+            "Compare the lowest points on the graph: $(-5, -1)$, $(-3, -2)$, and $(4, -3)$ (and the right end goes upward, not downward).",
+            "The lowest $y$-value anywhere on the graph is $-3$, occurring at $x = 4$."
+          ]
+        },
+        {
+          "ref": "Question 3a",
+          "stem": "The piecewise linear graph of $h$ has domain $-5 \\le x < \\infty$ and connects $(-5, 3) \\to (-3, -2) \\to (-1, 1) \\to (1, -1) \\to (3, 3)$, then continues downward with an arrow toward $-\\infty$. At what $x$-value(s) does $h$ have a local minimum?",
+          "answer": "$x = -3$ and $x = 1$",
+          "steps": [
+            "Even at sharp corners, a local minimum occurs wherever the graph switches from decreasing to increasing.",
+            "The graph switches from falling to rising at $(-3, -2)$ and $(1, -1)$, so $h$ has local minima at $x = -3$ and $x = 1$."
+          ]
+        },
+        {
+          "ref": "Question 3b",
+          "stem": "Using the same graph of $h$ on $-5 \\le x < \\infty$ connecting $(-5, 3) \\to (-3, -2) \\to (-1, 1) \\to (1, -1) \\to (3, 3)$ and falling afterward, at what $x$-value(s) does $h$ have a local maximum?",
+          "answer": "$x = -1$ and $x = 3$",
+          "steps": [
+            "Identify the interior points where $h$ changes from increasing to decreasing.",
+            "Those peaks occur at $(-1, 1)$ and $(3, 3)$, so $h$ has local maxima at $x = -1$ and $x = 3$."
+          ]
+        },
+        {
+          "ref": "Question 3c",
+          "stem": "Using the same graph of $h$ on $-5 \\le x < \\infty$ (left endpoint $(-5, 3)$, peaks at $(-1, 1)$ and $(3, 3)$, falling toward $-\\infty$ on the right), find the absolute maximum of $h$ and where it occurs, or write \"None.\"",
+          "answer": "$3$ at $x = -5$ and $x = 3$",
+          "steps": [
+            "Compare the highest $y$-values on the graph: $h(-5) = 3$, $h(-1) = 1$, and $h(3) = 3$.",
+            "The greatest $y$-value reached is $3$, and it occurs at two locations: $x = -5$ and $x = 3$."
+          ]
+        },
+        {
+          "ref": "Question 3d",
+          "stem": "Using the same graph of $h$ on $-5 \\le x < \\infty$ (falling with an arrow toward $-\\infty$ after $x = 3$), find the absolute minimum of $h$ and where it occurs, or write \"None.\"",
+          "answer": "None",
+          "steps": [
+            "After $x = 3$, the graph continues downward indefinitely ($h(x) \\to -\\infty$ as $x \\to \\infty$).",
+            "Because there is no smallest $y$-value, the absolute minimum is None."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Matching Polynomial Equations to Graphs",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 4",
+          "stem": "The graph of the polynomial function $k$ rises toward $+\\infty$ on both the far left and far right, touches the $x$-axis at $x = -4$ without crossing, and crosses the $x$-axis at $x = -1$ and $x = 2$. Which of the following could be an expression for $k$?",
+          "options": [
+            { "label": "A", "text": "$-\\frac{1}{20}(x + 4)^2(x + 1)(x - 2)$" },
+            { "label": "B", "text": "$\\frac{1}{20}(x + 4)^2(x + 1)(x - 2)$" },
+            { "label": "C", "text": "$\\frac{1}{20}(x - 4)^2(x - 1)(x + 2)$" },
+            { "label": "D", "text": "$\\frac{1}{20}(x + 4)(x + 1)(x - 2)$" }
+          ],
+          "answer": "B) $\\frac{1}{20}(x + 4)^2(x + 1)(x - 2)$",
+          "steps": [
+            "A zero at $x = -4$ where the graph touches and turns around requires an even power on $(x + 4)$, such as $(x + 4)^2$ (eliminating C and D).",
+            "Crossing the $x$-axis at $x = -1$ and $x = 2$ gives factors $(x + 1)$ and $(x - 2)$.",
+            "Because both ends of the graph rise toward $+\\infty$, the polynomial has even degree ($4$) with a positive leading coefficient, which matches B (not A)."
+          ]
+        },
+        {
+          "ref": "Question 5",
+          "stem": "The graph of the polynomial function $p$ rises toward $+\\infty$ on the left, falls toward $-\\infty$ on the right, and crosses the $x$-axis at $x = -3$, $x = 0$, and $x = 2$. Which of the following could be an expression for $p$?",
+          "options": [
+            { "label": "A", "text": "$\\frac{1}{2}(x + 3)(x - 2)$" },
+            { "label": "B", "text": "$\\frac{1}{2}x(x + 3)(x - 2)$" },
+            { "label": "C", "text": "$-\\frac{1}{2}x(x + 3)(x - 2)$" },
+            { "label": "D", "text": "$-\\frac{1}{2}x^2(x + 3)(x - 2)$" }
+          ],
+          "answer": "C) $-\\frac{1}{2}x(x + 3)(x - 2)$",
+          "steps": [
+            "Crossing the $x$-axis at $x = -3$, $x = 0$, and $x = 2$ requires odd-power factors $x(x + 3)(x - 2)$ (eliminating A, which lacks $x = 0$, and D, which bounces at $x = 0$).",
+            "The left end rises and the right end falls, which is the end behavior of an odd-degree polynomial with a negative leading coefficient.",
+            "Only C has degree $3$ and a negative leading coefficient."
+          ]
+        },
+        {
+          "ref": "Question 6",
+          "stem": "The graph of the polynomial function $f$ rises toward $+\\infty$ on both ends, touches the $x$-axis from above at $x = -2$ and $x = 3$ without crossing, and has three turning points between $-2$ and $3$ (a dip, a local peak, and another dip—making more than $3$ turning points total). Which of the following could be the equation for $f$?",
+          "options": [
+            { "label": "A", "text": "$f(x) = \\frac{1}{20}(x + 2)(x - 3)$" },
+            { "label": "B", "text": "$f(x) = \\frac{1}{20}(x - 2)^2(x + 3)^2$" },
+            { "label": "C", "text": "$f(x) = -\\frac{1}{20}(x + 2)^2(x - 3)^2$" },
+            { "label": "D", "text": "$f(x) = \\frac{1}{20}(x + 2)^2(x - 3)^2(x^2 + 1)$" }
+          ],
+          "answer": "D) $f(x) = \\frac{1}{20}(x + 2)^2(x - 3)^2(x^2 + 1)$",
+          "steps": [
+            "Touching the $x$-axis at $x = -2$ and $x = 3$ requires even-multiplicity factors $(x + 2)^2$ and $(x - 3)^2$ (eliminating A and B, whose zeros are at $2$ and $-3$).",
+            "Because both ends rise toward $+\\infty$, the leading coefficient must be positive (eliminating C).",
+            "Option D also includes $(x^2 + 1)$, which adds no real zeros ($x^2 + 1 \\neq 0$ for real $x$) while raising the degree to $6$, allowing the extra turning points visible between $-2$ and $3$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Polynomial Inequalities (Graphs and Algebra)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 7a",
+          "stem": "The polynomial $g$ comes down from $+\\infty$ on the left, touches the $x$-axis from above at $x = -2$ and turns upward, reaches a local maximum, and crosses downward through the $x$-axis at $x = 3$, continuing toward $-\\infty$. Find where $g(x) > 0$ in interval notation.",
+          "answer": "$(-\\infty, -2) \\cup (-2, 3)$",
+          "steps": [
+            "$g(x) > 0$ means the graph is strictly above the $x$-axis.",
+            "The curve is above the $x$-axis for $x < -2$ and for $-2 < x < 3$, and equals $0$ at $x = -2$ and $x = 3$.",
+            "Because the inequality is strict ($>$), exclude both zeros: $(-\\infty, -2) \\cup (-2, 3)$."
+          ]
+        },
+        {
+          "ref": "Question 7b",
+          "stem": "Using the same graph of $g$ (touching the $x$-axis from above at $x = -2$ and crossing downward at $x = 3$), find where $g(x) \\le 0$ in interval notation.",
+          "answer": "$\\{-2\\} \\cup [3, \\infty)$",
+          "steps": [
+            "$g(x) \\le 0$ includes where the graph is below the $x$-axis AND where $g(x) = 0$.",
+            "The graph equals $0$ at the isolated point $x = -2$, and is at or below the $x$-axis for $x \\ge 3$.",
+            "Combine them as $\\{-2\\} \\cup [3, \\infty)$."
+          ]
+        },
+        {
+          "ref": "Question 8a",
+          "stem": "The polynomial $h$ rises toward $+\\infty$ on both ends, crosses downward at $x = -3$, touches the $x$-axis from below at $x = 0$ and turns back downward, and crosses upward at $x = 4$. Find where $h(x) \\le 0$ in interval notation.",
+          "answer": "$[-3, 4]$",
+          "steps": [
+            "$h(x) \\le 0$ means the graph is on or below the $x$-axis.",
+            "From $x = -3$ all the way to $x = 4$, the graph stays at or below the $x$-axis; touching $0$ at $x = 0$ is included because $\\le 0$ allows $h(0) = 0$.",
+            "Thus the solution is $[-3, 4]$."
+          ]
+        },
+        {
+          "ref": "Question 8b",
+          "stem": "Using the same graph of $h$ (above the $x$-axis for $x < -3$ and $x > 4$, and at or below on $[-3, 4]$), find where $h(x) > 0$ in interval notation.",
+          "answer": "$(-\\infty, -3) \\cup (4, \\infty)$",
+          "steps": [
+            "$h(x) > 0$ corresponds to the intervals strictly above the $x$-axis.",
+            "Those occur to the left of $-3$ and to the right of $4$, excluding the zeros: $(-\\infty, -3) \\cup (4, \\infty)$."
+          ]
+        },
+        {
+          "ref": "Question 9",
+          "stem": "Solve the polynomial inequality $(x + 4)(x - 3)(x + 1) \\ge 0$ and write your answer in interval notation.",
+          "answer": "$[-4, -1] \\cup [3, \\infty)$",
+          "steps": [
+            "Find the zeros: $x = -4$, $x = -1$, and $x = 3$. Each has multiplicity $1$ (odd), so the sign flips at every zero.",
+            "Because the leading coefficient is positive ($+1$) and the degree is $3$, the sign pattern from left to right is $-, +, -, +$.",
+            "Select the nonnegative intervals and include the zeros for $\\ge 0$: $[-4, -1] \\cup [3, \\infty)$."
+          ]
+        },
+        {
+          "ref": "Question 10",
+          "stem": "Solve the polynomial inequality $-3(x + 2)(x - 1)(x - 5) < 0$ and write your answer in interval notation.",
+          "answer": "$(-2, 1) \\cup (5, \\infty)$",
+          "steps": [
+            "Find the zeros: $x = -2$, $x = 1$, and $x = 5$ (all odd multiplicity, so the sign flips at each zero).",
+            "Because the leading coefficient is $-3$ (negative) and the degree is $3$, the expression is positive for $x < -2$ and negative for $x > 5$, giving the sign pattern $+, -, +, -$ from left to right.",
+            "Select the strictly negative intervals: $(-2, 1) \\cup (5, \\infty)$."
+          ]
+        },
+        {
+          "ref": "Question 11",
+          "stem": "Solve the polynomial inequality $8(x - 5)^2(x + 2)(x - 3) \\le 0$ and write your answer in interval notation.",
+          "answer": "$[-2, 3] \\cup \\{5\\}$",
+          "steps": [
+            "Identify the zeros and multiplicities: $x = -2$ (odd), $x = 3$ (odd), and $x = 5$ (even).",
+            "Since $8 > 0$ and $(x - 5)^2 \\ge 0$ everywhere, the sign matches $(x + 2)(x - 3)$, which is negative on $(-2, 3)$ and positive outside.",
+            "Include all zeros for $\\le 0$, adding the isolated zero $\\{5\\}$: $[-2, 3] \\cup \\{5\\}$."
+          ]
+        },
+        {
+          "ref": "Question 12",
+          "stem": "Solve the polynomial inequality $4x(x + 5)^2(x + 1)(x - 6)^2 > 0$ and write your answer in interval notation.",
+          "answer": "$(-\\infty, -5) \\cup (-5, -1) \\cup (0, 6) \\cup (6, \\infty)$",
+          "steps": [
+            "List the zeros and multiplicities: $x = -5$ (mult. $2$, even), $x = -1$ (mult. $1$, odd), $x = 0$ (mult. $1$, odd), and $x = 6$ (mult. $2$, even).",
+            "Since $4(x + 5)^2(x - 6)^2 > 0$ everywhere except at $x = -5$ and $x = 6$, the sign is determined by $x(x + 1)$, which is positive for $x < -1$ and $x > 0$.",
+            "Because $> 0$ is strict, punch out the zeros $x = -5$ and $x = 6$ from those intervals: $(-\\infty, -5) \\cup (-5, -1) \\cup (0, 6) \\cup (6, \\infty)$."
+          ]
+        },
+        {
+          "ref": "Question 13",
+          "stem": "Solve the polynomial inequality $-3x^2(x + 7)(x - 4) \\ge 0$ and write your answer in interval notation.",
+          "answer": "$[-7, 4]$",
+          "steps": [
+            "Identify the zeros: $x = -7$ (odd), $x = 0$ (even, mult. $2$), and $x = 4$ (odd).",
+            "For $x > 4$, the leading $-3$ makes the product negative. The sign flips at $4$ (positive on $(0, 4)$), stays positive across $0$ (positive on $(-7, 0)$), and flips at $-7$ (negative on $(-\\infty, -7)$).",
+            "Including all zeros ($-7$, $0$, and $4$) joins the positive regions into $[-7, 4]$."
+          ]
+        },
+        {
+          "ref": "Question 14",
+          "stem": "Solve the polynomial inequality $4x^3(x + 8)^2(x - 5)(x - 1)^2 \\le 0$ and write your answer in interval notation.",
+          "answer": "$\\{-8\\} \\cup [0, 5]$",
+          "steps": [
+            "Identify the zeros and multiplicities: $x = -8$ (mult. $2$, even), $x = 0$ (mult. $3$, odd), $x = 1$ (mult. $2$, even), and $x = 5$ (mult. $1$, odd).",
+            "For $x > 5$, the product is positive. Moving left, it flips to negative across $5$, stays negative across $1$, flips to positive across $0$, and stays positive across $-8$.",
+            "Because $\\le 0$ includes zeros, take $[0, 5]$ along with the isolated zero $\\{-8\\}$: $\\{-8\\} \\cup [0, 5]$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Real Zeros and Multiplicity",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 15",
+          "stem": "Find all real zeros of $f(x) = 5(x - 3)^4(x + 2)(x - 1)$ and indicate the multiplicity of each zero.",
+          "answer": "$x = -2$ (multiplicity $1$), $x = 1$ (multiplicity $1$), $x = 3$ (multiplicity $4$)",
+          "steps": [
+            "Set each variable factor equal to $0$: $x - 3 = 0 \\implies x = 3$, $x + 2 = 0 \\implies x = -2$, and $x - 1 = 0 \\implies x = 1$.",
+            "Read the exponent on each factor for its multiplicity: $(x - 3)^4$ gives multiplicity $4$, while $(x + 2)$ and $(x - 1)$ each have multiplicity $1$."
+          ]
+        },
+        {
+          "ref": "Question 16",
+          "stem": "Find all real zeros of $g(x) = -2x(x + 3)(x - 2)^3$ and indicate the multiplicity of each zero.",
+          "answer": "$x = -3$ (multiplicity $1$), $x = 0$ (multiplicity $1$), $x = 2$ (multiplicity $3$)",
+          "steps": [
+            "The constant $-2$ does not produce a zero.",
+            "Set each variable factor to $0$: $x = 0$ (multiplicity $1$), $x + 3 = 0 \\implies x = -3$ (multiplicity $1$), and $(x - 2)^3 = 0 \\implies x = 2$ (multiplicity $3$)."
+          ]
+        },
+        {
+          "ref": "Question 17",
+          "stem": "Find all real zeros of $y = x^2(x + 2)^3(x - 6)^2$ and indicate the multiplicity of each zero.",
+          "answer": "$x = -2$ (multiplicity $3$), $x = 0$ (multiplicity $2$), $x = 6$ (multiplicity $2$)",
+          "steps": [
+            "Set each factor to $0$ and read its exponent: $x^2 = 0 \\implies x = 0$ (multiplicity $2$), $(x + 2)^3 = 0 \\implies x = -2$ (multiplicity $3$), and $(x - 6)^2 = 0 \\implies x = 6$ (multiplicity $2$)."
+          ]
+        },
+        {
+          "ref": "Question 18",
+          "stem": "Find all real zeros of $h(x) = 4x^3(x + 7)^2(x - 3)$ and indicate the multiplicity of each zero.",
+          "answer": "$x = -7$ (multiplicity $2$), $x = 0$ (multiplicity $3$), $x = 3$ (multiplicity $1$)",
+          "steps": [
+            "Set each variable factor to $0$: $x^3 = 0 \\implies x = 0$ (multiplicity $3$), $(x + 7)^2 = 0 \\implies x = -7$ (multiplicity $2$), and $x - 3 = 0 \\implies x = 3$ (multiplicity $1$)."
+          ]
+        },
+        {
+          "ref": "Question 19",
+          "stem": "Find all real zeros of $k(x) = (x^2 - 9)(x^2 + 6x + 9)$ and indicate the multiplicity of each zero.",
+          "answer": "$x = -3$ (multiplicity $3$), $x = 3$ (multiplicity $1$)",
+          "steps": [
+            "Factor both quadratics: $x^2 - 9 = (x - 3)(x + 3)$ and $x^2 + 6x + 9 = (x + 3)^2$.",
+            "Combine the repeated $(x + 3)$ factors: $k(x) = (x - 3)(x + 3)^3$.",
+            "Read the zeros and multiplicities: $x = -3$ (multiplicity $3$) and $x = 3$ (multiplicity $1$)."
+          ]
+        },
+        {
+          "ref": "Question 20",
+          "stem": "Find all real zeros of $y = -2x(x^2 - 4)(x^2 - 4x + 4)(x^2 - 2x - 8)$ and indicate the multiplicity of each zero.",
+          "answer": "$x = -2$ (multiplicity $2$), $x = 0$ (multiplicity $1$), $x = 2$ (multiplicity $3$), $x = 4$ (multiplicity $1$)",
+          "steps": [
+            "Factor each quadratic: $x^2 - 4 = (x - 2)(x + 2)$, $x^2 - 4x + 4 = (x - 2)^2$, and $x^2 - 2x - 8 = (x - 4)(x + 2)$.",
+            "Combine all repeated linear factors: $y = -2x(x - 2)^3(x + 2)^2(x - 4)$.",
+            "Read the zeros and multiplicities: $x = -2$ (multiplicity $2$), $x = 0$ (multiplicity $1$), $x = 2$ (multiplicity $3$), and $x = 4$ (multiplicity $1$)."
+          ]
+        },
+        {
+          "ref": "Question 21",
+          "stem": "Find all real zeros of $p(x) = (x^3 - 3x^2 - 10x)(x^2 + 7x + 10)$ and indicate the multiplicity of each zero.",
+          "answer": "$x = -5$ (multiplicity $1$), $x = -2$ (multiplicity $2$), $x = 0$ (multiplicity $1$), $x = 5$ (multiplicity $1$)",
+          "steps": [
+            "Factor the first polynomial: $x^3 - 3x^2 - 10x = x(x^2 - 3x - 10) = x(x - 5)(x + 2)$.",
+            "Factor the second polynomial: $x^2 + 7x + 10 = (x + 5)(x + 2)$.",
+            "Combine repeated factors: $p(x) = x(x - 5)(x + 5)(x + 2)^2$.",
+            "Read the zeros and multiplicities: $x = -5$ ($1$), $x = -2$ ($2$), $x = 0$ ($1$), and $x = 5$ ($1$)."
+          ]
+        },
+        {
+          "ref": "Question 22",
+          "stem": "Find all real zeros of $m(x) = (x^3 + x^2 - 12x)(x^4 - 9x^2)$ and indicate the multiplicity of each zero.",
+          "answer": "$x = -4$ (multiplicity $1$), $x = -3$ (multiplicity $1$), $x = 0$ (multiplicity $3$), $x = 3$ (multiplicity $2$)",
+          "steps": [
+            "Factor the first polynomial: $x^3 + x^2 - 12x = x(x^2 + x - 12) = x(x + 4)(x - 3)$.",
+            "Factor the second polynomial: $x^4 - 9x^2 = x^2(x^2 - 9) = x^2(x - 3)(x + 3)$.",
+            "Combine repeated factors: $m(x) = x^3(x + 4)(x - 3)^2(x + 3)$.",
+            "Read the zeros and multiplicities: $x = -4$ ($1$), $x = -3$ ($1$), $x = 0$ ($3$), and $x = 3$ ($2$)."
+          ]
+        },
+        {
+          "ref": "Question 23",
+          "stem": "Find all real zeros of $k(x) = (2x^2 + x - 6)(x^2 + 5x + 6)$ and indicate the multiplicity of each zero.",
+          "answer": "$x = -3$ (multiplicity $1$), $x = -2$ (multiplicity $2$), $x = \\frac{3}{2}$ (multiplicity $1$)",
+          "steps": [
+            "Factor $2x^2 + x - 6 = (2x - 3)(x + 2)$ and $x^2 + 5x + 6 = (x + 2)(x + 3)$.",
+            "Combine repeated factors: $k(x) = (2x - 3)(x + 2)^2(x + 3)$.",
+            "Set each factor to $0$: $x = -3$ (multiplicity $1$), $x = -2$ (multiplicity $2$), and $x = \\frac{3}{2}$ (multiplicity $1$)."
+          ]
+        },
+        {
+          "ref": "Question 24",
+          "stem": "Find all real zeros of $y = x^2(3x^2 - 7x - 6)(x^2 - 3x)$ and indicate the multiplicity of each zero.",
+          "answer": "$x = -\\frac{2}{3}$ (multiplicity $1$), $x = 0$ (multiplicity $3$), $x = 3$ (multiplicity $2$)",
+          "steps": [
+            "Factor $3x^2 - 7x - 6 = (3x + 2)(x - 3)$ and $x^2 - 3x = x(x - 3)$.",
+            "Combine repeated factors: $y = x^2(3x + 2)(x - 3) \\cdot x(x - 3) = x^3(3x + 2)(x - 3)^2$.",
+            "Read the zeros and multiplicities: $x = -\\frac{2}{3}$ (multiplicity $1$), $x = 0$ (multiplicity $3$), and $x = 3$ (multiplicity $2$)."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "End Behavior, Modeling Tables, and Graphical Analysis",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 25",
+          "stem": "The polynomial function $f$ has end behavior $\\lim_{x \\to -\\infty} f(x) = -\\infty$ and $\\lim_{x \\to \\infty} f(x) = -\\infty$. Which of the following functions could be $f(x)$?",
+          "options": [
+            { "label": "A", "text": "$f(x) = 2x^4 + 3x^3 - 2x - 1$" },
+            { "label": "B", "text": "$f(x) = 2x^3 - 4x^2 + 3x + 7$" },
+            { "label": "C", "text": "$f(x) = -2x^4 + 3x^3 - 2x - 1$" },
+            { "label": "D", "text": "$f(x) = -2x^3 - 4x^2 + 3x + 7$" }
+          ],
+          "answer": "C) $f(x) = -2x^4 + 3x^3 - 2x - 1$",
+          "steps": [
+            "Both ends pointing downward ($-\\infty$ on both left and right) requires an even degree and a negative leading coefficient.",
+            "Check the leading terms: A has $+2x^4$ (both ends $+\\infty$), B has $+2x^3$ (opposite ends), C has $-2x^4$ (even degree, negative leading coefficient), and D has $-2x^3$ (opposite ends).",
+            "Only C has both ends going to $-\\infty$."
+          ]
+        },
+        {
+          "ref": "Question 26",
+          "stem": "The polynomial function $g$ has end behavior $\\lim_{x \\to -\\infty} g(x) = \\infty$ and $\\lim_{x \\to \\infty} g(x) = -\\infty$. Which of the following functions could be $g(x)$?",
+          "options": [
+            { "label": "A", "text": "$g(x) = 2x^4 + 3x^3 - 2x - 1$" },
+            { "label": "B", "text": "$g(x) = 2x^3 - 4x^2 + 3x + 7$" },
+            { "label": "C", "text": "$g(x) = -2x^4 + 3x^3 - 2x - 1$" },
+            { "label": "D", "text": "$g(x) = -2x^3 - 4x^2 + 3x + 7$" }
+          ],
+          "answer": "D) $g(x) = -2x^3 - 4x^2 + 3x + 7$",
+          "steps": [
+            "Opposite end behaviors ($+\\infty$ on the left and $-\\infty$ on the right) require an odd degree and a negative leading coefficient.",
+            "Choice D has leading term $-2x^3$ (odd degree $3$ and negative leading coefficient $-2$)."
+          ]
+        },
+        {
+          "ref": "Question 27",
+          "stem": "The polynomial function $h$ has end behavior $\\lim_{x \\to -\\infty} h(x) = -\\infty$ and $\\lim_{x \\to \\infty} h(x) = \\infty$. Which of the following functions could be $h(x)$?",
+          "options": [
+            { "label": "A", "text": "$h(x) = -2x(x - 3)^2(x + 2)^5$" },
+            { "label": "B", "text": "$h(x) = 2x(x - 3)^2(x + 2)^5$" },
+            { "label": "C", "text": "$h(x) = -2x^2(x - 3)^2(x + 2)^5$" },
+            { "label": "D", "text": "$h(x) = 2x^2(x - 3)^2(x + 2)^5$" }
+          ],
+          "answer": "D) $h(x) = 2x^2(x - 3)^2(x + 2)^5$",
+          "steps": [
+            "Left end $-\\infty$ and right end $+\\infty$ requires an odd degree and a positive leading coefficient.",
+            "Compute each degree and leading sign: A has degree $1 + 2 + 5 = 8$ (even, negative); B has degree $8$ (even, positive); C has degree $2 + 2 + 5 = 9$ (odd, negative); D has degree $9$ (odd) and positive leading coefficient $+2$."
+          ]
+        },
+        {
+          "ref": "Question 28",
+          "stem": "Let $k(x) = 4x + 3x^2 + 6x^3 - 7x^4 + 6$. Which of the following pairs of statements about the end behavior of $k$ is correct?",
+          "options": [
+            { "label": "A", "text": "$\\lim_{x \\to -\\infty} k(x) = -\\infty$ and $\\lim_{x \\to \\infty} k(x) = -\\infty$" },
+            { "label": "B", "text": "$\\lim_{x \\to -\\infty} k(x) = -\\infty$ and $\\lim_{x \\to \\infty} k(x) = \\infty$" },
+            { "label": "C", "text": "$\\lim_{x \\to -\\infty} k(x) = \\infty$ and $\\lim_{x \\to \\infty} k(x) = -\\infty$" },
+            { "label": "D", "text": "$\\lim_{x \\to -\\infty} k(x) = \\infty$ and $\\lim_{x \\to \\infty} k(x) = \\infty$" }
+          ],
+          "answer": "A) $\\lim_{x \\to -\\infty} k(x) = -\\infty$ and $\\lim_{x \\to \\infty} k(x) = -\\infty$",
+          "steps": [
+            "Rewrite $k(x)$ in standard descending-power order: $k(x) = -7x^4 + 6x^3 + 3x^2 + 4x + 6$.",
+            "The leading term is $-7x^4$, which has even degree ($4$) and a negative leading coefficient ($-7$).",
+            "Therefore both ends fall toward $-\\infty$."
+          ],
+          "tip": "Watch out for polynomials written out of order—always look for the term with the highest exponent, not just the first term written."
+        },
+        {
+          "ref": "Question 29",
+          "stem": "The table shows values for a function $f$ at selected values of $x$. Which of the following claim and explanation statements best fit these data?",
+          "table": {
+            "headers": ["$x$", "$f(x)$"],
+            "rows": [
+              { "cells": ["$1$", "$-2$"] },
+              { "cells": ["$3$", "$-1$"] },
+              { "cells": ["$5$", "$3$"] },
+              { "cells": ["$7$", "$10$"] },
+              { "cells": ["$9$", "$20$"] }
+            ]
+          },
+          "options": [
+            { "label": "A", "text": "$f$ is best modeled by a linear function because the rate of change over consecutive equal-length input-value intervals is constant." },
+            { "label": "B", "text": "$f$ is best modeled by a linear function because the rate of change over consecutive equal-length input-value intervals is linear." },
+            { "label": "C", "text": "$f$ is best modeled by a quadratic function because the rate of change over consecutive equal-length input-value intervals is constant." },
+            { "label": "D", "text": "$f$ is best modeled by a quadratic function because the rate of change over consecutive equal-length input-value intervals is linear." }
+          ],
+          "answer": "D) $f$ is best modeled by a quadratic function because the rate of change over consecutive equal-length input-value intervals is linear.",
+          "steps": [
+            "The $x$-values increase by equal steps of $2$.",
+            "Compute first differences of $f(x)$: $-1 - (-2) = 1$, $3 - (-1) = 4$, $10 - 3 = 7$, $20 - 10 = 10$ (so average rates of change are $\\frac{1}{2}, 2, \\frac{7}{2}, 5$).",
+            "The first differences ($1, 4, 7, 10$) are not constant, but their own differences ($4 - 1 = 3$, $7 - 4 = 3$, $10 - 7 = 3$) ARE constant.",
+            "Because the rate of change changes linearly (constant second differences), $f$ is best modeled by a quadratic function."
+          ]
+        },
+        {
+          "ref": "Question 30",
+          "stem": "The table shows values for a function $h$ at selected values of $x$. Which of the following claim and explanation statements best fit these data?",
+          "table": {
+            "headers": ["$x$", "$h(x)$"],
+            "rows": [
+              { "cells": ["$0$", "$100$"] },
+              { "cells": ["$10$", "$60$"] },
+              { "cells": ["$20$", "$40$"] },
+              { "cells": ["$30$", "$30$"] },
+              { "cells": ["$40$", "$25$"] }
+            ]
+          },
+          "options": [
+            { "label": "A", "text": "The graph of $h$ could be concave up because the average rates of change over consecutive equal-length input-value intervals are positive." },
+            { "label": "B", "text": "The graph of $h$ could be concave up because the average rates of change over consecutive equal-length input-value intervals are increasing." },
+            { "label": "C", "text": "The graph of $h$ could be concave down because the average rates of change over consecutive equal-length input-value intervals are negative." },
+            { "label": "D", "text": "The graph of $h$ could be concave down because the average rates of change over consecutive equal-length input-value intervals are decreasing." }
+          ],
+          "answer": "B) The graph of $h$ could be concave up because the average rates of change over consecutive equal-length input-value intervals are increasing.",
+          "steps": [
+            "Compute the average rates of change over each consecutive $10$-unit interval: $\\frac{60 - 100}{10} = -4$, $\\frac{40 - 60}{10} = -2$, $\\frac{30 - 40}{10} = -1$, and $\\frac{25 - 30}{10} = -0.5$.",
+            "Observe that $-4 < -2 < -1 < -0.5$: the average rates of change are increasing (becoming less negative).",
+            "Increasing average rates of change indicate that the graph of $h$ could be concave up."
+          ]
+        },
+        {
+          "ref": "Question 31",
+          "stem": "The graph of $f(x)$ starts below the $x$-axis on the left, crosses upward through the $x$-axis, and continues rising faster and faster (bending upward) in Quadrant I. Which of the following statements about $f$ is correct?",
+          "options": [
+            { "label": "A", "text": "The function $f$ is positive and increasing." },
+            { "label": "B", "text": "The rate of change of $f$ is positive and increasing." },
+            { "label": "C", "text": "The function $f$ is negative and increasing." },
+            { "label": "D", "text": "The rate of change of $f$ is negative and increasing." }
+          ],
+          "answer": "B) The rate of change of $f$ is positive and increasing.",
+          "steps": [
+            "Because the graph lies partly below the $x$-axis and partly above it, $f$ is neither always positive nor always negative (eliminating A and C).",
+            "Because the graph rises from left to right, its rate of change is positive (eliminating D).",
+            "Because the curve gets steeper (concave up), the rate of change is also increasing, confirming B."
+          ]
+        },
+        {
+          "ref": "Question 32",
+          "stem": "The graph of $g(x)$ is symmetric across the $y$-axis, lies partly above and partly below the $x$-axis, and bends downward like an upside-down parabola with its vertex on the positive $y$-axis. Which of the following statements about $g$ is correct?",
+          "options": [
+            { "label": "A", "text": "$g$ is an even function and the rate of change of $g$ is increasing." },
+            { "label": "B", "text": "$g$ is an even function and the rate of change of $g$ is decreasing." },
+            { "label": "C", "text": "$g$ is an odd function and the rate of change of $g$ is increasing." },
+            { "label": "D", "text": "$g$ is an odd function and the rate of change of $g$ is decreasing." }
+          ],
+          "answer": "B) $g$ is an even function and the rate of change of $g$ is decreasing.",
+          "steps": [
+            "Mirror symmetry across the $y$-axis means $g(-x) = g(x)$, so $g$ is an even function (eliminating C and D).",
+            "Because the graph is concave down, its slopes move from positive on the left, to $0$ at the vertex, to negative on the right—so the rate of change of $g$ is decreasing."
+          ]
+        },
+        {
+          "ref": "Question 33",
+          "stem": "The graph of $h(x)$ in Quadrant I rises from left to right while gradually flattening out (bending downward). Which of the following statements about $h$ is correct?",
+          "options": [
+            { "label": "A", "text": "$h$ is increasing and the rate of change of $h$ is increasing." },
+            { "label": "B", "text": "$h$ is increasing and the rate of change of $h$ is decreasing." },
+            { "label": "C", "text": "$h$ is decreasing and the rate of change of $h$ is increasing." },
+            { "label": "D", "text": "$h$ is decreasing and the rate of change of $h$ is decreasing." }
+          ],
+          "answer": "B) $h$ is increasing and the rate of change of $h$ is decreasing.",
+          "steps": [
+            "Moving from left to right, the $y$-values go up, so $h$ is increasing (eliminating C and D).",
+            "Because the curve flattens out (concave down), its positive slopes get smaller as $x$ increases, so the rate of change of $h$ is decreasing."
+          ]
+        },
+        {
+          "ref": "Question 34",
+          "stem": "The graph of $k(x)$ in Quadrant I falls steeply near the $y$-axis and then flattens out as $x$ increases (bending upward). Which of the following statements about $k$ is correct?",
+          "options": [
+            { "label": "A", "text": "$k$ is increasing at an increasing rate." },
+            { "label": "B", "text": "$k$ is increasing at a decreasing rate." },
+            { "label": "C", "text": "$k$ is decreasing at an increasing rate." },
+            { "label": "D", "text": "$k$ is decreasing at a decreasing rate." }
+          ],
+          "answer": "D) $k$ is decreasing at a decreasing rate.",
+          "steps": [
+            "Moving from left to right, the graph goes downward, so $k$ is decreasing (eliminating A and B).",
+            "Because the curve flattens out as it falls (concave up), the steep negative slopes become gentler negative slopes closer to $0$—meaning $k$ is decreasing at a decreasing rate."
+          ]
+        }
+      ]
+    }
+  ]
+}

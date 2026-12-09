@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import WorksheetViewer from '../../../../components/WorksheetViewer.astro';
 import { SITE } from '../../../../config/site';
-import { getEntrySlug } from '../../../../utils/math';
+import { getEntrySlug, renderMath } from '../../../../utils/math';
 
 export async function getStaticPaths() {
   const [subjects, worksheets] = await Promise.all([
@@ -30,17 +30,18 @@ export async function getStaticPaths() {
 const { subject, worksheet } = Astro.props;
 const subjectId = subject.id;
 const guideSlug = worksheet.data.relatedGuide;
+const keyConcepts = worksheet.data.keyConcepts;
 ---
 
 <BaseLayout
-  title={`${subject.data.title} — ${worksheet.data.title} Worksheet`}
-  description={worksheet.data.subtitle ?? `${worksheet.data.title} practice worksheet`}
+  title={`${subject.data.title} — ${worksheet.data.title}`}
+  description={worksheet.data.subtitle ?? `${worksheet.data.title} study prep worksheet`}
   accentColor={subject.data.accentColor}
   maxWidth="narrow"
   breadcrumbs={[
     { label: SITE.title, href: '/' },
     { label: subject.data.title, href: `/subjects/${subjectId}/` },
-    { label: `${worksheet.data.title} Worksheet` },
+    { label: worksheet.data.title },
   ]}
 >
   <div class="nav">
@@ -52,12 +53,26 @@ const guideSlug = worksheet.data.relatedGuide;
     )}
   </div>
 
-  <span class="pill">{worksheet.data.pill ?? 'Worksheet · solutions included'}</span>
-  <h1>{worksheet.data.title} — Practice Worksheet</h1>
+  <span class="pill">{worksheet.data.pill ?? 'Worksheet · study prep'}</span>
+  <h1>{worksheet.data.title}</h1>
   <p class="sub">
     {worksheet.data.subtitle ??
-      'Try each problem first, then click Show solution. To print an answer key, expand all solutions before printing.'}
+      'Try each question first, then expand the panel to reveal the answer and an easy-to-follow explanation.'}
   </p>
+
+  {keyConcepts && keyConcepts.length > 0 && (
+    <details class="ws-concepts" open>
+      <summary>Key Terms &amp; Quick Rules</summary>
+      <div class="ws-concepts-list">
+        {keyConcepts.map((item) => (
+          <div class="ws-concept-item">
+            <strong set:html={renderMath(item.term)} />:{' '}
+            <span set:html={renderMath(item.definition)} />
+          </div>
+        ))}
+      </div>
+    </details>
+  )}
 
   <WorksheetViewer sections={worksheet.data.sections} />
 

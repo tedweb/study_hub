@@ -1,0 +1,475 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Polynomials and Complex Zeros",
+  "subtitle": "Practice finding polynomial degrees, real zeros and multiplicities, complex conjugate pairs, factoring, finite differences, and even/odd symmetry.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Topic 1.5A · Aug 21",
+  "order": 4,
+  "footer": "11th Grade Precalculus · Polynomials and Complex Zeros",
+  "keyConcepts": [
+    {
+      "term": "Degree of a Polynomial",
+      "definition": "The highest power of $x$ when a polynomial is expanded. In factored form, add the exponents on all variable factors—constant multipliers like $-2$ or $4$ do not add to the degree."
+    },
+    {
+      "term": "Zero & Multiplicity",
+      "definition": "A zero is an $x$-value that makes the polynomial equal $0$. In $(x - r)^k$, the exponent $k$ is the multiplicity of the zero $x = r$ (telling how many times that factor repeats)."
+    },
+    {
+      "term": "Complex Conjugate Pairs",
+      "definition": "For any polynomial with real coefficients, nonreal complex zeros always come in pairs: if $a + bi$ is a zero ($b \\neq 0$), then $a - bi$ (flipping only the sign of the imaginary part) must also be a zero."
+    },
+    {
+      "term": "Finite Differences",
+      "definition": "When $x$-values are equally spaced, take consecutive differences of the $y$-values ($1$st, $2$nd, $3$rd, ...). The first level where the differences are constant and nonzero equals the least possible degree of the polynomial."
+    },
+    {
+      "term": "Even & Odd Symmetry",
+      "definition": "An even function satisfies $f(-x) = f(x)$, giving mirror symmetry across the $y$-axis ($(x, y)$ matches $(-x, y)$). An odd function satisfies $f(-x) = -f(x)$, giving $180^\\circ$ rotational symmetry about the origin ($(x, y)$ matches $(-x, -y)$)."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Worksheet A — Degree, Zeros, and Multiplicity",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Worksheet A · Question 1",
+          "stem": "For the polynomial $f(x) = 4(x + 3)^2(x - 1)$, state its degree, all real zeros, and the multiplicity of each zero.",
+          "answer": "Degree $= 3$; zeros: $x = -3$ (multiplicity $2$), $x = 1$ (multiplicity $1$).",
+          "steps": [
+            "Add the exponents on the variable factors to find the degree: $2 + 1 = 3$. The constant $4$ does not affect the degree.",
+            "Set each variable factor equal to $0$: $x + 3 = 0 \\implies x = -3$, and $x - 1 = 0 \\implies x = 1$.",
+            "Read the exponent on each factor for its multiplicity: $(x + 3)^2$ gives multiplicity $2$, and $(x - 1)^1$ gives multiplicity $1$."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 2",
+          "stem": "For the polynomial $g(x) = -2x(x - 5)^3(x + 1)^2$, state its degree, all real zeros, and the multiplicity of each zero.",
+          "answer": "Degree $= 6$; zeros: $x = 0$ (multiplicity $1$), $x = 5$ (multiplicity $3$), $x = -1$ (multiplicity $2$).",
+          "steps": [
+            "Add the exponents of the variable factors: $1 + 3 + 2 = 6$. The constant multiplier $-2$ does not change the degree or the zeros.",
+            "Set each factor equal to $0$: $x = 0$ (exponent $1$), $x - 5 = 0 \\implies x = 5$ (exponent $3$), and $x + 1 = 0 \\implies x = -1$ (exponent $2$).",
+            "Match each zero with the exponent on its factor to state the multiplicities."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 3",
+          "stem": "For the polynomial $h(x) = x^3(x + 4)(x - e)$, state its degree, all real zeros, and the multiplicity of each zero.",
+          "answer": "Degree $= 5$; zeros: $x = 0$ (multiplicity $3$), $x = -4$ (multiplicity $1$), $x = e$ (multiplicity $1$).",
+          "steps": [
+            "Add the exponents of the variable factors: $3 + 1 + 1 = 5$.",
+            "Note that $e \\approx 2.718$ is a real constant, not a variable, so $(x - e)$ is a linear factor.",
+            "Set each factor to $0$: $x^3 = 0 \\implies x = 0$ (multiplicity $3$), $x + 4 = 0 \\implies x = -4$ (multiplicity $1$), and $x - e = 0 \\implies x = e$ (multiplicity $1$)."
+          ],
+          "tip": "Treat mathematical constants like $e$ or $\\pi$ as ordinary real numbers when finding zeros from factors such as $(x - e)$."
+        },
+        {
+          "ref": "Worksheet A · Question 4",
+          "stem": "For the polynomial $k(x) = -3(x + 7)^4(2x + 1)^2$, state its degree, all real zeros, and the multiplicity of each zero.",
+          "answer": "Degree $= 6$; zeros: $x = -7$ (multiplicity $4$), $x = -\\frac{1}{2}$ (multiplicity $2$).",
+          "steps": [
+            "Add the exponents on the variable factors: $4 + 2 = 6$.",
+            "Set the first factor to $0$: $x + 7 = 0 \\implies x = -7$, with multiplicity $4$.",
+            "Set the second factor to $0$: $2x + 1 = 0 \\implies 2x = -1 \\implies x = -\\frac{1}{2}$, with multiplicity $2$."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 5",
+          "stem": "For the polynomial $y = (x^2 - 9)(x^2 - 4x + 4)$, state its degree, all real zeros, and the multiplicity of each zero.",
+          "answer": "Degree $= 4$; zeros: $x = 3$ (multiplicity $1$), $x = -3$ (multiplicity $1$), $x = 2$ (multiplicity $2$).",
+          "steps": [
+            "Factor each quadratic first: $x^2 - 9 = (x - 3)(x + 3)$ (difference of squares) and $x^2 - 4x + 4 = (x - 2)^2$ (perfect square trinomial).",
+            "Rewrite in fully factored form: $y = (x - 3)(x + 3)(x - 2)^2$.",
+            "Add the exponents of the linear factors to get the degree: $1 + 1 + 2 = 4$.",
+            "The zeros are $x = 3$ (multiplicity $1$), $x = -3$ (multiplicity $1$), and $x = 2$ (multiplicity $2$)."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 6",
+          "stem": "For the polynomial $p(x) = x^3 + 10x^2 + 25x$, state its degree, all real zeros, and the multiplicity of each zero.",
+          "answer": "Degree $= 3$; zeros: $x = 0$ (multiplicity $1$), $x = -5$ (multiplicity $2$).",
+          "steps": [
+            "Look at the highest exponent of $x$ in standard form: the degree is $3$.",
+            "Factor out the greatest common factor $x$: $p(x) = x(x^2 + 10x + 25)$.",
+            "Factor the perfect square trinomial: $p(x) = x(x + 5)^2$.",
+            "Set each factor equal to $0$: $x = 0$ (multiplicity $1$) and $x = -5$ (multiplicity $2$)."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 7",
+          "stem": "For the polynomial $m(x) = (x^2 - 1)(x^2 + 2x + 1)$, state its degree, all real zeros, and the multiplicity of each zero.",
+          "answer": "Degree $= 4$; zeros: $x = 1$ (multiplicity $1$), $x = -1$ (multiplicity $3$).",
+          "steps": [
+            "Factor each quadratic: $x^2 - 1 = (x - 1)(x + 1)$ and $x^2 + 2x + 1 = (x + 1)^2$.",
+            "Combine the repeated $(x + 1)$ factors: $m(x) = (x - 1)(x + 1)(x + 1)^2 = (x - 1)(x + 1)^3$.",
+            "Add the exponents: $1 + 3 = 4$, so the degree is $4$.",
+            "The zeros are $x = 1$ (multiplicity $1$) and $x = -1$ (multiplicity $3$)."
+          ],
+          "tip": "Always combine matching factors across parentheses before reading multiplicities—here $(x + 1)$ appears once in the first factor and twice in the second, giving total multiplicity $3$."
+        },
+        {
+          "ref": "Worksheet A · Question 8",
+          "stem": "For the polynomial $f(x) = 4x^3(x^2 - 2x - 8)(x^2 + x - 20)$, state its degree, all real zeros, and the multiplicity of each zero.",
+          "answer": "Degree $= 7$; zeros: $x = 0$ (multiplicity $3$), $x = 4$ (multiplicity $2$), $x = -2$ (multiplicity $1$), $x = -5$ (multiplicity $1$).",
+          "steps": [
+            "Factor both quadratics: $x^2 - 2x - 8 = (x - 4)(x + 2)$ and $x^2 + x - 20 = (x + 5)(x - 4)$.",
+            "Combine identical factors: $4x^3(x - 4)^2(x + 2)(x + 5)$.",
+            "Add the exponents of all variable factors: $3 + 2 + 1 + 1 = 7$.",
+            "Read the zeros and multiplicities: $x = 0$ (multiplicity $3$), $x = 4$ (multiplicity $2$), $x = -2$ (multiplicity $1$), and $x = -5$ (multiplicity $1$)."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Worksheet A — Complex Conjugate Zeros & Least Degree",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Worksheet A · Question 9",
+          "stem": "Given that $x = 3 - 2i$ is a complex zero of a polynomial function with real coefficients, determine the conjugate zero that must also be a zero of the polynomial.",
+          "answer": "$x = 3 + 2i$",
+          "steps": [
+            "Nonreal complex zeros of polynomials with real coefficients always appear in conjugate pairs $a + bi$ and $a - bi$.",
+            "Keep the real part ($3$) the same and change the sign of the imaginary part ($-2i \\to +2i$).",
+            "The conjugate zero is $x = 3 + 2i$."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 10",
+          "stem": "Given that $x = -4 + 6i$ is a complex zero of a polynomial function with real coefficients, determine the conjugate zero that must also be a zero of the polynomial.",
+          "answer": "$x = -4 - 6i$",
+          "steps": [
+            "Keep the real part ($-4$) unchanged and flip the sign of the imaginary part ($+6i \\to -6i$).",
+            "The conjugate zero is $x = -4 - 6i$."
+          ],
+          "tip": "Only the sign in front of $i$ changes when taking a complex conjugate—never flip the sign of the real part."
+        },
+        {
+          "ref": "Worksheet A · Question 11",
+          "stem": "Given that $x = 5 + i$ is a complex zero of a polynomial function with real coefficients, determine the conjugate zero that must also be a zero of the polynomial.",
+          "answer": "$x = 5 - i$",
+          "steps": [
+            "Write the imaginary part with its coefficient: $5 + 1i$.",
+            "Change the sign of the imaginary part to get the conjugate: $5 - i$."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 12",
+          "stem": "Given that $x = -1 - i$ is a complex zero of a polynomial function with real coefficients, determine the conjugate zero that must also be a zero of the polynomial.",
+          "answer": "$x = -1 + i$",
+          "steps": [
+            "Keep the real part $-1$ fixed and flip $-i$ to $+i$.",
+            "The conjugate zero is $x = -1 + i$."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 13",
+          "stem": "Given that $x = 4i$ is a complex zero of a polynomial function with real coefficients, determine the conjugate zero that must also be a zero of the polynomial.",
+          "answer": "$x = -4i$",
+          "steps": [
+            "Rewrite $4i$ in standard $a + bi$ form as $0 + 4i$.",
+            "Flip the sign of the imaginary part to get $0 - 4i = -4i$."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 14",
+          "stem": "Given that $x = -3i$ is a complex zero of a polynomial function with real coefficients, determine the conjugate zero that must also be a zero of the polynomial.",
+          "answer": "$x = 3i$",
+          "steps": [
+            "Rewrite $-3i$ as $0 - 3i$.",
+            "Flip the sign of the imaginary part to get $0 + 3i = 3i$."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 15",
+          "stem": "A polynomial with real coefficients has zeros $x = 3$ (multiplicity $2$), $x = 3i$, and $x = 4 - i$. Determine the least possible degree of the polynomial.",
+          "answer": "$6$",
+          "steps": [
+            "List the given zeros with their multiplicities: $x = 3$ counts $2$ times, $x = 3i$ counts $1$ time, and $x = 4 - i$ counts $1$ time.",
+            "Because the coefficients are real, include the complex conjugate of each nonreal zero: $x = -3i$ ($1$ time) and $x = 4 + i$ ($1$ time).",
+            "Add all zero counts together: $2 + 1 + 1 + 1 + 1 = 6$."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 16",
+          "stem": "A polynomial with real coefficients has zeros $x = 0$, $x = -1$ (multiplicity $3$), $x = 5$ (multiplicity $2$), and $x = -1 + 5i$. Determine the least possible degree of the polynomial.",
+          "answer": "$8$",
+          "steps": [
+            "Count the given zeros with multiplicity: $x = 0$ ($1$), $x = -1$ ($3$), $x = 5$ ($2$), and $x = -1 + 5i$ ($1$).",
+            "Add the required complex conjugate zero $x = -1 - 5i$ ($1$).",
+            "Sum all multiplicities: $1 + 3 + 2 + 1 + 1 = 8$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Worksheet A — Factoring Polynomial Expressions",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Worksheet A · Question 17",
+          "stem": "Factor the expression $x^2 - 25$ completely over the real numbers, if possible. If it cannot be factored, write \"Not Factorable.\"",
+          "answer": "$(x - 5)(x + 5)$",
+          "steps": [
+            "Recognize a difference of two squares: $a^2 - b^2 = (a - b)(a + b)$.",
+            "Here $a = x$ and $b = 5$, so $x^2 - 25 = (x - 5)(x + 5)$."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 18",
+          "stem": "Factor the expression $x^3 + 5x^2 + 6x$ completely over the real numbers, if possible. If it cannot be factored, write \"Not Factorable.\"",
+          "answer": "$x(x + 2)(x + 3)$",
+          "steps": [
+            "First factor out the greatest common factor $x$: $x(x^2 + 5x + 6)$.",
+            "Find two numbers that multiply to $6$ and add to $5$: $2$ and $3$.",
+            "Write the complete factorization: $x(x + 2)(x + 3)$."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 19",
+          "stem": "Factor the expression $(x^2 - 49)(x^2 + 5x - 14)$ completely over the real numbers, if possible. If it cannot be factored, write \"Not Factorable.\"",
+          "answer": "$(x - 7)(x + 7)^2(x - 2)$",
+          "steps": [
+            "Factor the difference of squares: $x^2 - 49 = (x - 7)(x + 7)$.",
+            "Factor the quadratic trinomial (numbers multiplying to $-14$ and adding to $5$ are $7$ and $-2$): $x^2 + 5x - 14 = (x + 7)(x - 2)$.",
+            "Combine the repeated factor $(x + 7)$ to get $(x - 7)(x + 7)^2(x - 2)$."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 20",
+          "stem": "Factor the expression $(x^2 + 4)(x^2 + 9)$ completely over the real numbers, if possible. If it cannot be factored further over the real numbers, write \"Not Factorable.\"",
+          "answer": "Not Factorable over the real numbers (already fully factored over $\\mathbb{R}$; over the complex numbers it factors as $(x - 2i)(x + 2i)(x - 3i)(x + 3i)$).",
+          "steps": [
+            "Both $x^2 + 4$ and $x^2 + 9$ are sums of squares ($x^2 + a^2$ with $a > 0$), which never equal $0$ for any real value of $x$.",
+            "Because neither factor has real zeros, the expression cannot be factored further over the real numbers.",
+            "If complex linear factors are allowed, $x^2 + 4 = (x - 2i)(x + 2i)$ and $x^2 + 9 = (x - 3i)(x + 3i)$."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 21",
+          "stem": "Factor the expression $2x^2 - x - 6$ completely over the real numbers, if possible. If it cannot be factored, write \"Not Factorable.\"",
+          "answer": "$(2x + 3)(x - 2)$",
+          "steps": [
+            "Multiply the leading coefficient and constant term: $2(-6) = -12$.",
+            "Find two numbers that multiply to $-12$ and add to $-1$: $-4$ and $3$.",
+            "Split the middle term and factor by grouping: $2x^2 - 4x + 3x - 6 = 2x(x - 2) + 3(x - 2) = (2x + 3)(x - 2)$."
+          ]
+        },
+        {
+          "ref": "Worksheet A · Question 22",
+          "stem": "Factor the expression $(2x^2 - 7x - 4)(x^2 - x - 12)$ completely over the real numbers, if possible. If it cannot be factored, write \"Not Factorable.\"",
+          "answer": "$(2x + 1)(x - 4)^2(x + 3)$",
+          "steps": [
+            "Factor $2x^2 - 7x - 4$: numbers multiplying to $-8$ and adding to $-7$ are $-8$ and $1$, giving $2x^2 - 8x + x - 4 = (2x + 1)(x - 4)$.",
+            "Factor $x^2 - x - 12$: numbers multiplying to $-12$ and adding to $-1$ are $-4$ and $3$, giving $(x - 4)(x + 3)$.",
+            "Combine the repeated $(x - 4)$ factor: $(2x + 1)(x - 4)^2(x + 3)$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Worksheet B — Finite Differences and Polynomial Degree",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Worksheet B · Question 1",
+          "stem": "The table gives values of a polynomial function $f(x)$. Determine the degree of $f$.",
+          "table": {
+            "headers": ["$x$", "$f(x)$"],
+            "rows": [
+              { "cells": ["$1$", "$5$"] },
+              { "cells": ["$4$", "$7$"] },
+              { "cells": ["$7$", "$4$"] },
+              { "cells": ["$10$", "$-2$"] },
+              { "cells": ["$13$", "$-9$"] },
+              { "cells": ["$16$", "$-15$"] }
+            ]
+          },
+          "answer": "Degree $3$",
+          "steps": [
+            "Check that the $x$-values are equally spaced: each step increases by $3$.",
+            "Compute the first differences of $f(x)$: $7 - 5 = 2$, $4 - 7 = -3$, $-2 - 4 = -6$, $-9 - (-2) = -7$, $-15 - (-9) = -6$.",
+            "Compute the second differences: $-3 - 2 = -5$, $-6 - (-3) = -3$, $-7 - (-6) = -1$, $-6 - (-7) = 1$.",
+            "Compute the third differences: $-3 - (-5) = 2$, $-1 - (-3) = 2$, $1 - (-1) = 2$.",
+            "Because the third differences are constant and nonzero, $f$ has degree $3$."
+          ]
+        },
+        {
+          "ref": "Worksheet B · Question 2",
+          "stem": "The table gives values of a polynomial function $g(x)$. Determine the degree of $g$.",
+          "table": {
+            "headers": ["$x$", "$g(x)$"],
+            "rows": [
+              { "cells": ["$-3$", "$3$"] },
+              { "cells": ["$-1$", "$4$"] },
+              { "cells": ["$1$", "$4$"] },
+              { "cells": ["$3$", "$3$"] },
+              { "cells": ["$5$", "$1$"] },
+              { "cells": ["$7$", "$-2$"] }
+            ]
+          },
+          "answer": "Degree $2$",
+          "steps": [
+            "Check that the $x$-values are equally spaced: each step increases by $2$.",
+            "Compute the first differences of $g(x)$: $1, 0, -1, -2, -3$.",
+            "Compute the second differences: $0 - 1 = -1$, $-1 - 0 = -1$, $-2 - (-1) = -1$, $-3 - (-2) = -1$.",
+            "Because the second differences are constant and nonzero, $g$ has degree $2$."
+          ]
+        },
+        {
+          "ref": "Worksheet B · Question 3",
+          "stem": "The table gives values of a polynomial function $h(x)$. Determine the degree of $h$.",
+          "table": {
+            "headers": ["$x$", "$h(x)$"],
+            "rows": [
+              { "cells": ["$1$", "$-7$"] },
+              { "cells": ["$2$", "$-3$"] },
+              { "cells": ["$3$", "$1$"] },
+              { "cells": ["$4$", "$6$"] },
+              { "cells": ["$5$", "$13$"] },
+              { "cells": ["$6$", "$23$"] }
+            ]
+          },
+          "answer": "Degree $3$",
+          "steps": [
+            "Check that the $x$-values are equally spaced: each step increases by $1$.",
+            "Compute the first differences of $h(x)$: $4, 4, 5, 7, 10$.",
+            "Compute the second differences: $0, 1, 2, 3$.",
+            "Compute the third differences: $1, 1, 1$.",
+            "Because the third differences are constant and nonzero, $h$ has degree $3$."
+          ]
+        },
+        {
+          "ref": "Worksheet B · Question 4",
+          "stem": "The table gives values of a polynomial function $k(x)$. Determine the degree of $k$.",
+          "table": {
+            "headers": ["$x$", "$k(x)$"],
+            "rows": [
+              { "cells": ["$-4$", "$12$"] },
+              { "cells": ["$-2$", "$7$"] },
+              { "cells": ["$0$", "$2$"] },
+              { "cells": ["$2$", "$-3$"] },
+              { "cells": ["$4$", "$-8$"] },
+              { "cells": ["$6$", "$-13$"] }
+            ]
+          },
+          "answer": "Degree $1$",
+          "steps": [
+            "Check that the $x$-values are equally spaced: each step increases by $2$.",
+            "Compute the first differences of $k(x)$: $-5, -5, -5, -5, -5$.",
+            "Because the first differences are already constant and nonzero, $k$ is a linear polynomial of degree $1$."
+          ]
+        },
+        {
+          "ref": "Worksheet B · Question 5",
+          "stem": "The table gives values of a polynomial function $p(x)$. Determine the degree of $p$.",
+          "table": {
+            "headers": ["$x$", "$p(x)$"],
+            "rows": [
+              { "cells": ["$0$", "$-7$"] },
+              { "cells": ["$4$", "$-5$"] },
+              { "cells": ["$8$", "$-7$"] },
+              { "cells": ["$12$", "$-8$"] },
+              { "cells": ["$16$", "$-5$"] },
+              { "cells": ["$20$", "$3$"] }
+            ]
+          },
+          "answer": "Degree $4$",
+          "steps": [
+            "Check that the $x$-values are equally spaced: each step increases by $4$.",
+            "First differences: $2, -2, -1, 3, 8$.",
+            "Second differences: $-4, 1, 4, 5$.",
+            "Third differences: $5, 3, 1$.",
+            "Fourth differences: $-2, -2$. Because the fourth differences are constant and nonzero, $p$ has degree $4$."
+          ]
+        },
+        {
+          "ref": "Worksheet B · Question 6",
+          "stem": "The table gives values of a polynomial function $M(x)$. Determine the degree of $M$.",
+          "table": {
+            "headers": ["$x$", "$M(x)$"],
+            "rows": [
+              { "cells": ["$-2$", "$40$"] },
+              { "cells": ["$-1$", "$22$"] },
+              { "cells": ["$0$", "$9$"] },
+              { "cells": ["$1$", "$1$"] },
+              { "cells": ["$2$", "$-2$"] },
+              { "cells": ["$3$", "$0$"] }
+            ]
+          },
+          "answer": "Degree $2$",
+          "steps": [
+            "Check that the $x$-values are equally spaced: each step increases by $1$.",
+            "First differences: $-18, -13, -8, -3, 2$.",
+            "Second differences: $5, 5, 5, 5$.",
+            "Because the second differences are constant and nonzero, $M$ has degree $2$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Worksheet B — Even and Odd Functions",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Worksheet B · Question 7",
+          "stem": "Let $g$ be an odd function that is strictly increasing, with selected values shown in the table below. Find the values of the constants $a$, $b$, and $c$.",
+          "table": {
+            "rows": [
+              { "header": "$x$", "cells": ["$a$", "$-4$", "$-1$", "$1$", "$b$", "$12$", "$17$"] },
+              { "header": "$g(x)$", "cells": ["$-17$", "$-11$", "$a + b$", "$c$", "$11$", "$17$", "$23$"] }
+            ]
+          },
+          "answer": "$a = -12,\\ b = 4,\\ c = 8$",
+          "steps": [
+            "Because $g$ is odd, $g(-x) = -g(x)$. Since $g(12) = 17$, we have $g(-12) = -17$. Since $g$ is strictly increasing, each output comes from a unique input, so $a = -12$.",
+            "Since $g(-4) = -11$, odd symmetry gives $g(4) = -g(-4) = 11$. From the table $g(b) = 11$, so $b = 4$.",
+            "Compute $g(-1) = a + b = -12 + 4 = -8$.",
+            "Use odd symmetry one more time: $c = g(1) = -g(-1) = -(-8) = 8$."
+          ]
+        },
+        {
+          "ref": "Worksheet B · Question 8",
+          "stem": "An odd function $f$ is graphed on $-6 \\le x \\le 0$ as three connected straight-line segments passing through $(-6, 7)$, $(-4, 2)$, $(-2, 2)$, and $(0, 0)$. Describe how to complete the graph of $f$ on $0 \\le x \\le 6$ and list the key corner points.",
+          "answer": "Rotate the left half $180^\\circ$ about the origin $(0, 0)$, connecting $(0, 0) \\to (2, -2) \\to (4, -2) \\to (6, -7)$.",
+          "steps": [
+            "Because $f$ is odd, $f(-x) = -f(x)$, meaning every point $(x, y)$ on the graph pairs with $(-x, -y)$ (a $180^\\circ$ rotation around the origin).",
+            "Negate both coordinates of each corner point on $-6 \\le x \\le 0$: $(0, 0) \\to (0, 0)$, $(-2, 2) \\to (2, -2)$, $(-4, 2) \\to (4, -2)$, and $(-6, 7) \\to (6, -7)$.",
+            "Connect these reflected points in order with straight line segments to complete the graph on $0 \\le x \\le 6$."
+          ]
+        },
+        {
+          "ref": "Worksheet B · Question 9",
+          "stem": "An odd function $g$ is graphed on $-6 \\le x \\le 0$: starting near $(-6, -6)$, the smooth curve rises to a local maximum near $(-4, -1)$, dips to a local minimum near $(-2, -3)$, and then rises through $(0, 0)$. Describe how to complete the graph of $g$ on $0 \\le x \\le 6$.",
+          "answer": "Rotate the entire left-hand curve $180^\\circ$ about $(0, 0)$: it rises from $(0, 0)$ to a local maximum near $(2, 3)$, dips to a local minimum near $(4, 1)$, and continues upward toward $(6, 6)$.",
+          "steps": [
+            "Apply the odd symmetry rule $(x, y) \\to (-x, -y)$ to rotate the curve $180^\\circ$ about the origin.",
+            "The local maximum near $(-4, -1)$ becomes a local minimum near $(4, 1)$.",
+            "The local minimum near $(-2, -3)$ becomes a local maximum near $(2, 3)$, and the curve stays symmetric through $(0, 0)$."
+          ]
+        },
+        {
+          "ref": "Worksheet B · Question 10",
+          "stem": "An even function $h$ is graphed on $-6 \\le x \\le 0$ as connected straight-line segments passing through $(-6, 3)$, $(-4, 3)$, $(-2, -3)$, and $(0, -1)$. Describe how to complete the graph of $h$ on $0 \\le x \\le 6$ and list the key corner points.",
+          "answer": "Reflect the left half across the $y$-axis, connecting $(0, -1) \\to (2, -3) \\to (4, 3) \\to (6, 3)$.",
+          "steps": [
+            "Because $h$ is even, $h(-x) = h(x)$, meaning the graph has mirror symmetry across the $y$-axis: every point $(-x, y)$ copies to $(x, y)$.",
+            "Negate only the $x$-coordinates of the corner points: $(0, -1) \\to (0, -1)$, $(-2, -3) \\to (2, -3)$, $(-4, 3) \\to (4, 3)$, and $(-6, 3) \\to (6, 3)$.",
+            "Connect these points in order with straight line segments."
+          ]
+        },
+        {
+          "ref": "Worksheet B · Question 11",
+          "stem": "An even function $k$ is graphed on $-6 \\le x \\le 0$: the smooth curve starts near $(-6, 1)$, rises to a local maximum near $(-5, 2)$, crosses the $x$-axis near $x = -3$, and decreases to $(0, -3)$. Describe how to complete the graph of $k$ on $0 \\le x \\le 6$.",
+          "answer": "Reflect the curve horizontally across the $y$-axis: starting from $(0, -3)$, it rises through an $x$-intercept near $x = 3$ to a local maximum near $(5, 2)$ and ends near $(6, 1)$.",
+          "steps": [
+            "Use even symmetry $k(-x) = k(x)$, which reflects every point $(-x, y)$ across the $y$-axis to $(x, y)$.",
+            "The $y$-intercept $(0, -3)$ stays fixed, the $x$-intercept near $x = -3$ mirrors to $x = 3$, and the local maximum near $(-5, 2)$ mirrors to a local maximum near $(5, 2)$.",
+            "Continue the curve symmetrically to end near $(6, 1)$."
+          ]
+        }
+      ]
+    }
+  ]
+}

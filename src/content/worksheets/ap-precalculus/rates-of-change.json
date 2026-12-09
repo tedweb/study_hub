@@ -1,0 +1,203 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Rates of Change",
+  "subtitle": "Compute average rates of change, estimate rates at a point, interpret units, and describe increasing or decreasing behavior.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Topic 1.2 · Aug 10",
+  "order": 1,
+  "footer": "11th Grade Precalculus · Rates of Change",
+  "keyConcepts": [
+    {
+      "term": "Rate of Change",
+      "definition": "Measures how rapidly a function's output changes relative to its input, always expressed as output units per input unit (such as dollars per month or degrees per hour)."
+    },
+    {
+      "term": "Average Rate of Change",
+      "definition": "Over an interval $[a, b]$, calculated as $\\frac{f(b) - f(a)}{b - a}$. Graphically, this equals the slope of the secant line connecting $(a, f(a))$ and $(b, f(b))$."
+    },
+    {
+      "term": "Rate of Change at a Point",
+      "definition": "Describes how quickly the output is changing right at one specific input value. In AP Precalculus, it is estimated using average rates of change over very small intervals surrounding that point."
+    },
+    {
+      "term": "Sign of the Rate",
+      "definition": "A positive rate means the function is increasing, a negative rate means the function is decreasing, and a zero rate means the graph is locally horizontal (momentarily not changing)."
+    },
+    {
+      "term": "Comparing Rates & Changing Slopes",
+      "definition": "A larger positive rate means faster increase, while a more negative rate means faster decrease. Watching whether secant slopes get steeper or flatter tells you how the graph bends."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Multiple Choice",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1",
+          "stem": "Which expression gives the average rate of change of $f$ over the interval $[a, b]$?",
+          "options": [
+            { "label": "A", "text": "$\\dfrac{f(b) + f(a)}{b + a}$" },
+            { "label": "B", "text": "$\\dfrac{f(b) - f(a)}{b - a}$" },
+            { "label": "C", "text": "$\\dfrac{b - a}{f(b) - f(a)}$" },
+            { "label": "D", "text": "$f(b) - f(a)$" }
+          ],
+          "answer": "B) $\\dfrac{f(b) - f(a)}{b - a}$",
+          "steps": [
+            "Average rate of change measures the change in output divided by the change in input: $\\frac{\\text{change in } f}{\\text{change in } x}$.",
+            "Over $[a, b]$, the output changes from $f(a)$ to $f(b)$ (a difference of $f(b) - f(a)$) while the input changes from $a$ to $b$ (a difference of $b - a$).",
+            "Dividing those two changes gives $\\frac{f(b) - f(a)}{b - a}$, which is choice B."
+          ]
+        },
+        {
+          "ref": "Question 2",
+          "stem": "A function contains the points $(2, 5)$ and $(6, 17)$. What is its average rate of change between these two points?",
+          "options": [
+            { "label": "A", "text": "$2$" },
+            { "label": "B", "text": "$3$" },
+            { "label": "C", "text": "$4$" },
+            { "label": "D", "text": "$12$" }
+          ],
+          "answer": "B) $3$",
+          "steps": [
+            "Use the average rate of change formula $\\frac{f(b) - f(a)}{b - a}$ with $(a, f(a)) = (2, 5)$ and $(b, f(b)) = (6, 17)$.",
+            "Compute the ratio: $\\frac{17 - 5}{6 - 2} = \\frac{12}{4} = 3$."
+          ]
+        },
+        {
+          "ref": "Question 3",
+          "stem": "If a function is decreasing over an interval, its average rate of change over that interval will generally be:",
+          "options": [
+            { "label": "A", "text": "Positive" },
+            { "label": "B", "text": "Negative" },
+            { "label": "C", "text": "Zero" },
+            { "label": "D", "text": "Undefined" }
+          ],
+          "answer": "B) Negative",
+          "steps": [
+            "When a function decreases as the input moves left to right from $a$ to $b$, we have $b - a > 0$ while the output drops, so $f(b) - f(a) < 0$.",
+            "A negative change in output divided by a positive change in input gives a negative average rate of change."
+          ]
+        },
+        {
+          "ref": "Question 4",
+          "stem": "What does a rate of change of zero at a point suggest about the graph of a function?",
+          "options": [
+            { "label": "A", "text": "The graph is vertical." },
+            { "label": "B", "text": "The function does not exist." },
+            { "label": "C", "text": "The graph is locally horizontal." },
+            { "label": "D", "text": "The function must equal zero." }
+          ],
+          "answer": "C) The graph is locally horizontal.",
+          "steps": [
+            "A rate of change of $0$ means the output is momentarily neither rising nor falling at that input.",
+            "Graphically, a slope of $0$ corresponds to a horizontal line, so the curve is locally horizontal at that point."
+          ],
+          "tip": "A rate of change of $0$ tells you the slope is flat at that point—not that the $y$-value itself is $0$."
+        },
+        {
+          "ref": "Question 5",
+          "stem": "Which graphical feature represents the average rate of change of a function over an interval?",
+          "options": [
+            { "label": "A", "text": "The slope of a secant line" },
+            { "label": "B", "text": "The $y$-intercept" },
+            { "label": "C", "text": "The location of a maximum" },
+            { "label": "D", "text": "The area below the graph" }
+          ],
+          "answer": "A) The slope of a secant line",
+          "steps": [
+            "A secant line is the straight line drawn through two points on a graph, $(a, f(a))$ and $(b, f(b))$.",
+            "Its slope is $\\frac{f(b) - f(a)}{b - a}$, which is the exact definition of the average rate of change over $[a, b]$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Calculation and Interpretation",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 6",
+          "stem": "Find the average rate of change of $f(x) = x^2 + 3x$ over the interval $[1, 4]$.",
+          "answer": "$8$",
+          "steps": [
+            "First evaluate the function at both endpoints of $[1, 4]$: $f(1) = 1^2 + 3(1) = 4$ and $f(4) = 4^2 + 3(4) = 16 + 12 = 28$.",
+            "Substitute into the average rate of change formula: $\\frac{f(4) - f(1)}{4 - 1} = \\frac{28 - 4}{3} = \\frac{24}{3} = 8$."
+          ]
+        },
+        {
+          "ref": "Question 7",
+          "stem": "The temperature is $72^\\circ\\text{F}$ at 2:00 p.m. and $60^\\circ\\text{F}$ at 5:00 p.m. Find and interpret the average rate of change.",
+          "answer": "$-4^\\circ\\text{F}$ per hour (the temperature decreased by an average of $4^\\circ\\text{F}$ each hour)",
+          "steps": [
+            "Take the change in temperature (output) divided by the elapsed time in hours (input): $\\frac{60 - 72}{5 - 2} = \\frac{-12}{3} = -4$.",
+            "Attach output units per input unit: $-4^\\circ\\text{F}$ per hour.",
+            "In context, the negative sign means the temperature decreased by an average of $4^\\circ\\text{F}$ each hour between 2:00 p.m. and 5:00 p.m."
+          ]
+        },
+        {
+          "ref": "Question 8",
+          "stem": "A company's revenue increases from \\$2,400 to \\$3,600 over four months. Find the average rate of change and include units.",
+          "answer": "\\$300 per month",
+          "steps": [
+            "Divide the change in revenue by the number of months: $\\frac{3600 - 2400}{4} = \\frac{1200}{4} = 300$.",
+            "Include output units per input unit: the company's revenue increased by an average of \\$300 per month."
+          ]
+        },
+        {
+          "ref": "Question 9",
+          "stem": "Near $x = 4$, a function $f$ has the values shown in the table below. Use this interval to approximate the rate of change at $x = 4$.",
+          "table": {
+            "headers": ["$x$", "$f(x)$"],
+            "rows": [
+              { "cells": ["$3.9$", "$9.61$"] },
+              { "cells": ["$4.1$", "$10.41$"] }
+            ]
+          },
+          "answer": "Approximately $4$",
+          "steps": [
+            "To estimate the rate of change at $x = 4$, compute the average rate of change over the small interval $[3.9, 4.1]$ surrounding $x = 4$.",
+            "Find the change in output: $10.41 - 9.61 = 0.80$.",
+            "Find the change in input: $4.1 - 3.9 = 0.20$.",
+            "Divide to get the approximate rate: $\\frac{0.80}{0.20} = 4$."
+          ],
+          "tip": "Be careful when dividing decimals: $\\frac{0.80}{0.20} = \\frac{8}{2} = 4$ (multiply top and bottom by $10$ to avoid decimal slips)."
+        },
+        {
+          "ref": "Question 10",
+          "stem": "Local average rates of change near two points are $1.8$ near point $P$ and $-0.4$ near point $Q$. Compare how the function behaves at $P$ and $Q$.",
+          "answer": "The function is increasing faster at $P$ (rate $1.8$) and decreasing more slowly at $Q$ (rate $-0.4$).",
+          "steps": [
+            "Near point $P$, the local rate is positive ($1.8 > 0$), so the function is increasing there.",
+            "Near point $Q$, the local rate is negative ($-0.4 < 0$), so the function is decreasing there.",
+            "Comparing magnitudes ($|1.8| > |-0.4|$), the output is changing faster—meaning the graph is steeper—at $P$ than at $Q$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Short Response",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 11",
+          "stem": "Explain the difference between average rate of change over an interval and rate of change at a point.",
+          "answer": "Average rate of change measures overall change across an interval (slope of a secant line), whereas rate of change at a point describes how fast the function is changing right at a single input (approximated using very small nearby intervals).",
+          "steps": [
+            "Average rate of change uses two distinct endpoints $a$ and $b$ via $\\frac{f(b) - f(a)}{b - a}$, which equals the slope of the secant line connecting $(a, f(a))$ and $(b, f(b))$.",
+            "Rate of change at a point focuses on a single input value $x = c$ and is estimated in AP Precalculus by computing average rates of change over increasingly small intervals around $c$."
+          ]
+        },
+        {
+          "ref": "Question 12",
+          "stem": "A graph is increasing, but its secant slopes change from $5$, to $3$, to $1$ across successive intervals. Describe the function's behavior.",
+          "answer": "The function is still increasing, but it is increasing more and more slowly.",
+          "steps": [
+            "Because all three secant slopes ($5, 3, 1$) are positive, the function's output continues to rise across the intervals.",
+            "Because the positive slopes are getting smaller ($5 > 3 > 1$), the graph is becoming flatter and rising at a slower rate."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Simplifying Rational Expressions",
+  "subtitle": "Factor polynomials and monomials to simplify rational expressions and identify excluded values from the original denominator.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Rationals Prep · Sep 17",
+  "order": 9,
+  "footer": "11th Grade Precalculus · Simplifying Rational Expressions",
+  "keyConcepts": [
+    {
+      "term": "Rational Expression",
+      "definition": "A fraction of two polynomials, written as $\\frac{P(x)}{Q(x)}$, where the denominator $Q(x)$ cannot equal $0$."
+    },
+    {
+      "term": "Greatest Common Factor (GCF)",
+      "definition": "The largest number and variable power shared by every term in a polynomial. Always factor out the GCF first before trying other factoring methods."
+    },
+    {
+      "term": "Difference of Squares",
+      "definition": "A factoring pattern for subtracting two squared terms: $a^2 - b^2 = (a - b)(a + b)$."
+    },
+    {
+      "term": "Excluded Values",
+      "definition": "Input values of $x$ that make the original denominator equal to $0$. Find excluded values before canceling common factors, because division by zero is always undefined."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Simplifying & Finding Excluded Values",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1",
+          "stem": "Simplify the rational expression $\\frac{6x^4 - 18x^3}{3x^3}$ and state any excluded values.",
+          "answer": "$2x - 6$, with $x \\ne 0$",
+          "steps": [
+            "Factor the greatest common factor $6x^3$ out of the numerator: $6x^4 - 18x^3 = 6x^3(x - 3)$.",
+            "Rewrite the fraction: $\\frac{6x^3(x - 3)}{3x^3}$.",
+            "Find excluded values from the original denominator $3x^3 = 0$, which gives $x \\ne 0$.",
+            "Cancel the common factor $3x^3$ (leaving $2$ in the numerator) to get $2(x - 3) = 2x - 6$."
+          ]
+        },
+        {
+          "ref": "Question 2",
+          "stem": "Simplify the rational expression $\\frac{x^2 + 7x}{x^3 + 9x^2}$ and state any excluded values.",
+          "answer": "$\\frac{x + 7}{x(x + 9)}$, with $x \\ne 0, -9$",
+          "steps": [
+            "Factor the GCF $x$ from the numerator: $x^2 + 7x = x(x + 7)$.",
+            "Factor the GCF $x^2$ from the denominator: $x^3 + 9x^2 = x^2(x + 9)$.",
+            "Set the original denominator equal to zero: $x^2(x + 9) = 0$, so the excluded values are $x \\ne 0$ and $x \\ne -9$.",
+            "Because $x^2 = x \\cdot x$, cancel one factor of $x$ from $\\frac{x(x + 7)}{x^2(x + 9)}$ to leave $\\frac{x + 7}{x(x + 9)}$."
+          ]
+        },
+        {
+          "ref": "Question 3",
+          "stem": "Simplify the rational expression $\\frac{x^2 + 5x + 6}{x^2 - 4}$ and state any excluded values.",
+          "answer": "$\\frac{x + 3}{x - 2}$, with $x \\ne 2, -2$",
+          "steps": [
+            "Factor the numerator by finding two numbers with product $6$ and sum $5$ ($2$ and $3$): $x^2 + 5x + 6 = (x + 2)(x + 3)$.",
+            "Factor the denominator using difference of squares: $x^2 - 4 = (x - 2)(x + 2)$.",
+            "Set the original denominator equal to zero: $(x - 2)(x + 2) = 0$, giving excluded values $x \\ne 2$ and $x \\ne -2$.",
+            "Cancel the common factor $(x + 2)$ from $\\frac{(x + 2)(x + 3)}{(x - 2)(x + 2)}$ to obtain $\\frac{x + 3}{x - 2}$."
+          ]
+        },
+        {
+          "ref": "Question 4",
+          "stem": "Simplify the rational expression $\\frac{x^2 + 19x + 90}{x^2 + 12x + 20}$ and state any excluded values.",
+          "answer": "$\\frac{x + 9}{x + 2}$, with $x \\ne -2, -10$",
+          "steps": [
+            "Factor the numerator by finding two numbers with product $90$ and sum $19$ ($9$ and $10$): $x^2 + 19x + 90 = (x + 9)(x + 10)$.",
+            "Factor the denominator by finding two numbers with product $20$ and sum $12$ ($2$ and $10$): $x^2 + 12x + 20 = (x + 2)(x + 10)$.",
+            "Set the original denominator equal to zero: $(x + 2)(x + 10) = 0$, so the excluded values are $x \\ne -2$ and $x \\ne -10$.",
+            "Cancel the common factor $(x + 10)$ from $\\frac{(x + 9)(x + 10)}{(x + 2)(x + 10)}$ to obtain $\\frac{x + 9}{x + 2}$."
+          ]
+        },
+        {
+          "ref": "Question 5",
+          "stem": "Simplify the rational expression $\\frac{x^2 + 8x + 15}{x^2 - x - 12}$ and state any excluded values.",
+          "answer": "$\\frac{x + 5}{x - 4}$, with $x \\ne 4, -3$",
+          "steps": [
+            "Factor the numerator using two numbers with product $15$ and sum $8$ ($3$ and $5$): $x^2 + 8x + 15 = (x + 3)(x + 5)$.",
+            "Factor the denominator using two numbers with product $-12$ and sum $-1$ ($-4$ and $3$): $x^2 - x - 12 = (x - 4)(x + 3)$.",
+            "Set the original denominator equal to zero: $(x - 4)(x + 3) = 0$, giving excluded values $x \\ne 4$ and $x \\ne -3$.",
+            "Cancel the common factor $(x + 3)$ from $\\frac{(x + 3)(x + 5)}{(x - 4)(x + 3)}$ to obtain $\\frac{x + 5}{x - 4}$."
+          ]
+        },
+        {
+          "ref": "Question 6",
+          "stem": "Simplify the rational expression $\\frac{x^2 - 49}{6x + 42}$ and state any excluded values.",
+          "answer": "$\\frac{x - 7}{6}$, with $x \\ne -7$",
+          "steps": [
+            "Factor the numerator as a difference of squares: $x^2 - 49 = x^2 - 7^2 = (x - 7)(x + 7)$.",
+            "Factor the GCF $6$ from the denominator: $6x + 42 = 6(x + 7)$.",
+            "Set the original denominator equal to zero: $6(x + 7) = 0$, giving the excluded value $x \\ne -7$.",
+            "Cancel the common factor $(x + 7)$ from $\\frac{(x - 7)(x + 7)}{6(x + 7)}$ to obtain $\\frac{x - 7}{6}$."
+          ],
+          "tip": "You can only cancel entire multiplicative factors—never cancel individual terms separated by $+$ or $-$ signs like the $x$'s in $\\frac{x+3}{x-2}$."
+        }
+      ]
+    }
+  ]
+}

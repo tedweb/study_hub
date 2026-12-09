@@ -31,9 +31,13 @@ const worksheets = allWorksheets.filter((w) => w.data.subject === subjectId);
 const pairedWorksheetSlugs = new Set(
   guides.map((g) => g.data.relatedWorksheet).filter((s): s is string => Boolean(s))
 );
-const standaloneWorksheets = worksheets.filter(
-  (w) => !pairedWorksheetSlugs.has(getEntrySlug(w.id))
-);
+const standaloneWorksheets = worksheets
+  .filter((w) => !pairedWorksheetSlugs.has(getEntrySlug(w.id)))
+  .sort(
+    (a, b) =>
+      (a.data.order ?? 999) - (b.data.order ?? 999) ||
+      a.data.title.localeCompare(b.data.title)
+  );
 
 const quizzes = allQuizzes.filter((q) => q.data.subject === subjectId);
 const tests = allTests.filter((t) => t.data.subject === subjectId);
@@ -178,15 +182,22 @@ function buildTestScoreCards(test: (typeof tests)[number]) {
 
   {standaloneWorksheets.length > 0 && (
     <section>
-      <h2>Practice Worksheets</h2>
+      <h2>Worksheets</h2>
       <div class="grid">
         {standaloneWorksheets.map((ws) => {
           const slug = getEntrySlug(ws.id);
+          const totalProblems = ws.data.sections.reduce(
+            (sum, s) => sum + s.problems.length,
+            0
+          );
           return (
             <a class="tile" href={`/subjects/${subjectId}/worksheets/${slug}/`}>
-              <span class="badge">Worksheet</span>
+              <span class="badge">{ws.data.badge ?? 'Worksheet'}</span>
               <h3>{ws.data.title} →</h3>
               <p>{ws.data.subtitle ?? 'Practice problems with step-by-step solutions.'}</p>
+              <div class="tile-counts">
+                {totalProblems} {totalProblems === 1 ? 'question' : 'questions'}
+              </div>
             </a>
           );
         })}

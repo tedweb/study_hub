@@ -1,0 +1,636 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Polynomial Review (Set A)",
+  "subtitle": "Review intervals of increase/decrease, concavity, rate-of-change behavior, average rate of change, finite differences, and even/odd functions.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Unit 1 Review · Aug 31",
+  "order": 6,
+  "footer": "11th Grade Precalculus · Polynomial Review (Set A)",
+  "keyConcepts": [
+    {
+      "term": "Increasing vs. Decreasing",
+      "definition": "A function is increasing where its graph rises from left to right (positive rate of change) and decreasing where its graph falls from left to right (negative rate of change)."
+    },
+    {
+      "term": "Concavity & Points of Inflection",
+      "definition": "A graph is concave up where it bends upward like a cup (its rate of change is increasing) and concave down where it bends downward like an upside-down bowl (its rate of change is decreasing). Concavity switches at a point of inflection."
+    },
+    {
+      "term": "Rate of Change Behavior",
+      "definition": "\"At an increasing rate\" means the curve gets steeper as $x$ increases (concave up when increasing, concave down when decreasing). \"At a decreasing rate\" means the curve flattens out (concave down when increasing, concave up when decreasing)."
+    },
+    {
+      "term": "Average Rate of Change",
+      "definition": "Over $[a, b]$, average rate of change is $\\frac{f(b) - f(a)}{b - a}$. For piecewise functions, evaluate each endpoint using the rule matching that $x$-value; on graphs, always read filled dots instead of open circles."
+    },
+    {
+      "term": "Finite Differences & Symmetry",
+      "definition": "When $x$-values are equally spaced, the first constant nonzero difference level gives the least possible polynomial degree. Even functions satisfy $f(-x) = f(x)$ ($y$-axis symmetry); odd functions satisfy $f(-x) = -f(x)$ (origin symmetry)."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Intervals of Increase, Decrease, and Concavity",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1a",
+          "stem": "The polynomial function $f$ is graphed on $-5 \\le x \\le 5$, starting near $(-5, -4)$, rising to a local maximum at $x = -2$, falling through a point of inflection at $x = 0$ to a local minimum at $x = 2$, and rising to $(5, 4)$. On what intervals is $f$ increasing? Write your answer in interval notation.",
+          "answer": "$(-5, -2) \\cup (2, 5)$ (or $[-5, -2] \\cup [2, 5]$ if domain endpoints are included)",
+          "steps": [
+            "A function is increasing wherever the graph moves upward from left to right.",
+            "Reading left to right, $f$ rises from $x = -5$ to the local maximum at $x = -2$, falls from $x = -2$ to $x = 2$, and rises again from the local minimum at $x = 2$ to $x = 5$.",
+            "Combine the two rising intervals: $(-5, -2) \\cup (2, 5)$."
+          ]
+        },
+        {
+          "ref": "Question 1b",
+          "stem": "For the same polynomial $f$ on $-5 \\le x \\le 5$ (local maximum at $x = -2$, point of inflection at $x = 0$, local minimum at $x = 2$), on what intervals is the graph of $f$ concave down?",
+          "answer": "$(-5, 0)$",
+          "steps": [
+            "The point of inflection at $x = 0$ marks where concavity changes.",
+            "To the left of $x = 0$, the graph bends downward like an upside-down bowl around the local maximum at $x = -2$, so it is concave down on $(-5, 0)$.",
+            "To the right of $x = 0$, it bends upward around the local minimum at $x = 2$ (concave up)."
+          ]
+        },
+        {
+          "ref": "Question 2a",
+          "stem": "The graph of $g$ on $-5 \\le x \\le 4$ falls from $(-5, -1)$ to a local minimum at $x = -3$, rises to a local maximum at $x = 0$, falls to a local minimum at $x = 2$, and rises to $(4, 3)$. Its points of inflection are at $x = -1$ and $x = 1$. On what intervals is $g$ decreasing?",
+          "answer": "$(-5, -3) \\cup (0, 2)$",
+          "steps": [
+            "A function is decreasing where its $y$-values fall as $x$ moves from left to right.",
+            "The graph falls from $x = -5$ to the local minimum at $x = -3$, and falls again from the local maximum at $x = 0$ to the local minimum at $x = 2$.",
+            "Combine these intervals: $(-5, -3) \\cup (0, 2)$."
+          ]
+        },
+        {
+          "ref": "Question 2b",
+          "stem": "For the same function $g$ on $-5 \\le x \\le 4$ (local minima at $x = -3$ and $x = 2$, local maximum at $x = 0$, and points of inflection at $x = -1$ and $x = 1$), on what intervals is the graph of $g$ concave up?",
+          "answer": "$(-5, -1) \\cup (1, 4)$",
+          "steps": [
+            "The inflection points at $x = -1$ and $x = 1$ divide the domain into $(-5, -1)$, $(-1, 1)$, and $(1, 4)$.",
+            "On $(-5, -1)$, the graph holds water like a cup around the local minimum at $x = -3$, so it is concave up.",
+            "On $(-1, 1)$, it bends downward around the local maximum at $x = 0$ (concave down). On $(1, 4)$, it bends upward again around the local minimum at $x = 2$ (concave up)."
+          ]
+        },
+        {
+          "ref": "Question 3a",
+          "stem": "The graph of $h$ has domain $(-\\infty, \\infty)$, relative extrema at $x = -3$ (relative minimum) and $x = 2$ (relative maximum), and a point of inflection at $x = -1$. It decreases for $x < -3$, increases on $(-3, 2)$, and decreases for $x > 2$; it is concave up for $x < -1$ and concave down for $x > -1$. On what intervals is $h$ increasing and concave down?",
+          "answer": "$(-1, 2)$",
+          "steps": [
+            "Identify where $h$ is increasing: between the relative minimum at $x = -3$ and the relative maximum at $x = 2$, which is $(-3, 2)$.",
+            "Identify where $h$ is concave down: to the right of the inflection point $x = -1$, which is $(-1, \\infty)$.",
+            "Take the overlap of $(-3, 2)$ and $(-1, \\infty)$, giving $(-1, 2)$."
+          ]
+        },
+        {
+          "ref": "Question 3b",
+          "stem": "Using the same graph of $h$ (relative minimum at $x = -3$, point of inflection at $x = -1$, relative maximum at $x = 2$), on what intervals is $h$ decreasing and concave up?",
+          "answer": "$(-\\infty, -3)$",
+          "steps": [
+            "Identify where $h$ is decreasing: $(-\\infty, -3) \\cup (2, \\infty)$.",
+            "Identify where $h$ is concave up: to the left of the inflection point $x = -1$, which is $(-\\infty, -1)$.",
+            "Take the overlap of those two sets, giving $(-\\infty, -3)$."
+          ]
+        },
+        {
+          "ref": "Question 3c",
+          "stem": "Using the same graph of $h$ (relative minimum at $x = -3$, point of inflection at $x = -1$, relative maximum at $x = 2$), on what intervals is $h$ decreasing at a decreasing rate?",
+          "answer": "$(-\\infty, -3)$",
+          "steps": [
+            "\"Decreasing\" means the function's slope is negative, which happens on $(-\\infty, -3)$ and $(2, \\infty)$.",
+            "\"At a decreasing rate\" means the curve is flattening out as it drops (the negative slopes are becoming less negative, so the slope is increasing), which corresponds to concave up: $(-\\infty, -1)$.",
+            "The overlap where $h$ is both decreasing and concave up is $(-\\infty, -3)$."
+          ],
+          "tip": "Be careful not to confuse $(2, \\infty)$ with $(-\\infty, -3)$: after $x = 2$, the graph is falling faster and faster (concave down), which is decreasing at an increasing rate, not a decreasing rate."
+        },
+        {
+          "ref": "Question 3d",
+          "stem": "Using the same graph of $h$ (relative minimum at $x = -3$, point of inflection at $x = -1$, relative maximum at $x = 2$), on what intervals is $h$ increasing at an increasing rate?",
+          "answer": "$(-3, -1)$",
+          "steps": [
+            "\"Increasing\" means positive slope, which happens on $(-3, 2)$.",
+            "\"At an increasing rate\" means the positive slope is getting larger (steeper), which corresponds to concave up: $(-\\infty, -1)$.",
+            "The overlap of $(-3, 2)$ and $(-\\infty, -1)$ is $(-3, -1)$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "True or False — Interpreting Rates of Change and Concavity",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 4",
+          "stem": "The graph of $k(x)$ on $-6 \\le x \\le 6$ rises to a local maximum at $x = -4$, falls through inflection points $A$ (at $x = -3$), $B$ (at $x = -1$), and $C$ (at $x = 2$) to a local minimum at $x = 4$, and rises below the $x$-axis on $(4, 6)$. Determine whether the statement is TRUE or FALSE: \"The rate of change of $k$ is increasing over the interval $(4, 6)$.\"",
+          "answer": "TRUE",
+          "steps": [
+            "Rate of change refers to the slope of the graph.",
+            "An increasing rate of change means the slopes are getting larger, which is equivalent to the graph being concave up.",
+            "On $(4, 6)$, the graph bends upward as it rises from the local minimum at $x = 4$, so the statement is TRUE."
+          ]
+        },
+        {
+          "ref": "Question 5",
+          "stem": "Using the same graph of $k(x)$ (local maximum at $x = -4$, decreasing through $x = 0$ to a local minimum at $x = 4$), determine whether the statement is TRUE or FALSE: \"The rate of change of $k$ is negative over the interval $(-4, 0)$.\"",
+          "answer": "TRUE",
+          "steps": [
+            "A negative rate of change means the function is decreasing (moving downward from left to right).",
+            "From the local maximum at $x = -4$ through $x = 0$, the graph falls steadily, so its rate of change is negative on $(-4, 0)$."
+          ]
+        },
+        {
+          "ref": "Question 6",
+          "stem": "Using the same graph of $k(x)$ (decreasing from $x = -4$ to the local minimum at $x = 4$), determine whether the statement is TRUE or FALSE: \"$k$ is increasing at a decreasing rate over the interval $2 < x < 4$.\"",
+          "answer": "FALSE",
+          "steps": [
+            "Between $x = 2$ and $x = 4$, the graph is moving downward toward its local minimum at $x = 4$.",
+            "Because $k$ is decreasing (not increasing) on $(2, 4)$, the statement is FALSE."
+          ]
+        },
+        {
+          "ref": "Question 7",
+          "stem": "Using the same graph of $k(x)$ (rising from $x = -6$ to the local maximum at $x = -4$ while bending downward), determine whether the statement is TRUE or FALSE: \"The rate of change of $k$ is positive and decreasing over the interval $-6 < x < -4$.\"",
+          "answer": "TRUE",
+          "steps": [
+            "From $x = -6$ to $x = -4$, the graph rises, so the rate of change (slope) is positive.",
+            "As it approaches the peak at $x = -4$, the curve flattens toward a horizontal tangent (slope $0$), meaning the positive slopes are decreasing.",
+            "Both conditions hold, so the statement is TRUE."
+          ]
+        },
+        {
+          "ref": "Question 8",
+          "stem": "Using the same graph of $k(x)$, which has labeled inflection points $A$ (at $x = -3$), $B$ (at $x = -1$), and $C$ (at $x = 2$), determine whether the statement is TRUE or FALSE: \"The graph of $k$ is concave down over the interval $-4 < x < 4$.\"",
+          "answer": "FALSE",
+          "steps": [
+            "Inflection points are points where concavity switches between concave up and concave down.",
+            "Because inflection points $A$, $B$, and $C$ all lie inside $(-4, 4)$, the graph cannot remain concave down across the entire interval."
+          ]
+        },
+        {
+          "ref": "Question 9",
+          "stem": "Using the same graph of $k(x)$ (rising on $(-6, -4)$, falling on $(-4, 4)$, and rising on $(4, 6)$), determine whether the statement is TRUE or FALSE: \"$k$ is increasing over the intervals $(-6, -4)$ and $(4, 6)$.\"",
+          "answer": "TRUE",
+          "steps": [
+            "From $x = -6$ to $x = -4$, the graph rises toward its local maximum.",
+            "From $x = 4$ to $x = 6$, the graph rises away from its local minimum.",
+            "Therefore $k$ is increasing on both intervals."
+          ]
+        },
+        {
+          "ref": "Question 10",
+          "stem": "Using the same graph of $k(x)$ (which lies below the $x$-axis for $x > 0$ and rises from its local minimum at $(4, -3)$ toward $(6, -1)$), determine whether the statement is TRUE or FALSE: \"$k$ is negative and increasing over the interval $(4, 6)$.\"",
+          "answer": "TRUE",
+          "steps": [
+            "On $(4, 6)$, the curve is below the $x$-axis, so $k(x) < 0$ (negative).",
+            "At the same time, the curve is rising from left to right, so $k$ is increasing.",
+            "Both conditions are satisfied, making the statement TRUE."
+          ]
+        },
+        {
+          "ref": "Question 11",
+          "stem": "Using the same graph of $k(x)$, determine whether the statement is TRUE or FALSE: \"$k$ is decreasing at a decreasing rate over the intervals $-3 < x < 0$ and $2 < x < 4$.\"",
+          "answer": "TRUE",
+          "steps": [
+            "\"Decreasing at a decreasing rate\" means the graph is falling while flattening out (decreasing and concave up).",
+            "On both $(-3, 0)$ and $(2, 4)$, the graph moves downward while bending upward (concave up), so the statement is TRUE."
+          ]
+        },
+        {
+          "ref": "Question 12",
+          "stem": "Using the same graph of $k(x)$, determine whether the statement is TRUE or FALSE: \"$k$ is positive and the graph of $k$ is concave up over the interval $(-3, 0)$.\"",
+          "answer": "TRUE",
+          "steps": [
+            "On $(-3, 0)$, the graph lies above the $x$-axis, so $k(x) > 0$.",
+            "On the same interval, the graph bends upward (concave up), so both parts of the statement are TRUE."
+          ]
+        },
+        {
+          "ref": "Question 13",
+          "stem": "Using the same graph of $k(x)$ (rising on $(4, 6)$ while staying below the $x$-axis), determine whether the statement is TRUE or FALSE: \"$k$ is positive and the rate of change of $k$ is positive over the interval $(4, 6)$.\"",
+          "answer": "FALSE",
+          "steps": [
+            "The rate of change of $k$ IS positive on $(4, 6)$ because the graph is rising.",
+            "However, the graph lies below the $x$-axis on $(4, 6)$, so $k(x) < 0$ (negative, not positive).",
+            "Since both conditions in an \"and\" statement must hold, the statement is FALSE."
+          ],
+          "tip": "Distinguish between \"$k$ is positive\" ($y$-values above the $x$-axis) and \"the rate of change of $k$ is positive\" (the graph is rising)."
+        }
+      ]
+    },
+    {
+      "heading": "Average Rate of Change (Equations, Tables, and Graphs)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 14",
+          "stem": "Given $f(x) = 2x^3 - x + 1$, find the average rate of change of $f(x)$ over $1 \\le x \\le 2$.",
+          "answer": "$13$",
+          "steps": [
+            "Evaluate $f$ at the endpoints: $f(1) = 2(1)^3 - 1 + 1 = 2$ and $f(2) = 2(2)^3 - 2 + 1 = 16 - 2 + 1 = 15$.",
+            "Apply the average rate of change formula: $\\frac{f(2) - f(1)}{2 - 1} = \\frac{15 - 2}{1} = 13$."
+          ]
+        },
+        {
+          "ref": "Question 15",
+          "stem": "Given $f(x) = 2x^3 - x + 1$, find the average rate of change of $f(x)$ over $[-2, 0]$.",
+          "answer": "$7$",
+          "steps": [
+            "Evaluate $f$ at the endpoints: $f(0) = 2(0)^3 - 0 + 1 = 1$ and $f(-2) = 2(-2)^3 - (-2) + 1 = -16 + 2 + 1 = -13$.",
+            "Compute $\\frac{f(0) - f(-2)}{0 - (-2)} = \\frac{1 - (-13)}{2} = \\frac{14}{2} = 7$."
+          ]
+        },
+        {
+          "ref": "Question 16",
+          "stem": "Given the piecewise function $g(x) = \\begin{cases} 4 - 2x, & \\text{if } x < 3 \\\\ x^2 + 2, & \\text{if } x \\ge 3 \\end{cases}$, find the average rate of change of $g(x)$ over $-1 \\le x \\le 4$.",
+          "answer": "$\\frac{12}{5}$",
+          "steps": [
+            "Since $-1 < 3$, use the first piece for $x = -1$: $g(-1) = 4 - 2(-1) = 6$.",
+            "Since $4 \\ge 3$, use the second piece for $x = 4$: $g(4) = 4^2 + 2 = 18$.",
+            "Compute the average rate of change: $\\frac{g(4) - g(-1)}{4 - (-1)} = \\frac{18 - 6}{5} = \\frac{12}{5}$."
+          ]
+        },
+        {
+          "ref": "Question 17",
+          "stem": "For the same piecewise function $g(x) = \\begin{cases} 4 - 2x, & \\text{if } x < 3 \\\\ x^2 + 2, & \\text{if } x \\ge 3 \\end{cases}$, find the average rate of change of $g(x)$ over $[0, 3]$.",
+          "answer": "$\\frac{7}{3}$",
+          "steps": [
+            "Since $0 < 3$, evaluate $g(0) = 4 - 2(0) = 4$.",
+            "Since $x = 3$ satisfies $x \\ge 3$, use the second piece: $g(3) = 3^2 + 2 = 11$.",
+            "Compute $\\frac{g(3) - g(0)}{3 - 0} = \\frac{11 - 4}{3} = \\frac{7}{3}$."
+          ]
+        },
+        {
+          "ref": "Question 18",
+          "stem": "For the same piecewise function $g(x) = \\begin{cases} 4 - 2x, & \\text{if } x < 3 \\\\ x^2 + 2, & \\text{if } x \\ge 3 \\end{cases}$, find the average rate of change of $g(x)$ over $-4 \\le x \\le 2$.",
+          "answer": "$-2$",
+          "steps": [
+            "Both $-4 < 3$ and $2 < 3$, so use $g(x) = 4 - 2x$ for both endpoints.",
+            "Evaluate $g(-4) = 4 - 2(-4) = 12$ and $g(2) = 4 - 2(2) = 0$.",
+            "Compute $\\frac{0 - 12}{2 - (-4)} = \\frac{-12}{6} = -2$ (which matches the constant slope $-2$ of that linear piece)."
+          ]
+        },
+        {
+          "ref": "Question 19",
+          "stem": "Selected values of the function $k(x)$ are shown in the table. Find the average rate of change of $k(x)$ over $[-2, 1]$.",
+          "table": {
+            "rows": [
+              { "header": "$x$", "cells": ["$-2$", "$0$", "$1$", "$5$"] },
+              { "header": "$k(x)$", "cells": ["$8$", "$-3$", "$4$", "$7$"] }
+            ]
+          },
+          "answer": "$-\\frac{4}{3}$",
+          "steps": [
+            "Read the endpoint values from the table: $k(-2) = 8$ and $k(1) = 4$.",
+            "Compute $\\frac{k(1) - k(-2)}{1 - (-2)} = \\frac{4 - 8}{3} = -\\frac{4}{3}$."
+          ]
+        },
+        {
+          "ref": "Question 20",
+          "stem": "The piecewise graph of $p(x)$ on $-5 \\le x \\le 5$ includes a filled segment from an open circle at $(-3, -3)$ through $(-1, 1)$ to a filled dot at $(1, -1)$ (with an open circle at $(-2, -1)$ and a filled dot at $(-2, 3)$), and another segment from an open circle at $(2, -2)$ through $(3, -2)$ and $(4, 0)$ to a filled dot at $(5, 3)$. Find the average rate of change of $p(x)$ over $-1 \\le x \\le 5$.",
+          "answer": "$\\frac{1}{3}$",
+          "steps": [
+            "Read the function values from the graph: $p(-1) = 1$ and $p(5) = 3$.",
+            "Compute $\\frac{p(5) - p(-1)}{5 - (-1)} = \\frac{3 - 1}{6} = \\frac{2}{6} = \\frac{1}{3}$."
+          ]
+        },
+        {
+          "ref": "Question 21",
+          "stem": "Using the same graph of $p(x)$ from Question 20 (which has an open circle at $(-2, -1)$ and a filled dot at $(-2, 3)$, plus a filled dot at $(1, -1)$), find the average rate of change of $p(x)$ over $[-2, 1]$.",
+          "answer": "$-\\frac{4}{3}$",
+          "steps": [
+            "At $x = -2$, read the filled dot rather than the open circle: $p(-2) = 3$.",
+            "At $x = 1$, read the filled dot: $p(1) = -1$.",
+            "Compute $\\frac{p(1) - p(-2)}{1 - (-2)} = \\frac{-1 - 3}{3} = -\\frac{4}{3}$."
+          ],
+          "tip": "When a graph has both an open circle and a filled dot at the same $x$-value, always use the filled dot for the function value."
+        }
+      ]
+    },
+    {
+      "heading": "Concavity and Polynomial Degree from Tables",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 22",
+          "stem": "Using the table of values for $f(x)$, determine whether the function could be concave up, concave down, or neither.",
+          "table": {
+            "headers": ["$x$", "$f(x)$"],
+            "rows": [
+              { "cells": ["$1$", "$3$"] },
+              { "cells": ["$2$", "$4$"] },
+              { "cells": ["$3$", "$6$"] },
+              { "cells": ["$4$", "$9$"] },
+              { "cells": ["$5$", "$15$"] }
+            ]
+          },
+          "answer": "Concave up",
+          "steps": [
+            "The $x$-values increase by equal steps of $1$, so we can compare the consecutive changes in $f(x)$ directly.",
+            "Compute first differences: $4 - 3 = 1$, $6 - 4 = 2$, $9 - 6 = 3$, $15 - 9 = 6$.",
+            "Because the rates of change ($1, 2, 3, 6$) are consistently increasing, $f$ could be concave up."
+          ]
+        },
+        {
+          "ref": "Question 23",
+          "stem": "Using the table of values for $g(x)$, determine whether the function could be concave up, concave down, or neither.",
+          "table": {
+            "headers": ["$x$", "$g(x)$"],
+            "rows": [
+              { "cells": ["$0$", "$-3$"] },
+              { "cells": ["$2$", "$1$"] },
+              { "cells": ["$4$", "$7$"] },
+              { "cells": ["$6$", "$11$"] },
+              { "cells": ["$8$", "$15$"] }
+            ]
+          },
+          "answer": "Neither",
+          "steps": [
+            "The $x$-values increase by equal steps of $2$.",
+            "Compute the changes in $g(x)$: $1 - (-3) = 4$, $7 - 1 = 6$, $11 - 7 = 4$, $15 - 11 = 4$.",
+            "The rates of change ($4, 6, 4, 4$) increase and then decrease (and level off), so they are neither consistently increasing nor consistently decreasing."
+          ]
+        },
+        {
+          "ref": "Question 24",
+          "stem": "Using the table of values for $h(x)$, determine whether the function could be concave up, concave down, or neither.",
+          "table": {
+            "headers": ["$x$", "$h(x)$"],
+            "rows": [
+              { "cells": ["$-3$", "$-10$"] },
+              { "cells": ["$0$", "$-3$"] },
+              { "cells": ["$3$", "$2$"] },
+              { "cells": ["$6$", "$4$"] },
+              { "cells": ["$9$", "$5$"] }
+            ]
+          },
+          "answer": "Concave down",
+          "steps": [
+            "The $x$-values increase by equal steps of $3$.",
+            "Compute the changes in $h(x)$: $-3 - (-10) = 7$, $2 - (-3) = 5$, $4 - 2 = 2$, $5 - 4 = 1$.",
+            "Because the rates of change ($7, 5, 2, 1$) are consistently decreasing, $h$ could be concave down."
+          ]
+        },
+        {
+          "ref": "Question 25",
+          "stem": "Using the table of values for $k(x)$, determine whether the function could be concave up, concave down, or neither.",
+          "table": {
+            "headers": ["$x$", "$k(x)$"],
+            "rows": [
+              { "cells": ["$0$", "$-5$"] },
+              { "cells": ["$1$", "$-3$"] },
+              { "cells": ["$2$", "$0$"] },
+              { "cells": ["$3$", "$6$"] },
+              { "cells": ["$4$", "$11$"] }
+            ]
+          },
+          "answer": "Neither",
+          "steps": [
+            "The $x$-values increase by equal steps of $1$.",
+            "Compute the changes in $k(x)$: $-3 - (-5) = 2$, $0 - (-3) = 3$, $6 - 0 = 6$, $11 - 6 = 5$.",
+            "The rates of change ($2, 3, 6, 5$) increase and then decrease, so there is no consistent concavity."
+          ]
+        },
+        {
+          "ref": "Question 26",
+          "stem": "Using the table of values for $p(x)$, determine whether the function could be concave up, concave down, or neither.",
+          "table": {
+            "headers": ["$x$", "$p(x)$"],
+            "rows": [
+              { "cells": ["$0$", "$64$"] },
+              { "cells": ["$1$", "$32$"] },
+              { "cells": ["$2$", "$16$"] },
+              { "cells": ["$3$", "$8$"] },
+              { "cells": ["$4$", "$4$"] }
+            ]
+          },
+          "answer": "Concave up",
+          "steps": [
+            "The $x$-values increase by equal steps of $1$.",
+            "Compute the changes in $p(x)$: $32 - 64 = -32$, $16 - 32 = -16$, $8 - 16 = -8$, $4 - 8 = -4$.",
+            "Notice $-32 < -16 < -8 < -4$: the rates are becoming less negative, which means the rate of change is increasing. Therefore $p$ could be concave up."
+          ],
+          "tip": "Negative numbers getting closer to $0$ (like $-32 \\to -16 \\to -8 \\to -4$) are increasing, which indicates concave up even though the function values themselves are decreasing."
+        },
+        {
+          "ref": "Question 27",
+          "stem": "Using the table of values for $m(x)$, determine whether the function could be concave up, concave down, or neither.",
+          "table": {
+            "headers": ["$x$", "$m(x)$"],
+            "rows": [
+              { "cells": ["$0$", "$0$"] },
+              { "cells": ["$10$", "$-2$"] },
+              { "cells": ["$20$", "$-4$"] },
+              { "cells": ["$30$", "$-8$"] },
+              { "cells": ["$40$", "$-16$"] }
+            ]
+          },
+          "answer": "Concave down",
+          "steps": [
+            "The $x$-values increase by equal steps of $10$.",
+            "Compute the changes in $m(x)$: $-2, -2, -4, -8$, giving average rates of change $-0.2, -0.2, -0.4, -0.8$.",
+            "Because the rates are nonincreasing and become more negative, the data are consistent with a concave-down function."
+          ]
+        },
+        {
+          "ref": "Question 28",
+          "stem": "Determine the least possible degree of the polynomial $f(x)$ shown in the table.",
+          "table": {
+            "headers": ["$x$", "$f(x)$"],
+            "rows": [
+              { "cells": ["$0$", "$-3$"] },
+              { "cells": ["$1$", "$-3$"] },
+              { "cells": ["$2$", "$1$"] },
+              { "cells": ["$3$", "$8$"] },
+              { "cells": ["$4$", "$17$"] },
+              { "cells": ["$5$", "$27$"] }
+            ]
+          },
+          "answer": "$3$",
+          "steps": [
+            "Verify that the $x$-values are equally spaced (step $1$).",
+            "First differences: $0, 4, 7, 9, 10$.",
+            "Second differences: $4, 3, 2, 1$.",
+            "Third differences: $-1, -1, -1$. Because the third differences are constant and nonzero, the least possible degree is $3$."
+          ]
+        },
+        {
+          "ref": "Question 29",
+          "stem": "Determine the least possible degree of the polynomial $g(x)$ shown in the table.",
+          "table": {
+            "headers": ["$x$", "$g(x)$"],
+            "rows": [
+              { "cells": ["$0$", "$12$"] },
+              { "cells": ["$2$", "$8$"] },
+              { "cells": ["$4$", "$6$"] },
+              { "cells": ["$6$", "$6$"] },
+              { "cells": ["$8$", "$8$"] },
+              { "cells": ["$10$", "$12$"] }
+            ]
+          },
+          "answer": "$2$",
+          "steps": [
+            "Verify that the $x$-values are equally spaced (step $2$).",
+            "First differences: $-4, -2, 0, 2, 4$.",
+            "Second differences: $2, 2, 2, 2$. Because the second differences are constant and nonzero, the least possible degree is $2$."
+          ]
+        },
+        {
+          "ref": "Question 30",
+          "stem": "Determine the least possible degree of the polynomial $h(x)$ shown in the table.",
+          "table": {
+            "headers": ["$x$", "$h(x)$"],
+            "rows": [
+              { "cells": ["$5$", "$0$"] },
+              { "cells": ["$10$", "$-5$"] },
+              { "cells": ["$15$", "$-7$"] },
+              { "cells": ["$20$", "$-6$"] },
+              { "cells": ["$25$", "$-1$"] },
+              { "cells": ["$30$", "$10$"] }
+            ]
+          },
+          "answer": "$4$",
+          "steps": [
+            "Verify that the $x$-values are equally spaced (step $5$).",
+            "First differences: $-5, -2, 1, 5, 11$.",
+            "Second differences: $3, 3, 4, 6$.",
+            "Third differences: $0, 1, 2$.",
+            "Fourth differences: $1, 1$. Because the fourth differences are the first constant nonzero level, the least possible degree is $4$."
+          ]
+        },
+        {
+          "ref": "Question 31",
+          "stem": "Determine the least possible degree of the polynomial $k(x)$ shown in the table.",
+          "table": {
+            "headers": ["$x$", "$k(x)$"],
+            "rows": [
+              { "cells": ["$0$", "$0$"] },
+              { "cells": ["$1$", "$1$"] },
+              { "cells": ["$4$", "$4$"] },
+              { "cells": ["$9$", "$9$"] },
+              { "cells": ["$16$", "$16$"] },
+              { "cells": ["$25$", "$25$"] }
+            ]
+          },
+          "answer": "$1$",
+          "steps": [
+            "Check the $x$-values first: $0, 1, 4, 9, 16, 25$ are NOT equally spaced, so finite differences cannot be used directly.",
+            "Compare each input and output: every pair satisfies $k(x) = x$.",
+            "Because $k(x) = x$ is a linear polynomial, its least possible degree is $1$."
+          ],
+          "tip": "Always check that $x$-values have a constant step size before taking finite differences!"
+        }
+      ]
+    },
+    {
+      "heading": "Even and Odd Functions",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 33",
+          "stem": "Determine whether $y = 2x^3 - 3x + 9$ is even, odd, or neither.",
+          "answer": "Neither",
+          "steps": [
+            "Let $f(x) = 2x^3 - 3x + 9$ and evaluate $f(-x) = 2(-x)^3 - 3(-x) + 9 = -2x^3 + 3x + 9$.",
+            "Compare with $f(x)$: $f(-x) \\neq f(x)$, so it is not even.",
+            "Compare with $-f(x) = -2x^3 + 3x - 9$: $f(-x) \\neq -f(x)$ because the constant $+9$ does not change sign, so it is not odd. Therefore it is neither."
+          ]
+        },
+        {
+          "ref": "Question 34",
+          "stem": "Determine whether $f(x) = x^4 - 3$ is even, odd, or neither.",
+          "answer": "Even",
+          "steps": [
+            "Evaluate $f(-x) = (-x)^4 - 3 = x^4 - 3$.",
+            "Because $f(-x) = f(x)$ for all $x$, the function is even."
+          ]
+        },
+        {
+          "ref": "Question 35",
+          "stem": "Determine whether $g(x) = -6x^5 + 2x^3 - x$ is even, odd, or neither.",
+          "answer": "Odd",
+          "steps": [
+            "Evaluate $g(-x) = -6(-x)^5 + 2(-x)^3 - (-x) = 6x^5 - 2x^3 + x$.",
+            "Factor out $-1$: $g(-x) = -(-6x^5 + 2x^3 - x) = -g(x)$.",
+            "Because $g(-x) = -g(x)$, the function is odd."
+          ]
+        },
+        {
+          "ref": "Question 36",
+          "stem": "The graph of $f(x)$ is made of line segments connecting $(-5, -1) \\to (-4, -3) \\to (0, 0) \\to (4, 3) \\to (5, 1)$. Determine whether $f(x)$ is even, odd, or neither.",
+          "answer": "Odd",
+          "steps": [
+            "Compare points on opposite sides of the origin: $(-4, -3)$ pairs with $(4, 3)$, $(-5, -1)$ pairs with $(5, 1)$, and the graph passes through $(0, 0)$.",
+            "Rotating the left half $180^\\circ$ about the origin matches the right half ($f(-x) = -f(x)$), so $f$ is odd."
+          ]
+        },
+        {
+          "ref": "Question 37",
+          "stem": "The graph of $g(x)$ has a horizontal asymptote at $y = 0$ and a vertical asymptote shifted right to $x = 1$, with a branch below the $x$-axis to the left of $x = 1$ and a branch above the $x$-axis to the right of $x = 1$. Determine whether $g(x)$ is even, odd, or neither.",
+          "answer": "Neither",
+          "steps": [
+            "Because the vertical asymptote is at $x = 1$ rather than $x = 0$, the graph is not symmetric across the $y$-axis (not even).",
+            "It is also not symmetric under a $180^\\circ$ rotation about $(0, 0)$ (not odd), so it is neither."
+          ]
+        },
+        {
+          "ref": "Question 38",
+          "stem": "The graph of $h(x)$ is a smooth curve symmetric across the $y$-axis, passing through $(0, 0)$ with matching local maxima near $(-2, 3)$ and $(2, 3)$ and both ends falling toward $-\\infty$. Determine whether $h(x)$ is even, odd, or neither.",
+          "answer": "Even",
+          "steps": [
+            "The left and right halves of the graph are mirror images across the $y$-axis, meaning $h(-x) = h(x)$ for every $x$.",
+            "Therefore $h$ is an even function."
+          ]
+        },
+        {
+          "ref": "Question 39",
+          "stem": "The polynomial function $k$ is even and the polynomial function $p$ is odd, with selected values shown in the tables. Find the values of $a$ and $b$.",
+          "table": {
+            "headers": ["$x$", "$k(x)$", "$x$", "$p(x)$"],
+            "rows": [
+              { "cells": ["$-3$", "$8$", "$-5$", "$4$"] },
+              { "cells": ["$-2$", "$-6$", "$-4$", "$-3$"] },
+              { "cells": ["$1$", "$4$", "$-3$", "$2$"] },
+              { "cells": ["$3$", "$a$", "$2$", "$7$"] },
+              { "cells": ["$6$", "$-1$", "$b$", "$3$"] }
+            ]
+          },
+          "answer": "$a = 8$ and $b = 4$",
+          "steps": [
+            "Because $k$ is even, $k(3) = k(-3)$. From the table $k(-3) = 8$, so $a = 8$.",
+            "Because $p$ is odd, $p(4) = -p(-4)$. From the table $p(-4) = -3$, so $p(4) = 3$.",
+            "Matching $p(b) = 3$ with $p(4) = 3$ gives $b = 4$."
+          ]
+        },
+        {
+          "ref": "Question 40",
+          "stem": "Using the same tables from Question 39 (where $k$ is even and $p$ is odd), find $k(2) + p(-2)$.",
+          "answer": "$-13$",
+          "steps": [
+            "Because $k$ is even and $k(-2) = -6$, we have $k(2) = k(-2) = -6$.",
+            "Because $p$ is odd and $p(2) = 7$, we have $p(-2) = -p(2) = -7$.",
+            "Add the values: $k(2) + p(-2) = -6 + (-7) = -13$."
+          ]
+        },
+        {
+          "ref": "Question 41",
+          "stem": "Using the same tables from Question 39 (where $k$ is even and $p$ is odd), find $k(-1)$ and $p(3)$.",
+          "answer": "$k(-1) = 4$ and $p(3) = -2$",
+          "steps": [
+            "Because $k$ is even and $k(1) = 4$, $k(-1) = k(1) = 4$.",
+            "Because $p$ is odd and $p(-3) = 2$, $p(3) = -p(-3) = -2$."
+          ]
+        },
+        {
+          "ref": "Question 42",
+          "stem": "Using the same odd function $p$ from Question 39 (where $p(-5) = 4$), find the average rate of change of $p(x)$ over $-5 \\le x \\le 5$.",
+          "answer": "$-\\frac{4}{5}$",
+          "steps": [
+            "Because $p$ is odd and $p(-5) = 4$, we have $p(5) = -p(-5) = -4$.",
+            "Apply the average rate of change formula: $\\frac{p(5) - p(-5)}{5 - (-5)} = \\frac{-4 - 4}{10} = \\frac{-8}{10} = -\\frac{4}{5}$."
+          ]
+        }
+      ]
+    }
+  ]
+}

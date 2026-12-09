@@ -1,0 +1,339 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Exponential Data Modeling",
+  "subtitle": "Fit exponential models with regression and two-point algebra, convert time units, and uncover shifted exponential patterns.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Topic 2.5 · Nov 4",
+  "order": 15,
+  "footer": "11th Grade Precalculus · Exponential Data Modeling",
+  "keyConcepts": [
+    {
+      "term": "Exponential Regression ($y = ab^x$)",
+      "definition": "A best-fit exponential curve computed from all data points in a table. Unlike an exact two-point fit, its initial value $a$ may differ slightly from the data value at $x = 0$."
+    },
+    {
+      "term": "Growth / Decay Factor ($b$)",
+      "definition": "The multiplier applied to the output each time the input increases by $1$ unit. When $b > 1$, the function models growth (rate $b - 1$); when $0 < b < 1$, it models decay (rate $1 - b$)."
+    },
+    {
+      "term": "Changing Time Units",
+      "definition": "Converting the input variable (for example, from months $m$ to years $t$ with $m = 12t$) uses exponent rules like $b^{12t} = (b^{12})^t$. This updates the base $b$ while keeping the initial value $a$ unchanged."
+    },
+    {
+      "term": "Extrapolation vs. Interpolation",
+      "definition": "Predicting an output inside the range of observed inputs is interpolation; predicting beyond the smallest or largest input in the data set is extrapolation."
+    },
+    {
+      "term": "Shifted Exponential Pattern ($y = ab^x + k$)",
+      "definition": "When raw outputs do not have a constant ratio, check their consecutive differences. If those differences have a constant ratio $b$, adding or subtracting a constant $k$ reveals a pure proportional pattern."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Exponential Regression & Unit Conversion (Questions 1–4)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1(a)",
+          "stem": "The table below shows the yearly worldwide number of deaths $D(t)$ (in thousands) of children under five years old due to malaria, where $t$ is the number of years since 2006. Use the data to create an exponential regression model of the form $D(t) = ab^t$ (or $y = ab^x$).",
+          "table": {
+            "rows": [
+              {
+                "header": "$t$ (years since 2006)",
+                "cells": ["0", "2", "4", "6", "8", "10", "12"]
+              },
+              {
+                "header": "$D(t)$ (deaths in thousands)",
+                "cells": ["590", "511", "455", "384", "339", "295", "275"]
+              }
+            ]
+          },
+          "answer": "$D(t) \\approx 583.185(0.936)^t$ (more precisely, $a \\approx 583.185209$ and $b \\approx 0.936346$)",
+          "steps": [
+            "Enter the $t$-values $(0, 2, 4, 6, 8, 10, 12)$ as the inputs and the $D(t)$-values $(590, 511, 455, 384, 339, 295, 275)$ as the outputs in a graphing calculator or statistics tool, and run exponential regression (`ExpReg`).",
+            "Behind the scenes, taking natural logarithms turns $y = ab^t$ into $\\ln y = \\ln a + t\\ln b$, so fitting a line to $(t, \\ln y)$ determines $\\ln a$ and $\\ln b$.",
+            "Exponentiating gives $a \\approx 583.185209$ and $b \\approx 0.936345863$, so $D(t) \\approx 583.185209(0.936345863)^t$.",
+            "Because $b < 1$, the model shows exponential decay of about $1 - 0.936346 = 0.063654$, or $6.37\\%$ per year."
+          ],
+          "tip": "The regression's initial value $583.185$ thousand does not equal the observed $590$ thousand at $t = 0$ because regression balances errors across all seven data points."
+        },
+        {
+          "ref": "Question 1(b)",
+          "stem": "Based on the exponential regression model from Question 1(a), approximately how many children under five years old are predicted to die from malaria in the year 2030?",
+          "answer": "Approximately $120{,}303$ children",
+          "steps": [
+            "Convert the calendar year 2030 into years since 2006: $t = 2030 - 2006 = 24$.",
+            "Substitute $t = 24$ into the unrounded regression model from part (a): $D(24) \\approx 583.185209(0.936345863)^{24} \\approx 120.303318$.",
+            "Because $D(t)$ is measured in thousands of deaths, multiply by $1{,}000$: $120.303318 \\times 1{,}000 \\approx 120{,}303$ children."
+          ],
+          "tip": "Always keep full unrounded coefficients stored in your calculator for follow-up predictions, and remember to multiply by $1{,}000$ since the table units are in thousands."
+        },
+        {
+          "ref": "Question 2(a)",
+          "stem": "The table below shows the number of daily visitors $V(m)$ (in millions) to MySpace, where $m$ is the number of months since January 2009. Use the data to find an exponential regression model of the form $V(m) = ab^m$.",
+          "table": {
+            "rows": [
+              {
+                "header": "$m$ (months since Jan. 2009)",
+                "cells": ["0", "6", "15", "18", "24", "30", "39"]
+              },
+              {
+                "header": "$V(m)$ (daily visitors in millions)",
+                "cells": ["25", "20.5", "13.5", "10", "5.5", "2.6", "1.7"]
+              }
+            ]
+          },
+          "answer": "$V(m) \\approx 31.602(0.928)^m$ (more precisely, $a \\approx 31.601618$ and $b \\approx 0.928186$)",
+          "steps": [
+            "Enter the $m$-values $(0, 6, 15, 18, 24, 30, 39)$ as the inputs and the $V(m)$-values $(25, 20.5, 13.5, 10, 5.5, 2.6, 1.7)$ as the outputs, then run exponential regression.",
+            "The regression gives $a \\approx 31.601618$ and $b \\approx 0.928186414$.",
+            "Write the model as $V(m) \\approx 31.601618(0.928186414)^m$. Each month, visitors decrease by about $1 - 0.928186 = 7.18\\%$."
+          ]
+        },
+        {
+          "ref": "Question 2(b)",
+          "stem": "Based on the exponential regression model from Question 2(a), how many daily visitors did MySpace have after $20$ months?",
+          "answer": "Approximately $7.12$ million daily visitors",
+          "steps": [
+            "Substitute $m = 20$ into the unrounded model from part (a): $V(20) \\approx 31.601618(0.928186414)^{20}$.",
+            "Evaluate to get $V(20) \\approx 7.118909$.",
+            "Because $V(m)$ is in millions, the model predicts approximately $7.12$ million daily visitors."
+          ]
+        },
+        {
+          "ref": "Question 2(c)",
+          "stem": "Let $V(t) = ab^t$ be an equivalent form of the model from Question 2(a), where $t$ represents the number of years since January 2009. Find the values of $a$ and $b$.",
+          "answer": "$a \\approx 31.601618$ and $b \\approx 0.408905$ (so $V(t) \\approx 31.602(0.409)^t$)",
+          "steps": [
+            "Relate months $m$ to years $t$: since there are $12$ months in a year, $m = 12t$.",
+            "Substitute $m = 12t$ into the monthly model: $V(t) \\approx 31.601618(0.928186414)^{12t}$.",
+            "Use the exponent rule $b^{12t} = (b^{12})^t$ to isolate $t$ in the exponent: $V(t) \\approx 31.601618\\left((0.928186414)^{12}\\right)^t$.",
+            "Raise the unrounded monthly base to the $12$th power: $(0.928186414)^{12} \\approx 0.408905062$.",
+            "Changing the time unit updates the growth/decay factor $b$ to about $0.408905$, while the initial value $a \\approx 31.601618$ stays the same."
+          ]
+        },
+        {
+          "ref": "Question 3(a)",
+          "stem": "The number of people who have seen an online video is modeled by $y = 1391(1.07)^m$, where $m$ is the number of minutes since the video was first posted and $0 \\le m \\le 180$. According to this model, how many people have seen the video after two hours?",
+          "answer": "Approximately $4{,}670{,}684$ people",
+          "steps": [
+            "Convert two hours to minutes because $m$ is measured in minutes: $m = 2 \\times 60 = 120$.",
+            "Substitute $m = 120$ into the model: $y = 1391(1.07)^{120} \\approx 4{,}670{,}683.641$.",
+            "Round to the nearest whole person to get approximately $4{,}670{,}684$ people."
+          ]
+        },
+        {
+          "ref": "Question 3(b)",
+          "stem": "Let $y = 1391(b)^s$ be an equivalent form of $y = 1391(1.07)^m$, where $s$ represents the number of seconds since the video was first posted. Find the value of $b$.",
+          "answer": "$b = (1.07)^{1/60} \\approx 1.001128$",
+          "steps": [
+            "Relate minutes $m$ and seconds $s$: since there are $60$ seconds in $1$ minute, $m = \\frac{s}{60}$.",
+            "Substitute $m = \\frac{s}{60}$ into the model: $y = 1391(1.07)^{s/60}$.",
+            "Rewrite using the power-of-a-power rule: $y = 1391\\left((1.07)^{1/60}\\right)^s$.",
+            "Thus $b = (1.07)^{1/60} \\approx 1.001128280$, giving $y \\approx 1391(1.001128)^s$."
+          ],
+          "tip": "You can check a unit conversion by raising the new per-second base back to the $60$th power: $(1.001128280)^{60} \\approx 1.07$."
+        },
+        {
+          "ref": "Question 3(c)",
+          "stem": "What is an appropriate domain for the seconds-based model $y = 1391(b)^s$ found in Question 3(b)?",
+          "answer": "$0 \\le s \\le 10{,}800$ (or $[0, 10{,}800]$)",
+          "steps": [
+            "The original model is valid on the minute interval $0 \\le m \\le 180$.",
+            "Convert both endpoints to seconds by multiplying by $60$: $0 \\times 60 = 0$ and $180 \\times 60 = 10{,}800$.",
+            "Because time varies continuously, the appropriate domain is $0 \\le s \\le 10{,}800$."
+          ]
+        },
+        {
+          "ref": "Question 4(a)",
+          "stem": "The table below gives values for a function $f$ at selected values of $x$. Find the equation of the exponential regression $y = ab^x$ to model these data.",
+          "table": {
+            "headers": ["$x$", "$f(x)$"],
+            "rows": [
+              { "cells": ["1", "6"] },
+              { "cells": ["4", "33"] },
+              { "cells": ["6", "107"] },
+              { "cells": ["7", "191"] },
+              { "cells": ["9", "613"] }
+            ]
+          },
+          "answer": "$f(x) \\approx 3.321(1.784)^x$ (more precisely, $a \\approx 3.321303$ and $b \\approx 1.784052$)",
+          "steps": [
+            "Enter the five points $(1, 6)$, $(4, 33)$, $(6, 107)$, $(7, 191)$, and $(9, 613)$ into your calculator and run exponential regression (`ExpReg`).",
+            "The regression yields $a \\approx 3.321302614$ and $b \\approx 1.784051671$.",
+            "The resulting model is $f(x) \\approx 3.321303(1.784052)^x$, meaning the output increases by about $78.41\\%$ for every $1$-unit increase in $x$."
+          ]
+        },
+        {
+          "ref": "Question 4(b)",
+          "stem": "What is the value of $f(5)$ predicted by the exponential regression model found in Question 4(a)?",
+          "answer": "$f(5) \\approx 60.03$",
+          "steps": [
+            "Substitute $x = 5$ into the unrounded regression equation from part (a): $f(5) \\approx 3.321302614(1.784051671)^5$.",
+            "Evaluate the expression to get $f(5) \\approx 60.026855$, or approximately $60.03$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Contextual Models & Solving for Constants (Questions 5–8)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 5(a)",
+          "stem": "The number of followers for a TikTok account is modeled by $F(t)$ and is expected to increase by $31.4\\%$ each week. At time $t = 0$ days, the account had $100$ followers. If $t$ is measured in days, write an expression for $F(t)$.",
+          "answer": "$F(t) = 100(1.314)^{t/7}$",
+          "steps": [
+            "Identify the initial value at $t = 0$: $a = 100$ followers.",
+            "Convert the weekly percent increase to a weekly growth factor: $1 + 0.314 = 1.314$.",
+            "Since there are $7$ days in a week, $t$ days equals $\\frac{t}{7}$ weeks.",
+            "Write the model with $\\frac{t}{7}$ in the exponent: $F(t) = 100(1.314)^{t/7}$ (equivalently $100\\left((1.314)^{1/7}\\right)^t$).",
+            "Check at $t = 7$ days: $F(7) = 100(1.314)^1 = 131.4$, which is a $31.4\\%$ increase in one week."
+          ]
+        },
+        {
+          "ref": "Question 5(b)",
+          "stem": "The most popular account on TikTok has $156$ million followers. According to the model $F(t)$ from Question 5(a), how many days will it take for the account to exceed $156$ million followers?",
+          "answer": "$366$ days (when counting whole days; continuous crossing occurs at $t \\approx 365.54$ days)",
+          "steps": [
+            "Set up the inequality for exceeding $156$ million followers: $100(1.314)^{t/7} > 156{,}000{,}000$.",
+            "Divide both sides by $100$: $(1.314)^{t/7} > 1{,}560{,}000$.",
+            "Test whole-day values (guess-and-check) or solve with logarithms: $\\frac{t}{7}\\ln(1.314) > \\ln(1{,}560{,}000)$, which gives $t > \\frac{7\\ln(1{,}560{,}000)}{\\ln(1.314)} \\approx 365.544$.",
+            "Verify whole days: $F(365) \\approx 152{,}721{,}854 < 156{,}000{,}000$, while $F(366) \\approx 158{,}797{,}398 > 156{,}000{,}000$.",
+            "Therefore, it takes $366$ whole days to have more followers than the top account (or about $365.54$ days in continuous time)."
+          ]
+        },
+        {
+          "ref": "Question 6",
+          "stem": "The number of bacteria in a petri dish is modeled by $B(t) = ke^t$, where $k$ is a constant and $t$ is measured in hours. At time $t = 2.5$ hours, there were $5{,}100$ bacteria in the dish. According to this model, how many bacteria are in the dish after $90$ minutes?",
+          "answer": "Approximately $1{,}876$ bacteria",
+          "steps": [
+            "Use the given point $B(2.5) = 5{,}100$ to express $k$: $5{,}100 = ke^{2.5}$, so $k = \\frac{5{,}100}{e^{2.5}}$.",
+            "Convert $90$ minutes to hours: $t = \\frac{90}{60} = 1.5$ hours.",
+            "Substitute $t = 1.5$ and the expression for $k$ into the model: $B(1.5) = \\frac{5{,}100}{e^{2.5}}e^{1.5} = 5{,}100e^{1.5 - 2.5} = \\frac{5{,}100}{e}$.",
+            "Evaluate: $B(1.5) \\approx 1876.185$, which rounds to approximately $1{,}876$ bacteria."
+          ],
+          "tip": "Don't forget to convert minutes to hours before plugging into $B(t)$. Notice also that $1.5$ hours is $1$ hour earlier than $2.5$ hours, so dividing $5{,}100$ by the $1$-hour growth factor $e$ gives the answer directly."
+        },
+        {
+          "ref": "Question 7(a)",
+          "stem": "A new car is purchased for $\\$39{,}645$, and its value is expected to depreciate (decrease) by $17\\%$ each year for the first five years. Let $V(t)$ represent the value of the car $t$ years after purchase. Write an expression for $V(t)$ in the form $V(t) = ab^t$.",
+          "answer": "$V(t) = 39{,}645(0.83)^t$ (for $0 \\le t \\le 5$)",
+          "steps": [
+            "The initial value at purchase ($t = 0$) is $a = 39{,}645$.",
+            "If the car loses $17\\%$ of its value each year, it retains $100\\% - 17\\% = 83\\%$ of its value, so the annual multiplier is $b = 1 - 0.17 = 0.83$.",
+            "Combine $a$ and $b$ into $V(t) = ab^t$: $V(t) = 39{,}645(0.83)^t$, valid for $0 \\le t \\le 5$."
+          ]
+        },
+        {
+          "ref": "Question 7(b)",
+          "stem": "Let $V(m) = ak^m$ be an equivalent expression for the car's value from Question 7(a), where $m$ is the number of months after purchase. Find the value of $k$.",
+          "answer": "$k = (0.83)^{1/12} \\approx 0.984592$",
+          "steps": [
+            "Relate years $t$ and months $m$: since $12$ months make $1$ year, $t = \\frac{m}{12}$.",
+            "Substitute $t = \\frac{m}{12}$ into $V(t)$: $V(m) = 39{,}645(0.83)^{m/12} = 39{,}645\\left((0.83)^{1/12}\\right)^m$.",
+            "Identify the monthly multiplier: $k = (0.83)^{1/12} \\approx 0.984592465$ (a monthly depreciation of about $1.54\\%$)."
+          ]
+        },
+        {
+          "ref": "Question 8(a)",
+          "stem": "Selected values of the exponential function $f(x) = ab^x$ are shown in the table below. Use the given data to write two equations that can be used to find the values of the constants $a$ and $b$.",
+          "table": {
+            "rows": [
+              { "header": "$x$", "cells": ["1", "7"] },
+              { "header": "$f(x)$", "cells": ["3.4", "9.1"] }
+            ]
+          },
+          "answer": "$3.4 = ab$ and $9.1 = ab^7$",
+          "steps": [
+            "Substitute $(x, f(x)) = (1, 3.4)$ into $f(x) = ab^x$ to get $3.4 = ab^1$, or $3.4 = ab$.",
+            "Substitute $(x, f(x)) = (7, 9.1)$ into $f(x) = ab^x$ to get $9.1 = ab^7$."
+          ]
+        },
+        {
+          "ref": "Question 8(b)",
+          "stem": "Using the two equations from Question 8(a), solve for the values of $a$ and $b$ in $f(x) = ab^x$.",
+          "answer": "$b = \\left(\\frac{9.1}{3.4}\\right)^{1/6} \\approx 1.178312$ and $a \\approx 2.885483$",
+          "steps": [
+            "Divide the second equation by the first equation to eliminate $a$: $\\frac{9.1}{3.4} = \\frac{ab^7}{ab} = b^6$.",
+            "Take the positive $6$th root (exponential bases are positive): $b = \\left(\\frac{9.1}{3.4}\\right)^{1/6} \\approx 1.178312304$.",
+            "Substitute $b$ back into $3.4 = ab$ to solve for $a$: $a = \\frac{3.4}{b} \\approx 2.885482897$.",
+            "So the function is $f(x) \\approx 2.885483(1.178312)^x$."
+          ],
+          "tip": "When two points are $6$ units apart in $x$ ($7 - 1 = 6$), the ratio of their outputs equals $b^6$, so raising that ratio to the $\\frac{1}{6}$ power immediately gives the one-unit base $b$."
+        }
+      ]
+    },
+    {
+      "heading": "Shifted Exponential Patterns from Tables (Questions 9–11)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 9",
+          "stem": "Selected values of the shifted exponential function $g(x)$ are given in the table below. Find the constant value that can be added to or subtracted from the output values to reveal a proportional growth pattern, and then write an equation for $g(x)$.",
+          "table": {
+            "headers": ["$x$", "$g(x)$"],
+            "rows": [
+              { "cells": ["0", "0"] },
+              { "cells": ["1", "2"] },
+              { "cells": ["2", "8"] },
+              { "cells": ["3", "26"] },
+              { "cells": ["4", "80"] }
+            ]
+          },
+          "answer": "Add $1$ to each output; $g(x) = 3^x - 1$",
+          "steps": [
+            "Find the first differences between consecutive outputs: $2 - 0 = 2$, $8 - 2 = 6$, $26 - 8 = 18$, and $80 - 26 = 54$.",
+            "Look at the ratios of those differences: $\\frac{6}{2} = 3$, $\\frac{18}{6} = 3$, and $\\frac{54}{18} = 3$. The constant ratio of $3$ tells us the exponential base is $b = 3$.",
+            "Compare $g(x)$ to powers of $3$ ($1, 3, 9, 27, 81$): each output is $1$ less than a power of $3$, so adding $1$ to every output gives $1, 3, 9, 27, 81$.",
+            "Because $g(x) + 1 = 1 \\cdot 3^x = 3^x$, subtract $1$ to write the equation: $g(x) = 3^x - 1$."
+          ]
+        },
+        {
+          "ref": "Question 10",
+          "stem": "Selected values of the shifted exponential function $h(x)$ are given in the table below. Find the constant value that can be added to or subtracted from the output values to reveal a proportional pattern, and then write an equation for $h(x)$.",
+          "table": {
+            "headers": ["$x$", "$h(x)$"],
+            "rows": [
+              { "cells": ["0", "34"] },
+              { "cells": ["1", "18"] },
+              { "cells": ["2", "10"] },
+              { "cells": ["3", "6"] },
+              { "cells": ["4", "4"] }
+            ]
+          },
+          "answer": "Subtract $2$ from each output; $h(x) = 32\\left(\\frac{1}{2}\\right)^x + 2$",
+          "steps": [
+            "Find the first differences between consecutive outputs: $18 - 34 = -16$, $10 - 18 = -8$, $6 - 10 = -4$, and $4 - 6 = -2$.",
+            "Each difference is $\\frac{1}{2}$ of the previous one ($\\frac{-8}{-16} = \\frac{1}{2}$), so the exponential base is $b = \\frac{1}{2}$.",
+            "Notice that as $x$ increases, $h(x)$ approaches $2$ (the horizontal asymptote). Subtracting $2$ from every output gives $32, 16, 8, 4, 2$, which has a constant ratio of $\\frac{1}{2}$ and starts at $32$ when $x = 0$.",
+            "So $h(x) - 2 = 32\\left(\\frac{1}{2}\\right)^x$, which gives $h(x) = 32\\left(\\frac{1}{2}\\right)^x + 2$."
+          ]
+        },
+        {
+          "ref": "Question 11",
+          "stem": "Selected values of the shifted exponential function $k(x)$ are given in the table below. Find the constant value that can be added to or subtracted from the output values to reveal a proportional pattern, and then write an equation for $k(x)$.",
+          "table": {
+            "headers": ["$x$", "$k(x)$"],
+            "rows": [
+              { "cells": ["0", "-4"] },
+              { "cells": ["1", "-7"] },
+              { "cells": ["2", "-13"] },
+              { "cells": ["3", "-25"] },
+              { "cells": ["4", "-49"] }
+            ]
+          },
+          "answer": "Add $1$ to each output; $k(x) = -3(2)^x - 1$",
+          "steps": [
+            "Find the first differences between consecutive outputs: $-7 - (-4) = -3$, $-13 - (-7) = -6$, $-25 - (-13) = -12$, and $-49 - (-25) = -24$.",
+            "Each difference is multiplied by $2$ ($\\frac{-6}{-3} = 2$), so the exponential base is $b = 2$.",
+            "Add $1$ to each output to get $-3, -6, -12, -24, -48$. These adjusted values have a constant ratio of $2$ and start at $-3$ when $x = 0$.",
+            "So $k(x) + 1 = -3(2)^x$, giving $k(x) = -3(2)^x - 1$.",
+            "Check with $x = 4$: $k(4) = -3(16) - 1 = -49$."
+          ],
+          "tip": "When all outputs are negative and becoming more negative, the base $b$ is still positive ($b = 2$); it is the leading coefficient $a = -3$ that is negative."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Exponential Function Manipulation",
+  "subtitle": "Use exponent properties to identify horizontal transformations, convert horizontal shifts into vertical dilations, and write equivalent exponential forms.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Topic 2.4 · Oct 27",
+  "order": 14,
+  "footer": "11th Grade Precalculus · Exponential Function Manipulation",
+  "keyConcepts": [
+    {
+      "term": "Product property ($b^m \\cdot b^n = b^{m + n}$)",
+      "definition": "Multiplying powers with the same base adds their exponents. Used in reverse ($b^{x + h} = b^h \\cdot b^x$), it turns a horizontal translation into a vertical dilation factor $a = b^h$."
+    },
+    {
+      "term": "Power property ($(b^m)^n = b^{mn}$)",
+      "definition": "Raising a power to another power multiplies the exponents. Used to change the base of an exponential function: $b^{cx} = (b^c)^x$."
+    },
+    {
+      "term": "Negative exponent property ($b^{-n} = \\frac{1}{b^n}$)",
+      "definition": "A negative exponent takes the reciprocal of the base raised to the positive exponent. For example, $3^{-2} = \\frac{1}{9}$, so $3^{x - 2} = \\frac{1}{9} \\cdot 3^x$."
+    },
+    {
+      "term": "Horizontal dilation of $b^{cx}$",
+      "definition": "Multiplying the input $x$ by $c$ scales the graph horizontally by a factor of $\\frac{1}{|c|}$ (compressing when $|c| > 1$ and stretching when $0 < |c| < 1$)."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Horizontal Transformations (Example 1)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Example 1a",
+          "stem": "Determine the horizontal transformation of $f(x) = 4^{x + 2}$ relative to the parent function $y = 4^x$.",
+          "steps": [
+            "Compare $f(x) = 4^{x + 2}$ with the parent function $y = 4^x$. Replacing $x$ with $x + 2$ shifts the graph horizontally.",
+            "Set the new exponent equal to the original input $0$: $x + 2 = 0$ gives $x = -2$.",
+            "Thus, the parent point $(0, 1)$ moves to $(-2, 1)$, which is a horizontal translation $2$ units left."
+          ],
+          "answer": "Horizontal translation $2$ units left"
+        },
+        {
+          "ref": "Example 1b",
+          "stem": "Determine the horizontal transformation of $g(x) = 2^{3x}$ relative to the parent function $y = 2^x$.",
+          "steps": [
+            "Compare $g(x) = 2^{3x}$ with $y = 2^x$. Multiplying $x$ by $3$ makes the function reach each original output at one-third of the original horizontal distance.",
+            "For example, the parent point $(1, 2)$ becomes $\\left(\\frac{1}{3}, 2\\right)$ because $2^{3(1/3)} = 2^1 = 2$.",
+            "In general, $y = b^{cx}$ has a horizontal scale factor of $\\frac{1}{|c|}$, so this is a horizontal compression by a factor of $\\frac{1}{3}$."
+          ],
+          "answer": "Horizontal compression by a factor of $\\frac{1}{3}$"
+        },
+        {
+          "ref": "Example 1c",
+          "stem": "Determine the horizontal transformation of $h(x) = 9^{x/2}$ relative to the parent function $y = 9^x$.",
+          "steps": [
+            "Compare $h(x) = 9^{x/2}$ with $y = 9^x$. The input is multiplied by $c = \\frac{1}{2}$, so horizontal distances are scaled by its reciprocal, $\\frac{1}{1/2} = 2$.",
+            "For example, the parent point $(1, 9)$ becomes $(2, 9)$ because $9^{2/2} = 9^1 = 9$.",
+            "This is a horizontal stretch by a factor of $2$."
+          ],
+          "answer": "Horizontal stretch by a factor of $2$"
+        },
+        {
+          "ref": "Example 1d",
+          "stem": "Determine the horizontal transformation of $k(x) = 5^{x - 1}$ relative to the parent function $y = 5^x$.",
+          "steps": [
+            "Compare $k(x) = 5^{x - 1}$ with $y = 5^x$. Replacing $x$ with $x - 1$ shifts the graph horizontally to the right.",
+            "Setting $x - 1 = 0$ gives $x = 1$, so the parent point $(0, 1)$ moves to $(1, 1)$.",
+            "This is a horizontal translation $1$ unit right."
+          ],
+          "answer": "Horizontal translation $1$ unit right"
+        }
+      ]
+    },
+    {
+      "heading": "Rewriting Horizontal Shifts as Vertical Dilations (Example 2)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Example 2a",
+          "stem": "Rewrite $f(x) = 2^{x + 3}$ in the form $f(x) = a \\cdot b^x$ (with a vertical dilation and no horizontal translation), and state the vertical dilation.",
+          "steps": [
+            "Use the product property in reverse to separate the sum in the exponent: $f(x) = 2^{x + 3} = 2^x \\cdot 2^3$.",
+            "Evaluate $2^3 = 8$ and write it as the leading coefficient: $f(x) = 8 \\cdot 2^x$.",
+            "The exponent is now simply $x$ (no horizontal translation), and the factor $8$ stretches every output of $y = 2^x$ vertically by a factor of $8$."
+          ],
+          "answer": "$f(x) = 8 \\cdot 2^x$ (vertical stretch by a factor of $8$)"
+        },
+        {
+          "ref": "Example 2b",
+          "stem": "Rewrite $g(x) = 3^{x - 2}$ in the form $g(x) = a \\cdot b^x$ (with a vertical dilation and no horizontal translation), and state the vertical dilation.",
+          "steps": [
+            "Separate the exponent using the product property: $g(x) = 3^{x - 2} = 3^x \\cdot 3^{-2}$.",
+            "Apply the negative exponent property: $3^{-2} = \\frac{1}{3^2} = \\frac{1}{9}$, giving $g(x) = \\frac{1}{9} \\cdot 3^x$.",
+            "Because the coefficient $\\frac{1}{9}$ lies between $0$ and $1$, the graph of $y = 3^x$ is compressed vertically by a factor of $\\frac{1}{9}$."
+          ],
+          "answer": "$g(x) = \\frac{1}{9} \\cdot 3^x$ (vertical compression by a factor of $\\frac{1}{9}$)"
+        },
+        {
+          "ref": "Example 2c",
+          "stem": "Rewrite $k(x) = 4(3)^{x + 2}$ in the form $k(x) = a \\cdot b^x$ (with a vertical dilation and no horizontal translation), and state the vertical dilation relative to $y = 3^x$.",
+          "steps": [
+            "Keep the original coefficient $4$ and separate $3^{x + 2}$ using the product property: $k(x) = 4 \\cdot 3^x \\cdot 3^2$.",
+            "Evaluate $3^2 = 9$ and multiply by $4$: $k(x) = 4 \\cdot 9 \\cdot 3^x = 36 \\cdot 3^x$.",
+            "The horizontal shift left by $2$ adds a vertical factor of $9$, combining with $4$ to give a vertical stretch by a factor of $36$ relative to $y = 3^x$."
+          ],
+          "answer": "$k(x) = 36 \\cdot 3^x$ (vertical stretch by a factor of $36$)"
+        }
+      ]
+    },
+    {
+      "heading": "Equivalent Exponential Forms (Examples 3–4)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Example 3",
+          "stem": "Which of the following functions is an equivalent form of $y = 9^{2x}$?",
+          "options": [
+            { "label": "A", "text": "$f(x) = 3^x$" },
+            { "label": "B", "text": "$f(x) = 3 \\cdot 9^x$" },
+            { "label": "C", "text": "$f(x) = 18^x$" },
+            { "label": "D", "text": "$f(x) = 81^x$" }
+          ],
+          "steps": [
+            "Apply the power property $(b^m)^n = b^{mn}$ to incorporate the factor $2$ into the base: $y = 9^{2x} = (9^2)^x$.",
+            "Compute $9^2 = 81$ to obtain $y = 81^x$, which matches choice D."
+          ],
+          "answer": "D) $f(x) = 81^x$",
+          "tip": "Multiplying an exponent by $2$ squares the base ($9^2 = 81$); it does not multiply the base by $2$ ($18^x$)."
+        },
+        {
+          "ref": "Example 4",
+          "stem": "Which of the following functions is an equivalent form of $y = 9 \\cdot 4^x$?",
+          "options": [
+            { "label": "A", "text": "$f(x) = 3 \\cdot 16^{x/2}$" },
+            { "label": "B", "text": "$f(x) = 3 \\cdot 16^{2x}$" },
+            { "label": "C", "text": "$f(x) = 9 \\cdot 16^{x/2}$" },
+            { "label": "D", "text": "$f(x) = 9 \\cdot 16^{2x}$" }
+          ],
+          "steps": [
+            "All choices rewrite the exponential factor using base $16$. Since $4 = 16^{1/2}$, use the power property to rewrite $4^x$: $4^x = (16^{1/2})^x = 16^{x/2}$.",
+            "Keep the original leading coefficient $9$ unchanged: $y = 9 \\cdot 4^x = 9 \\cdot 16^{x/2}$.",
+            "This matches choice C."
+          ],
+          "answer": "C) $f(x) = 9 \\cdot 16^{x/2}$",
+          "tip": "Only the base $4$ raised to $x$ is rewritten as $16^{x/2}$. Choices A and B mistakenly take the square root of the front coefficient $9$ as well, and choice D uses $16^{2x} = 256^x$."
+        }
+      ]
+    }
+  ]
+}

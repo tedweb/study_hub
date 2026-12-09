@@ -1,0 +1,512 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Polynomial Inequalities and Complex Zeros",
+  "subtitle": "Solve polynomial inequalities from graphs and factored expressions, and apply even/odd symmetry to tables, graphs, and equations.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Topic 1.5B · Aug 24",
+  "order": 5,
+  "footer": "11th Grade Precalculus · Polynomial Inequalities and Complex Zeros",
+  "keyConcepts": [
+    {
+      "term": "Reading Inequalities from a Graph",
+      "definition": "$f(x) > 0$ means the graph lies strictly above the $x$-axis; $f(x) < 0$ means strictly below. Use parentheses $($ and $)$ for strict inequalities ($<, >$) and brackets $[$ and $]$ or braces $\\{ \\}$ when $f(x) = 0$ is included ($\\le, \\ge$)."
+    },
+    {
+      "term": "Sign Charts & Multiplicity",
+      "definition": "A polynomial can only change sign at its real zeros. At a zero with odd multiplicity, the sign flips across the zero; at a zero with even multiplicity, the graph touches the $x$-axis and keeps the same sign on both sides."
+    },
+    {
+      "term": "Even vs. Odd Functions",
+      "definition": "An even function satisfies $f(-x) = f(x)$ (symmetric across the $y$-axis). An odd function satisfies $f(-x) = -f(x)$ ($180^\\circ$ rotational symmetry about the origin)."
+    },
+    {
+      "term": "Average Rate of Change",
+      "definition": "The average rate of change of $f$ over $[a, b]$ is $\\frac{f(b) - f(a)}{b - a}$. For any even function on a symmetric interval $[-a, a]$, $f(-a) = f(a)$, so the average rate of change is $0$."
+    },
+    {
+      "term": "Open vs. Filled Circles",
+      "definition": "On a graph, a filled circle marks the actual function value at that $x$, while an open circle shows that point is excluded from the function."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Worksheet C — Polynomial Inequalities from Graphs",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Worksheet C · Question 1a",
+          "stem": "The polynomial $f$ crosses the $x$-axis at $x = -4$, $x = -1$, and $x = 1$. It is above the $x$-axis for $x < -4$, below the $x$-axis on $(-4, -1)$, above the $x$-axis on $(-1, 1)$, and below the $x$-axis for $x > 1$. Find all intervals of $x$ where $f(x) < 0$.",
+          "answer": "$(-4, -1) \\cup (1, \\infty)$",
+          "steps": [
+            "$f(x) < 0$ asks where the graph lies strictly below the $x$-axis.",
+            "The curve dips below the $x$-axis between the intercepts $x = -4$ and $x = -1$, and again to the right of $x = 1$.",
+            "Because the inequality is strict ($<$), exclude the $x$-intercepts using parentheses: $(-4, -1) \\cup (1, \\infty)$."
+          ],
+          "tip": "Use parentheses $(\\ )$ when an inequality is strict ($<$ or $>$) so that the zeros themselves are not included."
+        },
+        {
+          "ref": "Worksheet C · Question 1b",
+          "stem": "Using the same polynomial $f$ with $x$-intercepts at $x = -4$, $x = -1$, and $x = 1$, find all values of $x$ where $f(x) = 0$.",
+          "answer": "$x = -4, -1, 1$",
+          "steps": [
+            "$f(x) = 0$ corresponds to the $x$-intercepts where the graph meets the $x$-axis.",
+            "Reading the intercepts from left to right gives $x = -4$, $x = -1$, and $x = 1$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 2a",
+          "stem": "The polynomial $g$ has zeros at $x = -3$, $x = 0$, and $x = 4$, and both ends point downward toward $-\\infty$. At $x = -3$, the graph touches the $x$-axis from below and turns back downward; it crosses upward at $x = 0$ and downward at $x = 4$. Find all intervals of $x$ where $g(x) \\le 0$.",
+          "answer": "$(-\\infty, 0] \\cup [4, \\infty)$",
+          "steps": [
+            "$g(x) \\le 0$ means the graph is on or below the $x$-axis.",
+            "On $(-\\infty, 0]$, the graph stays at or below the $x$-axis (touching the axis at $x = -3$ and $x = 0$, both of which are allowed by $\\le 0$).",
+            "After rising above the axis on $(0, 4)$, the graph crosses back below at $x = 4$ and stays below for $[4, \\infty)$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 2b",
+          "stem": "For the same polynomial $g$ (below the $x$-axis for $x < 0$ except touching at $x = -3$, above on $(0, 4)$, and below for $x > 4$), find all intervals of $x$ where $g(x) > 0$.",
+          "answer": "$(0, 4)$",
+          "steps": [
+            "$g(x) > 0$ means the graph lies strictly above the $x$-axis.",
+            "The curve is only above the $x$-axis between $x = 0$ and $x = 4$, and the endpoints are excluded because the inequality is strict: $(0, 4)$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 3a",
+          "stem": "The polynomial $h$ rises toward $+\\infty$ on both ends and crosses the $x$-axis at $x = -4$, $x = -1$, $x = 1$, and $x = 5$. It is below the $x$-axis on $(-4, -1)$ and $(1, 5)$, and above everywhere else. Find all intervals of $x$ where $h(x) < 0$.",
+          "answer": "$(-4, -1) \\cup (1, 5)$",
+          "steps": [
+            "$h(x) < 0$ corresponds to the intervals where the graph is strictly below the $x$-axis.",
+            "Those occur between $x = -4$ and $x = -1$, and between $x = 1$ and $x = 5$.",
+            "Exclude all endpoints for the strict inequality: $(-4, -1) \\cup (1, 5)$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 3b",
+          "stem": "For the same polynomial $h$ that crosses the $x$-axis at $x = -4$, $x = -1$, $x = 1$, and $x = 5$, find all values of $x$ where $h(x) = 0$.",
+          "answer": "$x = -4, -1, 1, 5$",
+          "steps": [
+            "Identify every $x$-intercept of the graph of $h$: $x = -4$, $x = -1$, $x = 1$, and $x = 5$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 4a",
+          "stem": "The polynomial $k$ falls toward $-\\infty$ on the left and rises toward $+\\infty$ on the right, with zeros at $x = -4$, $x = -2$, $x = 0$, and $x = 3$. It is above the $x$-axis on $(-4, -2)$ and $(3, \\infty)$, and below on $(-\\infty, -4)$, $(-2, 0)$, and $(0, 3)$, touching the $x$-axis from below at $x = 0$. Find all intervals of $x$ where $k(x) \\ge 0$.",
+          "answer": "$[-4, -2] \\cup \\{0\\} \\cup [3, \\infty)$",
+          "steps": [
+            "$k(x) \\ge 0$ includes where the graph is above the $x$-axis AND every point where $k(x) = 0$.",
+            "The curve is on or above the axis on $[-4, -2]$ and $[3, \\infty)$.",
+            "Even though the graph stays below the axis on both sides of $x = 0$, $k(0) = 0$ satisfies $k(x) \\ge 0$, so include the isolated value $\\{0\\}$."
+          ],
+          "tip": "When solving $\\ge 0$ or $\\le 0$, watch out for isolated zeros where the graph touches the $x$-axis and turns back—always include them using set braces like $\\{0\\}$."
+        },
+        {
+          "ref": "Worksheet C · Question 4b",
+          "stem": "For the same polynomial $k$ (zeros at $-4, -2, 0, 3$; below the $x$-axis for $x < -4$, between $-2$ and $0$, and between $0$ and $3$, touching the axis at $x = 0$), find all intervals of $x$ where $k(x) < 0$.",
+          "answer": "$(-\\infty, -4) \\cup (-2, 0) \\cup (0, 3)$",
+          "steps": [
+            "$k(x) < 0$ requires the graph to be strictly below the $x$-axis, so $k(x) = 0$ is NOT allowed.",
+            "Split the negative region $(-2, 3)$ at $x = 0$ because $k(0) = 0$ must be excluded.",
+            "Combine all strictly negative intervals: $(-\\infty, -4) \\cup (-2, 0) \\cup (0, 3)$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Worksheet C — Solving Polynomial Inequalities Algebraically",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Worksheet C · Question 5",
+          "stem": "Solve the polynomial inequality $3x(x + 1)(x - 2) < 0$ and write your answer in interval notation.",
+          "answer": "$(-\\infty, -1) \\cup (0, 2)$",
+          "steps": [
+            "Find the real zeros: $x = -1$, $x = 0$, and $x = 2$. Each factor has exponent $1$ (odd multiplicity), so the sign flips at every zero.",
+            "Test the far-right interval $(2, \\infty)$: all factors are positive, so the product is $+$.",
+            "Alternate signs moving left across each zero: $(-\\infty, -1)$ is $-$, $(-1, 0)$ is $+$, $(0, 2)$ is $-$, and $(2, \\infty)$ is $+$.",
+            "Select the negative intervals and exclude the zeros for $< 0$: $(-\\infty, -1) \\cup (0, 2)$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 6",
+          "stem": "Solve the polynomial inequality $-2(x + 3)(x - 6) \\ge 0$ and write your answer in interval notation.",
+          "answer": "$[-3, 6]$",
+          "steps": [
+            "Divide both sides by $-2$, remembering to reverse the inequality sign: $(x + 3)(x - 6) \\le 0$.",
+            "Find the zeros: $x = -3$ and $x = 6$.",
+            "Because $(x + 3)(x - 6)$ is an upward-opening parabola, it is $\\le 0$ between its roots: $[-3, 6]$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 7",
+          "stem": "Solve the polynomial inequality $4(x - 2)(x - 7)^2 \\ge 0$ and write your answer in interval notation.",
+          "answer": "$[2, \\infty)$",
+          "steps": [
+            "Find the zeros: $x = 2$ (multiplicity $1$) and $x = 7$ (multiplicity $2$).",
+            "Since $4 > 0$ and $(x - 7)^2 \\ge 0$ for every real $x$, the sign is controlled by $(x - 2)$.",
+            "For $x < 2$, $x - 2 < 0$ and the expression is negative. For $x \\ge 2$, the expression is $\\ge 0$ (including at $x = 7$ where it equals $0$), giving $[2, \\infty)$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 8",
+          "stem": "Solve the polynomial inequality $-7x^2(x + 4)^2 > 0$ and write your answer in interval notation.",
+          "answer": "$\\varnothing$ (no real solution)",
+          "steps": [
+            "Notice that $x^2 \\ge 0$ and $(x + 4)^2 \\ge 0$ for all real $x$, so $x^2(x + 4)^2 \\ge 0$.",
+            "Multiplying by $-7$ flips the sign: $-7x^2(x + 4)^2 \\le 0$ for every real $x$.",
+            "Because the expression can never be strictly greater than $0$, there is no solution ($\\varnothing$)."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 9",
+          "stem": "Solve the polynomial inequality $x(x + 8)^2(x - 3) \\le 0$ and write your answer in interval notation.",
+          "answer": "$\\{-8\\} \\cup [0, 3]$",
+          "steps": [
+            "Identify the zeros and multiplicities: $x = -8$ (multiplicity $2$, even), $x = 0$ (multiplicity $1$, odd), and $x = 3$ (multiplicity $1$, odd).",
+            "For $x > 3$, the product is positive. Moving left, the sign flips at $3$ and $0$ (negative on $(0, 3)$, positive on $(-8, 0)$) and stays positive on $(-\\infty, -8)$.",
+            "Since $\\le 0$ includes values equal to $0$, include the negative interval $[0, 3]$ along with the isolated zero $\\{-8\\}$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 10",
+          "stem": "Solve the polynomial inequality $(x + 5)(x - 1)(x - 9)^2 < 0$ and write your answer in interval notation.",
+          "answer": "$(-5, 1)$",
+          "steps": [
+            "Find the zeros: $x = -5$ (multiplicity $1$), $x = 1$ (multiplicity $1$), and $x = 9$ (multiplicity $2$).",
+            "Because $(x - 9)^2 > 0$ everywhere except $x = 9$, the sign is determined by $(x + 5)(x - 1)$.",
+            "That quadratic is negative strictly between $-5$ and $1$, giving $(-5, 1)$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 11",
+          "stem": "Solve the polynomial inequality $-x(x + 4)^2(x - 2)^3 \\le 0$ and write your answer in interval notation.",
+          "answer": "$(-\\infty, 0] \\cup [2, \\infty)$",
+          "steps": [
+            "Identify the zeros and multiplicities: $x = -4$ (multiplicity $2$, even), $x = 0$ (multiplicity $1$, odd), and $x = 2$ (multiplicity $3$, odd).",
+            "For $x > 2$, all variable factors are positive and the leading negative sign makes the product negative.",
+            "Moving left, the sign flips at $2$ (positive on $(0, 2)$), flips at $0$ (negative on $(-4, 0)$), and stays negative across $-4$ (negative on $(-\\infty, -4)$).",
+            "Since $\\le 0$ includes all zeros, $(-\\infty, -4)$ and $(-4, 0)$ join through $x = -4$ to form $(-\\infty, 0] \\cup [2, \\infty)$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 12",
+          "stem": "Solve the polynomial inequality $x^3(x + 7)(x - 4)^2 > 0$ and write your answer in interval notation.",
+          "answer": "$(-\\infty, -7) \\cup (0, 4) \\cup (4, \\infty)$",
+          "steps": [
+            "Find the zeros and multiplicities: $x = -7$ (odd), $x = 0$ (odd, mult. $3$), and $x = 4$ (even, mult. $2$).",
+            "For $x > 4$, the expression is positive. Moving left, it stays positive on $(0, 4)$, flips to negative on $(-7, 0)$, and flips to positive on $(-\\infty, -7)$.",
+            "Because $> 0$ is strict, exclude $x = 4$ by splitting $(0, \\infty)$ at $4$: $(-\\infty, -7) \\cup (0, 4) \\cup (4, \\infty)$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 13",
+          "stem": "Solve the polynomial inequality $x^2 - 2x - 48 \\le 0$ and write your answer in interval notation.",
+          "answer": "$[-6, 8]$",
+          "steps": [
+            "Factor the quadratic: $(x - 8)(x + 6) \\le 0$.",
+            "The zeros are $x = -6$ and $x = 8$.",
+            "Because the parabola opens upward, it is at or below the $x$-axis between its zeros: $[-6, 8]$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 14",
+          "stem": "Solve the polynomial inequality $(x^2 - 9)(x^2 + 2x - 3) \\ge 0$ and write your answer in interval notation.",
+          "answer": "$(-\\infty, 1] \\cup [3, \\infty)$",
+          "steps": [
+            "Factor both quadratics: $x^2 - 9 = (x - 3)(x + 3)$ and $x^2 + 2x - 3 = (x + 3)(x - 1)$.",
+            "Combine repeated factors: $(x - 3)(x + 3)^2(x - 1) \\ge 0$.",
+            "The zeros are $x = -3$ (mult. $2$), $x = 1$ (mult. $1$), and $x = 3$ (mult. $1$).",
+            "Since $(x + 3)^2 \\ge 0$ everywhere, the product is $\\ge 0$ outside $(1, 3)$, and $x = -3$ already lies inside $(-\\infty, 1]$: $(-\\infty, 1] \\cup [3, \\infty)$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 15",
+          "stem": "Solve the polynomial inequality $x^3 - 8x^2 + 16x \\ge 0$ and write your answer in interval notation.",
+          "answer": "$[0, \\infty)$",
+          "steps": [
+            "Factor out $x$ first: $x(x^2 - 8x + 16) \\ge 0$.",
+            "Factor the perfect square trinomial: $x(x - 4)^2 \\ge 0$.",
+            "Since $(x - 4)^2 \\ge 0$ for all $x$, the sign is controlled by $x$, so the product is nonnegative whenever $x \\ge 0$: $[0, \\infty)$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 16",
+          "stem": "Solve the polynomial inequality $x^4 + 5x^3 < 0$ and write your answer in interval notation.",
+          "answer": "$(-5, 0)$",
+          "steps": [
+            "Factor out $x^3$: $x^3(x + 5) < 0$.",
+            "The zeros are $x = -5$ (mult. $1$) and $x = 0$ (mult. $3$), both odd.",
+            "Test $x = -1$: $(-1)^3(-1 + 5) = -4 < 0$, while outside $(-5, 0)$ both factors have the same sign (positive product). Thus the solution is $(-5, 0)$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 17",
+          "stem": "Solve the polynomial inequality $x^2 + 5x > 8x + 18$ and write your answer in interval notation.",
+          "answer": "$(-\\infty, -3) \\cup (6, \\infty)$",
+          "steps": [
+            "Move all terms to the left side to compare against $0$: $x^2 - 3x - 18 > 0$.",
+            "Factor: $(x - 6)(x + 3) > 0$, giving zeros $x = -3$ and $x = 6$.",
+            "An upward-opening parabola is positive outside its roots: $(-\\infty, -3) \\cup (6, \\infty)$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 18",
+          "stem": "Solve the polynomial inequality $x^2 - 7x < 5x - 36$ and write your answer in interval notation.",
+          "answer": "$\\varnothing$ (no real solution)",
+          "steps": [
+            "Move all terms to the left side: $x^2 - 12x + 36 < 0$.",
+            "Factor the perfect square trinomial: $(x - 6)^2 < 0$.",
+            "Because a real square satisfies $(x - 6)^2 \\ge 0$ for all $x$, it can never be strictly less than $0$. There is no solution ($\\varnothing$)."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 19",
+          "stem": "Given $f(x) = 2x^2 + 5x - 1$ and $g(x) = x^2 + x + 4$, find all intervals where $f(x) \\ge g(x)$.",
+          "answer": "$(-\\infty, -5] \\cup [1, \\infty)$",
+          "steps": [
+            "Set up the inequality: $2x^2 + 5x - 1 \\ge x^2 + x + 4$.",
+            "Subtract $x^2 + x + 4$ from both sides: $x^2 + 4x - 5 \\ge 0$.",
+            "Factor: $(x + 5)(x - 1) \\ge 0$, with zeros $x = -5$ and $x = 1$.",
+            "The upward-opening quadratic is nonnegative outside $(-5, 1)$: $(-\\infty, -5] \\cup [1, \\infty)$."
+          ]
+        },
+        {
+          "ref": "Worksheet C · Question 20",
+          "stem": "Given $h(x) = x^4 - 6x^2$ and $k(x) = 3x^2$, find all intervals where $h(x) > k(x)$.",
+          "answer": "$(-\\infty, -3) \\cup (3, \\infty)$",
+          "steps": [
+            "Set up the inequality: $x^4 - 6x^2 > 3x^2$.",
+            "Subtract $3x^2$ from both sides: $x^4 - 9x^2 > 0$.",
+            "Factor completely: $x^2(x^2 - 9) = x^2(x - 3)(x + 3) > 0$.",
+            "Since $x^2 > 0$ for all $x \\neq 0$, the product is positive where $(x - 3)(x + 3) > 0$, which is $(-\\infty, -3) \\cup (3, \\infty)$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Worksheet E — Even and Odd Functions",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Worksheet E · Question 1a",
+          "stem": "The continuous function $f(x)$ is odd and decreasing, with selected values shown in the table. Find $f(-2)$.",
+          "table": {
+            "headers": ["$x$", "$f(x)$"],
+            "rows": [
+              { "cells": ["$-1$", "$5$"] },
+              { "cells": ["$2$", "$-4$"] },
+              { "cells": ["$3$", "$-6$"] },
+              { "cells": ["$5$", "$-11$"] }
+            ]
+          },
+          "answer": "$4$",
+          "steps": [
+            "Because $f$ is odd, $f(-x) = -f(x)$.",
+            "From the table, $f(2) = -4$, so $f(-2) = -f(2) = -(-4) = 4$."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 1b",
+          "stem": "Using the same odd, decreasing function $f(x)$ from Question 1a ($f(-1) = 5, f(2) = -4, f(3) = -6, f(5) = -11$), find $f(1)$.",
+          "answer": "$-5$",
+          "steps": [
+            "Use the odd symmetry property $f(x) = -f(-x)$.",
+            "From the table, $f(-1) = 5$, so $f(1) = -f(-1) = -5$."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 1c",
+          "stem": "Using the same odd, decreasing function $f(x)$ ($f(-1) = 5, f(2) = -4, f(3) = -6, f(5) = -11$), if $f(x) = 11$, find $x$.",
+          "answer": "$x = -5$",
+          "steps": [
+            "From the table, $f(5) = -11$.",
+            "By odd symmetry, $f(-5) = -f(5) = -(-11) = 11$.",
+            "Because $f$ is strictly decreasing, each output occurs at most once, so $x = -5$."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 1d",
+          "stem": "Using the same odd function $f(x)$ ($f(-1) = 5, f(2) = -4, f(3) = -6, f(5) = -11$), find the average rate of change of $f(x)$ over the interval $-3 \\le x \\le 5$.",
+          "answer": "$-\\frac{17}{8}$",
+          "steps": [
+            "First find $f(-3)$ using odd symmetry and the table value $f(3) = -6$: $f(-3) = -f(3) = 6$.",
+            "Use the average rate of change formula $\\frac{f(5) - f(-3)}{5 - (-3)}$ with $f(5) = -11$.",
+            "Compute $\\frac{-11 - 6}{5 + 3} = \\frac{-17}{8} = -\\frac{17}{8}$."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 2a",
+          "stem": "The continuous function $g(x)$ is odd and increasing, with selected values shown in the table. Find the values of $a$ and $b$.",
+          "table": {
+            "headers": ["$x$", "$g(x)$"],
+            "rows": [
+              { "cells": ["$-5$", "$-9$"] },
+              { "cells": ["$-2$", "$-7$"] },
+              { "cells": ["$-1$", "$c$"] },
+              { "cells": ["$a$", "$7$"] },
+              { "cells": ["$5$", "$b$"] }
+            ]
+          },
+          "answer": "$a = 2$ and $b = 9$",
+          "steps": [
+            "Because $g$ is odd, $g(-x) = -g(x)$.",
+            "From $g(-2) = -7$, odd symmetry gives $g(2) = -g(-2) = 7$. Since $g(a) = 7$ and $g$ is increasing, $a = 2$.",
+            "From $g(-5) = -9$, odd symmetry gives $b = g(5) = -g(-5) = 9$."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 2b",
+          "stem": "For the same odd function $g(x)$ in Question 2a (where $g(5) = 9$ and $g(-1) = c$), if the average rate of change of $g(x)$ over the interval $[-1, 5]$ is $2$, find the value of $c$.",
+          "answer": "$c = -3$",
+          "steps": [
+            "Set the average rate of change formula equal to $2$: $\\frac{g(5) - g(-1)}{5 - (-1)} = 2$.",
+            "Substitute $g(5) = 9$ and $g(-1) = c$: $\\frac{9 - c}{6} = 2$.",
+            "Multiply both sides by $6$: $9 - c = 12 \\implies c = -3$."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 3",
+          "stem": "Let $h(x)$ be an even function with selected values shown in the table below. Find the values of $a$, $b$, and $c$.",
+          "table": {
+            "rows": [
+              { "header": "$x$", "cells": ["$-4$", "$-2$", "$-1$", "$1$", "$b$", "$4$"] },
+              { "header": "$h(x)$", "cells": ["$a$", "$8$", "$a + b$", "$c$", "$8$", "$7$"] }
+            ]
+          },
+          "answer": "$a = 7,\\ b = 2,\\ c = 9$",
+          "steps": [
+            "Because $h$ is even, $h(-x) = h(x)$.",
+            "From $h(4) = 7$, even symmetry gives $a = h(-4) = h(4) = 7$.",
+            "From $h(-2) = 8$, even symmetry gives $h(2) = 8$. Matching $h(b) = 8$ gives $b = 2$ (assuming distinct table entries for $x = \\pm 2$).",
+            "Evaluate $h(-1) = a + b = 7 + 2 = 9$. By even symmetry, $c = h(1) = h(-1) = 9$."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 4a",
+          "stem": "The function $k$ is an even function with domain $-6 \\le x \\le 6$. The visible portion for $-3 \\le x \\le 0$ connects $(-3, 2) \\to (-2, -2) \\to (0, -1)$ with straight segments, and the visible portion for $3 \\le x \\le 6$ connects $(3, 2) \\to (4, 2) \\to (6, 4)$ with straight segments. Find $k(-5)$.",
+          "answer": "$3$",
+          "steps": [
+            "Because $k$ is even, $k(-5) = k(5)$.",
+            "At $x = 5$ (the midpoint of the segment from $(4, 2)$ to $(6, 4)$), $k(5) = 3$.",
+            "Therefore $k(-5) = 3$."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 4b",
+          "stem": "Using the same even function $k$ from Question 4a, find $k(-4)$.",
+          "answer": "$2$",
+          "steps": [
+            "By even symmetry, $k(-4) = k(4)$.",
+            "From the visible right-hand segment $(3, 2) \\to (4, 2)$, $k(4) = 2$, so $k(-4) = 2$."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 4c",
+          "stem": "Using the same even function $k$ from Question 4a, find $k(2)$.",
+          "answer": "$-2$",
+          "steps": [
+            "By even symmetry, $k(2) = k(-2)$.",
+            "From the visible left-hand corner $(-2, -2)$, $k(-2) = -2$, so $k(2) = -2$."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 4d",
+          "stem": "Using the same even function $k$ from Question 4a, find the average rate of change of $k$ over the interval $[-6, 6]$.",
+          "answer": "$0$",
+          "steps": [
+            "Because $k$ is even, $k(-6) = k(6) = 4$.",
+            "Compute the average rate of change: $\\frac{k(6) - k(-6)}{6 - (-6)} = \\frac{4 - 4}{12} = 0$."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 4e",
+          "stem": "Describe how to complete the missing portions of the graph of the even function $k$ on $-6 \\le x \\le -3$ and $0 \\le x \\le 3$, and list the reflected corner points.",
+          "answer": "Reflect the visible segments across the $y$-axis: connect $(-6, 4) \\to (-4, 2) \\to (-3, 2)$ on the left, and $(0, -1) \\to (2, -2) \\to (3, 2)$ on the right.",
+          "steps": [
+            "An even function is symmetric across the $y$-axis, so each point $(x, y)$ reflects to $(-x, y)$.",
+            "Reflect the right-hand portion $(3, 2) \\to (4, 2) \\to (6, 4)$ across the $y$-axis to $(-3, 2) \\to (-4, 2) \\to (-6, 4)$.",
+            "Reflect the left-hand portion $(-3, 2) \\to (-2, -2) \\to (0, -1)$ across the $y$-axis to $(3, 2) \\to (2, -2) \\to (0, -1)$."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 5a",
+          "stem": "The function $g$ is an odd function with domain $-6 \\le x \\le 6$. On the left, a segment runs from $(-6, 5)$ to $(-4, 1)$ and then to an open circle at $(-2, 2)$, with a filled dot at $(-4, 3)$. On the right, a segment runs from $(0, -1)$ to an open circle at $(2, -2)$, with a filled dot at $(2, -1)$. Find $g(5)$.",
+          "answer": "$-3$",
+          "steps": [
+            "On the line segment from $(-6, 5)$ to $(-4, 1)$, the midpoint at $x = -5$ gives $g(-5) = 3$.",
+            "Because $g$ is odd, $g(5) = -g(-5) = -3$."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 5b",
+          "stem": "Using the same odd function $g$ described in Question 5a, find $g(-1)$.",
+          "answer": "$\\frac{3}{2}$",
+          "steps": [
+            "Find $g(1)$ from the visible segment connecting $(0, -1)$ to $(2, -2)$. Its slope is $\\frac{-2 - (-1)}{2 - 0} = -\\frac{1}{2}$, so $g(1) = -1 - \\frac{1}{2} = -\\frac{3}{2}$.",
+            "Use odd symmetry: $g(-1) = -g(1) = \\frac{3}{2}$."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 5c",
+          "stem": "Using the same odd function $g$ described in Question 5a, find $g(-2)$.",
+          "answer": "$1$",
+          "steps": [
+            "At $x = -2$ there is an open circle at $(-2, 2)$, so look at $x = 2$ where there is a filled dot at $(2, -1)$ giving $g(2) = -1$.",
+            "By odd symmetry, $g(-2) = -g(2) = -(-1) = 1$."
+          ],
+          "tip": "Always read function values from filled dots, never from open circles."
+        },
+        {
+          "ref": "Worksheet E · Question 5d",
+          "stem": "Using the same odd function $g$ described in Question 5a, find $g(4)$.",
+          "answer": "$-3$",
+          "steps": [
+            "At $x = -4$, the filled dot is at $(-4, 3)$, so $g(-4) = 3$.",
+            "By odd symmetry, $g(4) = -g(-4) = -3$."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 6a",
+          "stem": "Given $f(x) = x^2 + 3x$, $h(x) = 3x - 5$, $k(x) = x^3 + x^2 + 7x$, and $p(x) = x^5 + 4x^3$, determine whether $y = f(x) - h(x)$ is even, odd, or neither.",
+          "answer": "Even",
+          "steps": [
+            "Substitute and simplify: $y(x) = (x^2 + 3x) - (3x - 5) = x^2 + 5$.",
+            "Test $y(-x)$: $y(-x) = (-x)^2 + 5 = x^2 + 5 = y(x)$.",
+            "Because $y(-x) = y(x)$ (all terms have even degree, including constant $5 = 5x^0$), the function is even."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 6b",
+          "stem": "Using the same functions ($f(x) = x^2 + 3x$, $k(x) = x^3 + x^2 + 7x$), determine whether $y = k(x) - f(x)$ is even, odd, or neither.",
+          "answer": "Odd",
+          "steps": [
+            "Substitute and simplify: $y(x) = (x^3 + x^2 + 7x) - (x^2 + 3x) = x^3 + 4x$.",
+            "Test $y(-x)$: $y(-x) = (-x)^3 + 4(-x) = -x^3 - 4x = -(x^3 + 4x) = -y(x)$.",
+            "Because $y(-x) = -y(x)$ (every term has an odd exponent), the function is odd."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 6c",
+          "stem": "Using $p(x) = x^5 + 4x^3$, determine whether $y = p(x) - 10x$ is even, odd, or neither.",
+          "answer": "Odd",
+          "steps": [
+            "Substitute: $y(x) = x^5 + 4x^3 - 10x$.",
+            "Test $y(-x)$: $y(-x) = (-x)^5 + 4(-x)^3 - 10(-x) = -x^5 - 4x^3 + 10x = -y(x)$.",
+            "Because $y(-x) = -y(x)$, the function is odd."
+          ]
+        },
+        {
+          "ref": "Worksheet E · Question 6d",
+          "stem": "Using $p(x) = x^5 + 4x^3$ and $f(x) = x^2 + 3x$, determine whether $y = p(x) + f(x)$ is even, odd, or neither.",
+          "answer": "Neither",
+          "steps": [
+            "Substitute: $y(x) = x^5 + 4x^3 + x^2 + 3x$.",
+            "Test $y(-x)$: $y(-x) = -x^5 - 4x^3 + x^2 - 3x$.",
+            "Compare with $y(x)$ and $-y(x)$: $y(-x) \\neq y(x)$ and $y(-x) \\neq -y(x)$ because the polynomial mixes odd-degree terms with the even-degree term $x^2$. Therefore it is neither even nor odd."
+          ]
+        }
+      ]
+    }
+  ]
+}

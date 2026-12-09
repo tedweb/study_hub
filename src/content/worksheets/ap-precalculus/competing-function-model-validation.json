@@ -1,0 +1,311 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Competing Function Model Validation",
+  "subtitle": "Choose between linear, quadratic, and exponential models, compute residuals, and evaluate model fit using residual plots.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Topic 2.6 · Nov 5",
+  "order": 16,
+  "footer": "11th Grade Precalculus · Competing Function Model Validation",
+  "keyConcepts": [
+    {
+      "term": "Choosing a Model from Rates of Change",
+      "definition": "A linear model fits nearly constant slopes $\\frac{\\Delta y}{\\Delta x}$; an exponential model fits nearly constant per-unit multiplicative factors $\\left(\\frac{y_2}{y_1}\\right)^{1/\\Delta x}$; a quadratic model captures a single turning point (vertex) and symmetry."
+    },
+    {
+      "term": "Residual ($r = y - \\widehat{y}$)",
+      "definition": "The vertical error between an observed data value $y$ and the model's predicted value $\\widehat{y}$: $\\text{Residual} = \\text{actual} - \\text{predicted}$."
+    },
+    {
+      "term": "Overestimate vs. Underestimate",
+      "definition": "If a residual is negative ($y < \\widehat{y}$), the model predicted too high (an overestimate). If a residual is positive ($y > \\widehat{y}$), the model predicted too low (an underestimate)."
+    },
+    {
+      "term": "Validating with a Residual Plot",
+      "definition": "A regression model is appropriate when its residual plot looks randomly scattered above and below $0$ with no clear curve or trend. A curved or systematic pattern in the residuals means the model missed part of the relationship."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Identifying Function Models from Data (Questions 1–4)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1",
+          "stem": "Selected values for a function $f$ are given in the table below. By examining the pattern of the data (or sketching a scatterplot), determine whether a linear, quadratic, or exponential model is most appropriate.",
+          "table": {
+            "headers": ["$x$", "$f(x)$"],
+            "rows": [
+              { "cells": ["0", "2"] },
+              { "cells": ["3", "4"] },
+              { "cells": ["5", "5.5"] },
+              { "cells": ["6", "5.75"] },
+              { "cells": ["9", "8.25"] }
+            ]
+          },
+          "answer": "A linear model is most appropriate.",
+          "steps": [
+            "Because the $x$-values are not equally spaced, compute the average rate of change (slope) between consecutive points rather than just subtracting outputs.",
+            "Slopes: $\\frac{4 - 2}{3 - 0} \\approx 0.667$, $\\frac{5.5 - 4}{5 - 3} = 0.75$, $\\frac{5.75 - 5.5}{6 - 5} = 0.25$, and $\\frac{8.25 - 5.75}{9 - 6} \\approx 0.833$.",
+            "On a scatterplot, the five points follow a steady, approximately straight increasing trend with no clear curvature or turning point.",
+            "Even though the slopes vary slightly because the data are noisy, a linear model best captures the overall pattern."
+          ],
+          "tip": "Always check whether the $x$-values are evenly spaced before comparing output differences—when intervals vary, divide each $\\Delta y$ by $\\Delta x$."
+        },
+        {
+          "ref": "Question 2",
+          "stem": "Selected values for a function $g$ are given in the table below. Determine whether a linear, quadratic, or exponential model is most appropriate.",
+          "table": {
+            "headers": ["$x$", "$g(x)$"],
+            "rows": [
+              { "cells": ["-2", "0.5"] },
+              { "cells": ["0", "1"] },
+              { "cells": ["2", "2"] },
+              { "cells": ["5", "5.6"] },
+              { "cells": ["7", "11.3"] }
+            ]
+          },
+          "answer": "An exponential model is most appropriate.",
+          "steps": [
+            "Look at the ratios over equal $2$-unit increases in $x$: from $-2$ to $0$, $\\frac{1}{0.5} = 2$; from $0$ to $2$, $\\frac{2}{1} = 2$; and from $5$ to $7$, $\\frac{11.3}{5.6} \\approx 2.018$.",
+            "Every time $x$ increases by $2$, the output approximately doubles, which corresponds to $g(x) \\approx 2^{x/2} = (\\sqrt{2})^x$.",
+            "Check the middle point: $(\\sqrt{2})^5 \\approx 5.657 \\approx 5.6$, matching the table closely.",
+            "Approximately constant multiplicative growth over equal input intervals indicates an exponential model."
+          ]
+        },
+        {
+          "ref": "Question 3",
+          "stem": "Selected values for a function $h$ are given in the table below. Determine whether a linear, quadratic, or exponential model is most appropriate.",
+          "table": {
+            "headers": ["$x$", "$h(x)$"],
+            "rows": [
+              { "cells": ["1", "9"] },
+              { "cells": ["3", "7.1"] },
+              { "cells": ["5", "1"] },
+              { "cells": ["7", "7.2"] },
+              { "cells": ["9", "9.1"] }
+            ]
+          },
+          "answer": "A quadratic model is most appropriate.",
+          "steps": [
+            "Follow the outputs as $x$ increases: they decrease from $9$ down to a minimum of $1$ at $x = 5$, and then increase back up to $9.1$.",
+            "Notice the near-symmetry around $x = 5$: $h(1) = 9 \\approx 9.1 = h(9)$ and $h(3) = 7.1 \\approx 7.2 = h(7)$.",
+            "Linear and standard exponential functions are strictly increasing or strictly decreasing (when non-constant) and cannot reverse direction at a turning point.",
+            "A quadratic function naturally has a minimum and symmetric branches, making it the best choice among the three."
+          ]
+        },
+        {
+          "ref": "Question 4",
+          "stem": "Selected values for a function $k$ are given in the table below. Determine whether a linear, quadratic, or exponential model is most appropriate.",
+          "table": {
+            "headers": ["$x$", "$k(x)$"],
+            "rows": [
+              { "cells": ["-1", "10"] },
+              { "cells": ["2", "8"] },
+              { "cells": ["4", "6.5"] },
+              { "cells": ["7", "5.1"] },
+              { "cells": ["10", "4.1"] }
+            ]
+          },
+          "answer": "An exponential model is most appropriate.",
+          "steps": [
+            "The outputs decrease, and the drop becomes gentler as $x$ increases—a classic shape of exponential decay.",
+            "Because the $x$-intervals have different widths ($3, 2, 3, 3$), compute the per-unit multiplicative factor $\\left(\\frac{y_2}{y_1}\\right)^{1/\\Delta x}$ for each interval:",
+            "$\\left(\\frac{8}{10}\\right)^{1/3} \\approx 0.928$, $\\left(\\frac{6.5}{8}\\right)^{1/2} \\approx 0.901$, $\\left(\\frac{5.1}{6.5}\\right)^{1/3} \\approx 0.922$, and $\\left(\\frac{4.1}{5.1}\\right)^{1/3} \\approx 0.930$.",
+            "These one-unit factors are all close to $0.92$ (about an $8\\%$ decrease per unit of $x$), confirming an exponential decay model."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Residual Plots & Linear Regression (Questions 5–9)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 5",
+          "stem": "A quadratic regression was used to model a data set. In its residual plot, the points start below $0$ on the left, rise above $0$ to a peak near the middle, and curve back down below $0$ on the right (forming a downward-opening parabola). Which of the following statements about the appropriateness of the model is correct?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A quadratic regression model is appropriate because the residuals do not show a linear pattern."
+            },
+            {
+              "label": "B",
+              "text": "A quadratic regression model is appropriate because the residuals show a quadratic pattern."
+            },
+            {
+              "label": "C",
+              "text": "A quadratic regression model is not appropriate because the residuals do not show a linear pattern."
+            },
+            {
+              "label": "D",
+              "text": "A quadratic regression model is not appropriate because the residuals show a quadratic pattern."
+            }
+          ],
+          "answer": "D — A quadratic regression model is not appropriate because the residuals show a quadratic pattern.",
+          "steps": [
+            "Recall that a good regression model leaves behind residuals ($r = y - \\widehat{y}$) that look randomly scattered around $0$ with no clear shape.",
+            "Here, the residuals follow a clear downward-opening curved (quadratic) pattern: negative at both ends and positive in the middle.",
+            "That systematic pattern means the quadratic regression is consistently overestimating at the ends and underestimating in the middle, so it is not appropriate."
+          ],
+          "tip": "A quadratic pattern in a residual plot never confirms a quadratic model—any clear pattern in residuals means the chosen model missed important structure in the data."
+        },
+        {
+          "ref": "Question 6(a)",
+          "stem": "Over the years 1950–2020, total world population $P$ (in billions) can be modeled by a linear function, as shown in the table where $x$ represents years since 1950. Use regression to find a linear model of the form $\\widehat{P}(x) = a + bx$.",
+          "table": {
+            "rows": [
+              {
+                "header": "Years Since 1950 ($x$)",
+                "cells": ["0", "10", "20", "30", "40", "50", "60", "70"]
+              },
+              {
+                "header": "Total World Population (in billions)",
+                "cells": ["2.5", "3.02", "3.7", "4.44", "5.32", "6.15", "6.99", "7.84"]
+              }
+            ]
+          },
+          "answer": "$\\widehat{P}(x) \\approx 2.2675 + 0.07793x$ (exact slope $\\approx 0.0779285714$)",
+          "steps": [
+            "Enter the eight $x$-values $(0, 10, 20, 30, 40, 50, 60, 70)$ and the eight population values $(2.5, 3.02, 3.7, 4.44, 5.32, 6.15, 6.99, 7.84)$ into a calculator and run linear regression (`LinReg(a+bx)`).",
+            "The regression gives $y$-intercept $a = 2.2675$ and slope $b \\approx 0.0779285714$.",
+            "Write the model as $\\widehat{P}(x) = 2.2675 + 0.0779285714x$, which predicts an increase of about $0.07793$ billion ($77.93$ million) people per year."
+          ]
+        },
+        {
+          "ref": "Question 6(b)",
+          "stem": "According to the linear regression model from Question 6(a), what was the predicted world population in 1979?",
+          "answer": "Approximately $4.527$ billion people",
+          "steps": [
+            "Convert 1979 into years since 1950: $x = 1979 - 1950 = 29$.",
+            "Substitute $x = 29$ into the unrounded linear model: $\\widehat{P}(29) = 2.2675 + 0.0779285714(29) \\approx 4.527428571$.",
+            "Round to three decimal places: approximately $4.527$ billion people."
+          ]
+        },
+        {
+          "ref": "Question 6(c)",
+          "stem": "What is the residual of the total world population for the year 1990 using the model from Question 6(a)? Did the model underestimate or overestimate the total world population for 1990?",
+          "answer": "$r \\approx -0.06464$ billion people; the model overestimated the population by about $64.64$ million people.",
+          "steps": [
+            "Convert 1990 to years since 1950: $x = 1990 - 1950 = 40$.",
+            "Find the model's predicted value at $x = 40$: $\\widehat{P}(40) = 2.2675 + 0.0779285714(40) \\approx 5.384642857$ billion.",
+            "From the table, the actual population in 1990 ($x = 40$) is $5.32$ billion.",
+            "Compute the residual: $r = P - \\widehat{P} = 5.32 - 5.384642857 \\approx -0.06464$ billion.",
+            "Because the residual is negative ($\\text{actual} < \\text{predicted}$), the model overestimated the 1990 world population by about $0.06464$ billion ($64.64$ million) people."
+          ]
+        },
+        {
+          "ref": "Question 7",
+          "stem": "A regression model was created for a data set. In the scatterplot of the original data ($x$ from $0$ to $12$, $y$ from $-2$ to $7$), the points stay low and nearly flat near $y = -1$ at first and then curve steeply upward to $y = 7$ at $x = 10$. In the corresponding residual plot, the points follow a clear wave pattern: starting negative on the left, rising above $0$, dipping back below $0$, and then rising sharply above $0$ on the right. Which of the following statements about the regression model is best?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A quadratic regression model was used and the model is appropriate."
+            },
+            {
+              "label": "B",
+              "text": "A quadratic regression model was used and the model is not appropriate."
+            },
+            {
+              "label": "C",
+              "text": "An exponential regression model was used and the model is appropriate."
+            },
+            {
+              "label": "D",
+              "text": "An exponential regression model was used and the model is not appropriate."
+            }
+          ],
+          "answer": "B — A quadratic regression model was used and the model is not appropriate.",
+          "steps": [
+            "First evaluate appropriateness from the residual plot: because the residuals show a clear wave-like curved pattern instead of random scatter around $0$, the model is not appropriate (ruling out A and C).",
+            "Next compare the shape of the original data: staying flat near a horizontal level before rising steeply is characteristic of exponential growth, which a quadratic parabola fails to match cleanly (leaving an S-shaped wave in the residuals).",
+            "Thus, a quadratic regression model was used and is not appropriate."
+          ]
+        },
+        {
+          "ref": "Question 8",
+          "stem": "A data set was used to create a quadratic regression model. In the residual plot for the model, the points alternate irregularly above and below the horizontal $0$ line across the domain—some positive and some negative—with roughly even spread and no obvious curve or upward/downward trend. Based on the residual plot, which conclusion is correct?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The residual plot has no apparent pattern, so the quadratic model was appropriate."
+            },
+            {
+              "label": "B",
+              "text": "The residual plot has no apparent pattern, so the quadratic model was not appropriate."
+            },
+            {
+              "label": "C",
+              "text": "The residual plot displays a pattern, so the quadratic model was appropriate."
+            },
+            {
+              "label": "D",
+              "text": "The residual plot displays a pattern, so the quadratic model was not appropriate."
+            }
+          ],
+          "answer": "A — The residual plot has no apparent pattern, so the quadratic model was appropriate.",
+          "steps": [
+            "Look for systematic structure in the residuals: here the points are scattered above and below $0$ without forming a curve, wave, or steady slope.",
+            "Random scatter around $0$ means the model neither systematically overestimates nor underestimates any region of the data.",
+            "Therefore, the residual plot supports the conclusion that the quadratic model was appropriate."
+          ],
+          "tip": "Residuals do not need to be zero for a model to be appropriate—small errors that look randomly scattered around $0$ are the goal."
+        },
+        {
+          "ref": "Question 9",
+          "stem": "A data set was used to create a linear, a quadratic, and an exponential regression model, producing three residual plots: (1) Linear residuals ($-15$ to $+15$) form a clear U-shape, starting positive, dropping negative in the middle, and rising positive again; (2) Quadratic residuals ($-6$ to $+6$) form a clear curved wave from negative to positive and back toward $0$; (3) Exponential residuals ($-0.3$ to $+0.3$) are tiny and scattered irregularly above and below $0$ with no clear pattern. Which of the following could be an appropriate model for the data?",
+          "options": [
+            {
+              "label": "A",
+              "text": "$y = 3 + 2x$"
+            },
+            {
+              "label": "B",
+              "text": "$y = x^2 + 2x + 3$"
+            },
+            {
+              "label": "C",
+              "text": "$y = 3(2)^x$"
+            },
+            {
+              "label": "D",
+              "text": "$y = 3 + 2\\log x$"
+            }
+          ],
+          "answer": "C — $y = 3(2)^x$",
+          "steps": [
+            "The linear residual plot forms a U-shape, so the linear model (option A) is not appropriate.",
+            "The quadratic residual plot also displays a clear curve, so the quadratic model (option B) is not appropriate.",
+            "The exponential residual plot shows small errors randomly scattered around $0$ with no pattern, supporting an exponential model.",
+            "Among the choices, $y = 3(2)^x$ (option C) is the exponential function (option D is logarithmic)."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Model Selection & Residual Expectations (Questions 10–11)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 10",
+          "stem": "An investor closely tracks a mutual fund account over twenty years and notices that each year the account grows by approximately $10.4\\%$. Should he use a linear, quadratic, or exponential function to model the account balance over time? Give a reason for your answer.",
+          "answer": "Use an exponential model, because a constant percentage increase each year means multiplying by a constant growth factor ($1.104$).",
+          "steps": [
+            "A growth rate of $10.4\\%$ per year means each year's balance is multiplied by $1 + 0.104 = 1.104$.",
+            "If $A_0$ is the initial balance and $t$ is time in years, the balance follows $A(t) = A_0(1.104)^t$.",
+            "Because the dollar gain grows larger as the balance grows while the percentage change stays constant, an exponential model is appropriate—not a linear or quadratic model."
+          ]
+        },
+        {
+          "ref": "Question 11",
+          "stem": "After creating the model from Question 10, the investor uses it to build a residual plot to check whether the model is appropriate. If the model was appropriate, what should he expect to see in the residual plot?",
+          "answer": "The residuals should be scattered randomly above and below $0$ with no apparent curve, trend, or repeating pattern.",
+          "steps": [
+            "Each residual is $r = \\text{observed balance} - \\text{predicted balance}$.",
+            "If the exponential model captures the true trend well, there will be no systematic overestimation or underestimation across different years.",
+            "Therefore, the points on the residual plot should appear on both sides of $0$ with no obvious curve or pattern."
+          ]
+        }
+      ]
+    }
+  ]
+}

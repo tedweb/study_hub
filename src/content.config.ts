@@ -44,8 +44,18 @@ const worksheets = defineCollection({
     title: z.string(),
     subtitle: z.string().optional(),
     pill: z.string().optional(),
+    badge: z.string().optional(),
+    order: z.number().optional(),
     relatedGuide: z.string().optional(),
     footer: z.string().optional(),
+    keyConcepts: z
+      .array(
+        z.object({
+          term: z.string(),
+          definition: z.string(),
+        })
+      )
+      .optional(),
     sections: z.array(
       z.object({
         heading: z.string(),
@@ -55,6 +65,17 @@ const worksheets = defineCollection({
             ref: z.string(),
             original: z.boolean().optional(),
             stem: z.string(),
+            table: z
+              .object({
+                headers: z.array(z.string()).optional(),
+                rows: z.array(
+                  z.object({
+                    header: z.string().optional(),
+                    cells: z.array(z.string()),
+                  })
+                ),
+              })
+              .optional(),
             options: z
               .array(
                 z.object({
@@ -65,6 +86,7 @@ const worksheets = defineCollection({
               .optional(),
             steps: z.array(z.string()),
             answer: z.string(),
+            tip: z.string().optional(),
           })
         ),
       })

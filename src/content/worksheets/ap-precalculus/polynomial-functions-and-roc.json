@@ -1,0 +1,288 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Polynomial Functions and Rates of Change",
+  "subtitle": "Identify polynomial functions and their degrees, find local and global extrema from graphs or end behavior, locate inflection points, and sketch polynomials.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Topic 1.4 · Aug 17",
+  "order": 3,
+  "footer": "11th Grade Precalculus · Polynomial Functions and Rates of Change",
+  "keyConcepts": [
+    {
+      "term": "Polynomial Function & Degree",
+      "definition": "A polynomial can only contain terms of the form $ax^n$, where $a$ is any constant (including fractions, decimals, $\\pi$, or $e$) and $n$ is a nonnegative whole number ($0, 1, 2, \\dots$). The degree is the largest exponent on $x$ after simplifying."
+    },
+    {
+      "term": "Local (Relative) Extrema",
+      "definition": "A local minimum is a nearby valley where the graph switches from decreasing to increasing. A local maximum is a nearby peak where the graph switches from increasing to decreasing."
+    },
+    {
+      "term": "Global (Absolute) Extrema",
+      "definition": "The global minimum is the lowest output value on the entire graph, and the global maximum is the highest output value on the entire graph. If an end goes to $+\\infty$ or $-\\infty$, that global extremum does not exist."
+    },
+    {
+      "term": "End Behavior & Leading Term",
+      "definition": "Even-degree polynomials have both ends pointing the same way (both up if leading coefficient $> 0$, guaranteeing a global minimum; both down if $< 0$, guaranteeing a global maximum). Odd-degree polynomials have ends pointing in opposite directions, so they have neither global extreme."
+    },
+    {
+      "term": "Point of Inflection",
+      "definition": "A point where the graph changes concavity—switching between concave up ($\\cup$) and concave down ($\\cap$). An inflection point is not necessarily a maximum or minimum; a graph can keep increasing or decreasing right through it."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Questions 1–6: Polynomial or Not?",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1",
+          "stem": "Determine whether $f(x) = 5x^4 - 2x^3 + 7x + 1$ is a polynomial function. If so, state its degree.",
+          "answer": "Yes; degree $4$",
+          "steps": [
+            "Inspect the exponents on $x$: $4, 3, 1$, and $0$ (for the constant term $1 = 1x^0$).",
+            "Every exponent is a nonnegative whole number, so $f(x)$ is a polynomial.",
+            "The largest exponent is $4$, so the degree is $4$."
+          ]
+        },
+        {
+          "ref": "Question 2",
+          "stem": "Determine whether $g(x) = 3x^2 - 4^x + 8$ is a polynomial function. If so, state its degree.",
+          "answer": "No",
+          "steps": [
+            "Look closely at the middle term, $-4^x$.",
+            "Here the variable $x$ appears in the exponent rather than as the base of a power $ax^n$.",
+            "Because of the exponential term $4^x$, $g(x)$ is not a polynomial."
+          ]
+        },
+        {
+          "ref": "Question 3",
+          "stem": "Determine whether $h(x) = x^5 - 4x^{-2} + 5$ is a polynomial function. If so, state its degree.",
+          "answer": "No",
+          "steps": [
+            "Inspect the exponents on $x$: the second term has $-2$, which is a negative exponent.",
+            "Polynomials can only have nonnegative integer exponents ($0, 1, 2, \\dots$), so $h(x)$ is not a polynomial."
+          ]
+        },
+        {
+          "ref": "Question 4",
+          "stem": "Determine whether $k(x) = \\frac{1}{3}x^5 - 2x^3 + 4x$ is a polynomial function. If so, state its degree.",
+          "answer": "Yes; degree $5$",
+          "steps": [
+            "Check the coefficients and exponents: $\\frac{1}{3}$ is a valid constant coefficient (fractions are allowed).",
+            "The exponents on $x$ are $5, 3, 1$, which are all nonnegative integers.",
+            "The highest power of $x$ is $5$, so $k(x)$ is a polynomial of degree $5$."
+          ]
+        },
+        {
+          "ref": "Question 5",
+          "stem": "Determine whether $p(x) = \\pi x^2 - x^3 + ex$ is a polynomial function. If so, state its degree.",
+          "answer": "Yes; degree $3$",
+          "steps": [
+            "Recognize that $\\pi$ and $e$ are constants, not variables, so they are completely valid coefficients.",
+            "The exponents on $x$ are $2, 3, 1$, all of which are nonnegative whole numbers.",
+            "The largest exponent is $3$ (from $-x^3$), so $p(x)$ is a polynomial of degree $3$."
+          ],
+          "tip": "Numbers like $\\pi$, $e$, fractions, and decimals are all valid polynomial coefficients—only the exponents on the variable $x$ must be nonnegative whole numbers."
+        },
+        {
+          "ref": "Question 6",
+          "stem": "Determine whether $m(x) = (4 - 3x^2)(x^2 + x - 5)$ is a polynomial function. If so, state its degree.",
+          "answer": "Yes; degree $4$",
+          "steps": [
+            "Both factors $(4 - 3x^2)$ and $(x^2 + x - 5)$ are polynomials, so their product is also a polynomial.",
+            "To find the degree without expanding every term, multiply the highest-degree terms from each factor: $(-3x^2)(x^2) = -3x^4$.",
+            "The highest power of $x$ is $4$, so $m(x)$ is a polynomial of degree $4$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Questions 7–10: Local and Relative Extrema",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 7",
+          "stem": "Moving from left to right, a continuous polynomial graph decreases until $x = 1$, increases on $(1, 3)$, decreases on $(3, 6)$, and increases for $x > 6$. Identify the $x$-values where all local minima and local maxima occur.",
+          "answer": "Local minima: $x = 1, 6$; Local maximum: $x = 3$",
+          "steps": [
+            "A local minimum occurs where the graph changes from decreasing to increasing (forming a valley). That happens at $x = 1$ and $x = 6$.",
+            "A local maximum occurs where the graph changes from increasing to decreasing (forming a peak). That happens at $x = 3$."
+          ]
+        },
+        {
+          "ref": "Question 8",
+          "stem": "Moving from left to right, a continuous polynomial graph increases steadily, flattens briefly around $x = 4$ without turning downward, continues increasing until $x = 7$, and then decreases for $x > 7$. Identify the $x$-values where any local minima and local maxima occur.",
+          "answer": "Local minimum: none; Local maximum: $x = 7$",
+          "steps": [
+            "At $x = 4$, the graph flattens out briefly but continues increasing both before and after $x = 4$. Because it does not change direction, $x = 4$ is not an extremum.",
+            "At $x = 7$, the graph switches from increasing to decreasing, giving a local maximum at $x = 7$.",
+            "There are no valleys where the graph switches from decreasing to increasing, so there is no local minimum."
+          ]
+        },
+        {
+          "ref": "Question 9",
+          "stem": "A continuous polynomial graph decreases for $x < -1$, increases on $(-1, 2)$, decreases on $(2, 4)$, increases on $(4, 8)$, and decreases for $x > 8$. Identify the $x$-values where all relative minima and relative maxima occur.",
+          "answer": "Relative minima: $x = -1, 4$; Relative maxima: $x = 2, 8$",
+          "steps": [
+            "The graph switches from decreasing to increasing (valleys) at $x = -1$ and $x = 4$, so those are the relative minima.",
+            "The graph switches from increasing to decreasing (peaks) at $x = 2$ and $x = 8$, so those are the relative maxima."
+          ],
+          "tip": "Pay attention to what a question asks for: here it asks for the $x$-values (locations) where the extrema occur, not the $y$-values."
+        },
+        {
+          "ref": "Question 10",
+          "stem": "A continuous polynomial graph increases for $x < -4$, decreases on $(-4, 2)$, increases on $(2, 5)$, and decreases for $x > 5$. Identify the $x$-values where all relative minima and relative maxima occur.",
+          "answer": "Relative minimum: $x = 2$; Relative maxima: $x = -4, 5$",
+          "steps": [
+            "At $x = -4$ and $x = 5$, the graph switches from increasing to decreasing, so both are relative maxima.",
+            "At $x = 2$, the graph switches from decreasing to increasing, giving a single relative minimum at $x = 2$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Questions 11–14: Absolute and Global Extrema",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 11",
+          "stem": "A smooth polynomial graph rises toward $+\\infty$ at both the left and right ends. It decreases for $x < 6$, reaches a single turning point at $(6, 2)$, and increases for $x > 6$. Find the absolute minimum and absolute maximum, or state \"none\" if one does not exist.",
+          "answer": "Absolute minimum: $2$ at $x = 6$; Absolute maximum: none",
+          "steps": [
+            "Because both ends of the graph continue upward toward $+\\infty$ without bound, there is no highest point, so there is no absolute maximum.",
+            "The lowest point on the entire graph is $(6, 2)$, meaning the absolute minimum value is $2$ (occurring at $x = 6$)."
+          ]
+        },
+        {
+          "ref": "Question 12",
+          "stem": "A smooth polynomial graph falls toward $-\\infty$ at both the left and right ends. It increases for $x < 7$, reaches a single turning point at $(7, 8)$, and decreases for $x > 7$. Find the absolute minimum and absolute maximum, or state \"none\" if one does not exist.",
+          "answer": "Absolute maximum: $8$ at $x = 7$; Absolute minimum: none",
+          "steps": [
+            "Because both ends continue downward toward $-\\infty$, the function has no lowest point, so there is no absolute minimum.",
+            "The highest point on the entire graph is $(7, 8)$, meaning the absolute maximum value is $8$ (occurring at $x = 7$)."
+          ]
+        },
+        {
+          "ref": "Question 13",
+          "stem": "A polynomial graph rises toward $+\\infty$ on one end and falls toward $-\\infty$ on the other end, with several peaks and valleys in the middle. Find the global minimum and global maximum, or state \"none\" if they do not exist.",
+          "answer": "Global minimum: none; Global maximum: none",
+          "steps": [
+            "Because one end rises forever toward $+\\infty$ and the other falls forever toward $-\\infty$, the function is unbounded both above and below.",
+            "The visible peaks and valleys are only local extrema, so there is neither a global maximum nor a global minimum."
+          ]
+        },
+        {
+          "ref": "Question 14",
+          "stem": "A polynomial graph falls toward $-\\infty$ at both ends. Moving left to right, it rises to a peak at $(-1, 2)$, dips into a valley in the middle, rises again to a peak of equal height at $(5, 2)$, and then falls toward $-\\infty$. Find the global maximum and global minimum, or state \"none\" if one does not exist.",
+          "answer": "Global maximum: $2$ at $x = -1$ and $x = 5$; Global minimum: none",
+          "steps": [
+            "Because both ends head downward toward $-\\infty$, there is no lowest point and therefore no global minimum.",
+            "The highest output anywhere on the graph is $y = 2$, which is reached at both $x = -1$ and $x = 5$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Questions 15–17: End Behavior and Global Extrema",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 15",
+          "stem": "For $f(x) = x^4 - 5x^3 + x + 6$, use the leading term and end behavior to determine whether the function has a global maximum, a global minimum, or neither.",
+          "answer": "Global minimum",
+          "steps": [
+            "Identify the leading term: $x^4$. It has an even degree ($4$) and a positive leading coefficient ($1$).",
+            "Therefore, both ends rise: as $x \\to -\\infty$, $f(x) \\to +\\infty$, and as $x \\to +\\infty$, $f(x) \\to +\\infty$.",
+            "Because both ends go up forever, there is no global maximum, and the continuous graph must reach a lowest point (a global minimum)."
+          ]
+        },
+        {
+          "ref": "Question 16",
+          "stem": "For $y = -2x^3 - x^2 + 8x$, use the leading term and end behavior to determine whether the function has a global maximum, a global minimum, or neither.",
+          "answer": "Neither",
+          "steps": [
+            "Identify the leading term: $-2x^3$. It has an odd degree ($3$) and a negative leading coefficient ($-2$).",
+            "Therefore, the ends move in opposite directions: as $x \\to -\\infty$, $y \\to +\\infty$, and as $x \\to +\\infty$, $y \\to -\\infty$.",
+            "Since one end rises without bound and the other falls without bound, the function has neither a global maximum nor a global minimum."
+          ]
+        },
+        {
+          "ref": "Question 17",
+          "stem": "A polynomial function $g(x)$ has leading term $-x^6$. Based on its end behavior, does $g(x)$ have a global maximum, a global minimum, or neither?",
+          "answer": "Global maximum",
+          "steps": [
+            "The leading term $-x^6$ has an even degree ($6$) and a negative leading coefficient ($-1$).",
+            "Therefore, both ends point downward: as $x \\to \\pm\\infty$, $g(x) \\to -\\infty$.",
+            "Because both ends fall forever, there is no global minimum, and the graph must attain a highest point (a global maximum)."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Questions 18–19: Points of Inflection",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 18",
+          "stem": "On a polynomial graph, the curve bends upward like $\\cup$ (concave up) for $x < -2$, bends downward like $\\cap$ (concave down) on $(-2, 1)$, and bends upward like $\\cup$ again for $x > 1$. At what approximate $x$-values do the points of inflection occur?",
+          "answer": "$x \\approx -2$ and $x \\approx 1$",
+          "steps": [
+            "A point of inflection occurs wherever the graph changes concavity (from concave up to concave down, or vice versa).",
+            "Here the concavity switches from $\\cup$ to $\\cap$ near $x = -2$, and from $\\cap$ back to $\\cup$ near $x = 1$."
+          ]
+        },
+        {
+          "ref": "Question 19",
+          "stem": "On a polynomial graph, the curve bends downward like $\\cap$ for $x < -2$, bends upward like $\\cup$ on $(-2, 2)$, and bends downward like $\\cap$ for $x > 2$. At what approximate $x$-values do the points of inflection occur?",
+          "answer": "$x \\approx -2$ and $x \\approx 2$",
+          "steps": [
+            "Look for where the graph changes the direction it bends ($\\cup \\leftrightarrow \\cap$), which typically happens between consecutive turning points.",
+            "The concavity changes from $\\cap$ to $\\cup$ near $x = -2$ and from $\\cup$ back to $\\cap$ near $x = 2$."
+          ],
+          "tip": "An inflection point is where the graph changes how it bends ($\\cup \\leftrightarrow \\cap$)—do not confuse it with maxima or minima."
+        }
+      ]
+    },
+    {
+      "heading": "Questions 20–23: Sketching Polynomial Functions",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 20",
+          "stem": "Give an example polynomial equation and describe the sketch characteristics for a function with two inflection points, one absolute maximum, and no absolute minimum.",
+          "answer": "Example: $f(x) = -x^4 + x^3$ (both ends point downward, one highest peak, two concavity changes)",
+          "steps": [
+            "To have one absolute maximum and no absolute minimum, both ends must fall toward $-\\infty$, which requires an even degree and a negative leading coefficient.",
+            "A degree-$4$ polynomial such as $f(x) = -x^4 + x^3$ fits: both ends fall toward $-\\infty$, it reaches one absolute maximum peak, and its concavity changes twice (at $x = 0$ and $x = \\frac{1}{2}$)."
+          ]
+        },
+        {
+          "ref": "Question 21",
+          "stem": "Give an example polynomial equation and describe the sketch characteristics for a function with one local maximum, two global minima, and two inflection points.",
+          "answer": "Example: $g(x) = (x^2 - 1)^2$ (a W-shaped graph with both ends pointing upward, two equal-height valleys, and one peak between them)",
+          "steps": [
+            "Two global minima and upward ends point to an even-degree polynomial with a positive leading coefficient forming a W-shape.",
+            "Using $g(x) = (x^2 - 1)^2$: both ends rise toward $+\\infty$, there are two equal global minima at $(-1, 0)$ and $(1, 0)$, one local maximum peak at $(0, 1)$, and two inflection points between the valleys and the central peak."
+          ]
+        },
+        {
+          "ref": "Question 22",
+          "stem": "Give an example polynomial equation and describe the sketch characteristics for a function with one inflection point, no relative extrema, and no absolute extrema.",
+          "answer": "Example: $m(x) = x^3$ (an S-shaped cubic curve through the origin that is always increasing)",
+          "steps": [
+            "Having no absolute extrema suggests an odd-degree polynomial whose ends go in opposite directions.",
+            "The basic cubic $m(x) = x^3$ increases everywhere—so it has no peaks or valleys (no relative extrema) and no absolute extrema—while switching from concave down to concave up at its single inflection point $(0, 0)$."
+          ]
+        },
+        {
+          "ref": "Question 23",
+          "stem": "Give an example polynomial equation and describe the sketch characteristics for a function with one absolute extremum, no inflection points, and one local extremum.",
+          "answer": "Example: $k(x) = x^2$ (a parabola opening upward with its vertex at $(0, 0)$)",
+          "steps": [
+            "Having no inflection points means the graph never changes concavity—a quadratic parabola is concave up (or concave down) everywhere.",
+            "The parabola $k(x) = x^2$ is concave up everywhere, has one local minimum at $(0, 0)$ that is also its single absolute minimum, and has zero inflection points."
+          ]
+        }
+      ]
+    }
+  ]
+}

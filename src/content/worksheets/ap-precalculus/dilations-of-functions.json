@@ -1,0 +1,306 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Dilations of Functions",
+  "subtitle": "Apply vertical and horizontal stretches, compressions, reflections, and shifts across graphs, equations, tables, and domain/range intervals.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Topic 1.12B · Oct 1",
+  "order": 13,
+  "footer": "11th Grade Precalculus · Dilations of Functions",
+  "keyConcepts": [
+    {
+      "term": "Vertical dilation ($a \\cdot f(x)$)",
+      "definition": "Multiplies every output ($y$-value) by $a$. When $|a| > 1$, the graph stretches vertically; when $0 < |a| < 1$, it compresses vertically. Only the range changes."
+    },
+    {
+      "term": "Horizontal dilation ($f(bx)$)",
+      "definition": "Multiplies every input ($x$-value) by the reciprocal $\\frac{1}{b}$. When $|b| > 1$, the graph compresses horizontally; when $0 < |b| < 1$, it stretches horizontally. Only the domain changes."
+    },
+    {
+      "term": "Reflection over the $y$-axis ($f(-x)$)",
+      "definition": "Negates every input value so $(x, y)$ becomes $(-x, y)$, flipping the graph horizontally across the $y$-axis."
+    },
+    {
+      "term": "Factored horizontal form ($f(b(x - h))$)",
+      "definition": "When a horizontal dilation and a horizontal shift appear together inside $f$, factoring out $b$ makes the coordinate rule clear: scale $x$ by $\\frac{1}{b}$ first, then shift by $h$, so $(x, y) \\to \\left(\\frac{x}{b} + h, y\\right)$."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Graphical Transformations (Questions 1–6)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1",
+          "stem": "The graph of $f$ is a trapezoid formed by connecting the key points $(-4, 0)$, $(-2, 2)$, $(0, 2)$, and $(2, 0)$ with straight segments. Find the transformed key points of $g(x) = 3f(x) - 5$.",
+          "steps": [
+            "Multiplying $f(x)$ by $3$ stretches the graph vertically by a factor of $3$, and subtracting $5$ shifts it down $5$ units, giving $(x, y) \\to (x, 3y - 5)$.",
+            "Apply the rule to each key point: $(-4, 0) \\to (-4, -5)$, $(-2, 2) \\to (-2, 1)$, $(0, 2) \\to (0, 1)$, and $(2, 0) \\to (2, -5)$."
+          ],
+          "answer": "$(-4, -5)$, $(-2, 1)$, $(0, 1)$, $(2, -5)$"
+        },
+        {
+          "ref": "Question 2",
+          "stem": "Using the same graph of $f$ with key points $(-4, 0)$, $(-2, 2)$, $(0, 2)$, and $(2, 0)$, find the transformed key points and describe the graph of $g(x) = f\\left(\\frac{1}{2}x\\right)$.",
+          "steps": [
+            "A factor of $\\frac{1}{2}$ inside the function causes a horizontal stretch by its reciprocal, $2$: $(x, y) \\to (2x, y)$.",
+            "Multiply every $x$-coordinate by $2$ while keeping $y$ unchanged: $(-4, 0) \\to (-8, 0)$, $(-2, 2) \\to (-4, 2)$, $(0, 2) \\to (0, 2)$, and $(2, 0) \\to (4, 0)$.",
+            "The trapezoid becomes twice as wide while its height stays $2$."
+          ],
+          "answer": "$(-8, 0)$, $(-4, 2)$, $(0, 2)$, $(4, 0)$ (twice as wide, height stays $2$)"
+        },
+        {
+          "ref": "Question 3",
+          "stem": "The graph of $f$ consists of a lower semicircle from $(-5, 0)$ to $(-1, 0)$ with minimum at $(-3, -2)$, followed by a straight line segment from $(-1, 0)$ to $(2, 3)$. Find the transformed key points and describe the graph of $g(x) = -f(x - 2)$.",
+          "steps": [
+            "Inside the parentheses, $x - 2$ shifts the graph $2$ units right (add $2$ to $x$). Outside, the negative sign reflects the graph over the $x$-axis (negate $y$).",
+            "Apply $(x, y) \\to (x + 2, -y)$ to each key point: $(-5, 0) \\to (-3, 0)$, $(-3, -2) \\to (-1, 2)$, $(-1, 0) \\to (1, 0)$, and $(2, 3) \\to (4, -3)$.",
+            "The graph becomes an upper semicircle from $(-3, 0)$ to $(1, 0)$ peaking at $(-1, 2)$, followed by a line segment down to $(4, -3)$."
+          ],
+          "answer": "$(-3, 0)$, $(-1, 2)$, $(1, 0)$, $(4, -3)$ (upper semicircle peaking at $(-1, 2)$, then segment down to $(4, -3)$)"
+        },
+        {
+          "ref": "Question 4",
+          "stem": "Using the same graph of $f$ (a lower semicircle from $(-5, 0)$ to $(-1, 0)$ with minimum $(-3, -2)$, followed by a segment from $(-1, 0)$ to $(2, 3)$), find the transformed key points and describe the graph of $g(x) = \\frac{1}{2}f(x)$.",
+          "steps": [
+            "Multiplying $f(x)$ by $\\frac{1}{2}$ compresses the graph vertically by a factor of $\\frac{1}{2}$ while leaving $x$-coordinates unchanged: $(x, y) \\to \\left(x, \\frac{1}{2}y\\right)$.",
+            "Transform each key point: $(-5, 0) \\to (-5, 0)$, $(-3, -2) \\to (-3, -1)$, $(-1, 0) \\to (-1, 0)$, and $(2, 3) \\to \\left(2, \\frac{3}{2}\\right)$.",
+            "The semicircle flattens into a half-ellipse with minimum $(-3, -1)$, the $x$-intercepts remain unchanged, and the segment ends at $(2, 1.5)$."
+          ],
+          "answer": "$(-5, 0)$, $(-3, -1)$, $(-1, 0)$, $\\left(2, \\frac{3}{2}\\right)$ (flatter half-ellipse with minimum $(-3, -1)$, segment ending at $(2, 1.5)$)"
+        },
+        {
+          "ref": "Question 5",
+          "stem": "The graph of $f$ is a piecewise linear path connecting $(-2, -2)$, $(1, 3)$, $(2, 3)$, and $(5, 1)$. Find the transformed key points and describe the graph of $g(x) = f(-x) - 4$.",
+          "steps": [
+            "Negating $x$ inside $f(-x)$ reflects the graph over the $y$-axis (negate $x$), and subtracting $4$ outside shifts it $4$ units down (subtract $4$ from $y$).",
+            "Apply $(x, y) \\to (-x, y - 4)$ to each key point: $(-2, -2) \\to (2, -6)$, $(1, 3) \\to (-1, -1)$, $(2, 3) \\to (-2, -1)$, and $(5, 1) \\to (-5, -3)$.",
+            "Reading left to right, the graph rises from $(-5, -3)$ to a flat top at $y = -1$ from $x = -2$ to $x = -1$, then falls to $(2, -6)$."
+          ],
+          "answer": "$(2, -6)$, $(-1, -1)$, $(-2, -1)$, $(-5, -3)$ (rises from $(-5, -3)$ to flat top at $y = -1$, falls to $(2, -6)$)"
+        },
+        {
+          "ref": "Question 6",
+          "stem": "Using the same piecewise linear graph of $f$ connecting $(-2, -2)$, $(1, 3)$, $(2, 3)$, and $(5, 1)$, find the transformed key points and describe the graph of $g(x) = f(2(x + 1))$.",
+          "steps": [
+            "Because the inside is factored as $2(x + 1)$, apply the horizontal compression by $\\frac{1}{2}$ first ($x \\to \\frac{x}{2}$), then shift left $1$ ($- 1$), leaving $y$ unchanged.",
+            "Check the rule $(x, y) \\to \\left(\\frac{x}{2} - 1, y\\right)$: if $x_{\\text{new}} = \\frac{x}{2} - 1$, then $2(x_{\\text{new}} + 1) = x$.",
+            "Transform each key point: $(-2, -2) \\to (-2, -2)$, $(1, 3) \\to \\left(-\\frac{1}{2}, 3\\right)$, $(2, 3) \\to (0, 3)$, and $(5, 1) \\to \\left(\\frac{3}{2}, 1\\right)$.",
+            "The graph is half as wide while all heights stay the same."
+          ],
+          "answer": "$(-2, -2)$, $\\left(-\\frac{1}{2}, 3\\right)$, $(0, 3)$, $\\left(\\frac{3}{2}, 1\\right)$ (half as wide, same heights)",
+          "tip": "Horizontal transformations act opposite to how they appear: multiplying $x$ by $2$ makes the graph half as wide ($x \\to \\frac{x}{2}$), and $x + 1$ shifts $1$ unit left."
+        }
+      ]
+    },
+    {
+      "heading": "Algebraic Transformations (Questions 7–10)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 7",
+          "stem": "Given $f(x) = 4x + 3$ and $g(x) = 3f(x) + 5$, express $g(x)$ in terms of $x$.",
+          "steps": [
+            "Substitute $f(x) = 4x + 3$ into $g(x) = 3f(x) + 5$: $g(x) = 3(4x + 3) + 5$.",
+            "Distribute $3$ and combine constants: $g(x) = 12x + 9 + 5 = 12x + 14$."
+          ],
+          "answer": "$g(x) = 12x + 14$"
+        },
+        {
+          "ref": "Question 8",
+          "stem": "Given $f(x) = 2x + 6$ and $g(x) = f\\left(\\frac{1}{2}(x + 2)\\right) - 1$, express $g(x)$ in terms of $x$.",
+          "steps": [
+            "Replace $x$ in $f(x) = 2x + 6$ with $\\frac{1}{2}(x + 2)$, then subtract $1$: $g(x) = 2 \\cdot \\frac{1}{2}(x + 2) + 6 - 1$.",
+            "Simplify $2 \\cdot \\frac{1}{2} = 1$, leaving $(x + 2) + 5$.",
+            "Combine constants: $g(x) = x + 7$."
+          ],
+          "answer": "$g(x) = x + 7$"
+        },
+        {
+          "ref": "Question 9",
+          "stem": "Given $f(x) = 4x - 5$ and $g(x) = -2f(x + 1) + 5$, express $g(x)$ in terms of $x$.",
+          "steps": [
+            "First evaluate $f(x + 1)$ by replacing $x$ with $(x + 1)$: $f(x + 1) = 4(x + 1) - 5 = 4x + 4 - 5 = 4x - 1$.",
+            "Substitute into $g(x) = -2f(x + 1) + 5$: $g(x) = -2(4x - 1) + 5$.",
+            "Distribute $-2$ and combine constants: $g(x) = -8x + 2 + 5 = -8x + 7$."
+          ],
+          "answer": "$g(x) = -8x + 7$"
+        },
+        {
+          "ref": "Question 10",
+          "stem": "Given $f(x) = 2x^2 - 3x + 1$ and $g(x) = f(2x) + 3$, express $g(x)$ in terms of $x$.",
+          "steps": [
+            "Replace every $x$ in $f(x)$ with $(2x)$ and add $3$: $g(x) = 2(2x)^2 - 3(2x) + 1 + 3$.",
+            "Square $2x$ carefully ($(2x)^2 = 4x^2$): $g(x) = 2(4x^2) - 6x + 4$.",
+            "Multiply and simplify: $g(x) = 8x^2 - 6x + 4$."
+          ],
+          "answer": "$g(x) = 8x^2 - 6x + 4$",
+          "tip": "When substituting $2x$ into $x^2$, remember to square both the $2$ and the $x$: $(2x)^2 = 4x^2$, not $2x^2$."
+        }
+      ]
+    },
+    {
+      "heading": "Numeric Transformations from Tables (Questions 11–13)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 11",
+          "stem": "Use the given table of values for $f$. Let $g(x) = f(3x) + 1$. Find $g(2)$.",
+          "table": {
+            "headers": ["$x$", "$f(x)$"],
+            "rows": [
+              { "cells": ["$-9$", "$2$"] },
+              { "cells": ["$-3$", "$8$"] },
+              { "cells": ["$2$", "$15$"] },
+              { "cells": ["$6$", "$-2$"] },
+              { "cells": ["$8$", "$-13$"] }
+            ]
+          },
+          "steps": [
+            "Substitute $x = 2$ into $g(x) = f(3x) + 1$: $g(2) = f(3 \\cdot 2) + 1 = f(6) + 1$.",
+            "Read $f(6)$ from the table: when $x = 6$, $f(6) = -2$.",
+            "Add $1$: $g(2) = -2 + 1 = -1$."
+          ],
+          "answer": "$-1$"
+        },
+        {
+          "ref": "Question 12",
+          "stem": "Use the given table of values for $f$. Let $g(x) = 2f(x + 2) - 3$. Find $g(1)$.",
+          "table": {
+            "headers": ["$x$", "$f(x)$"],
+            "rows": [
+              { "cells": ["$0$", "$0$"] },
+              { "cells": ["$1$", "$2$"] },
+              { "cells": ["$2$", "$4$"] },
+              { "cells": ["$3$", "$8$"] },
+              { "cells": ["$4$", "$16$"] }
+            ]
+          },
+          "steps": [
+            "Substitute $x = 1$ into $g(x) = 2f(x + 2) - 3$: $g(1) = 2f(1 + 2) - 3 = 2f(3) - 3$.",
+            "Read $f(3)$ from the table: when $x = 3$, $f(3) = 8$.",
+            "Multiply by $2$ and subtract $3$: $g(1) = 2(8) - 3 = 16 - 3 = 13$."
+          ],
+          "answer": "$13$"
+        },
+        {
+          "ref": "Question 13",
+          "stem": "Use the given table of values for $f$. Let $g(x) = 4f(-x)$. Find $g(2)$.",
+          "table": {
+            "headers": ["$x$", "$f(x)$"],
+            "rows": [
+              { "cells": ["$-4$", "$-32$"] },
+              { "cells": ["$-2$", "$6$"] },
+              { "cells": ["$0$", "$-8$"] },
+              { "cells": ["$2$", "$21$"] },
+              { "cells": ["$4$", "$14$"] }
+            ]
+          },
+          "steps": [
+            "Substitute $x = 2$ into $g(x) = 4f(-x)$: $g(2) = 4f(-2)$.",
+            "Read $f(-2)$ from the table: when $x = -2$, $f(-2) = 6$.",
+            "Multiply by $4$: $g(2) = 4(6) = 24$."
+          ],
+          "answer": "$24$"
+        }
+      ]
+    },
+    {
+      "heading": "Domain and Range Transformations (Questions 14–16)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 14",
+          "stem": "Given that the graph of $f$ has a domain of $(-6, 8]$ and a range of $[-4, 8]$, let $g(x) = -3f(2x)$. Find the domain and range of $g(x)$.",
+          "steps": [
+            "For the domain, $2x$ must lie inside $f$'s domain $(-6, 8]$, so divide both endpoints by $2$: $(-6 \\div 2, 8 \\div 2] = (-3, 4]$.",
+            "For the range, multiplying $f$ by $-3$ scales all $y$-values by $-3$: $-3(-4) = 12$ and $-3(8) = -24$.",
+            "Write the range in order from least to greatest: $[-24, 12]$."
+          ],
+          "answer": "Domain: $(-3, 4]$, Range: $[-24, 12]$"
+        },
+        {
+          "ref": "Question 15",
+          "stem": "Given that the graph of $f$ has a domain of $(0, 5)$ and a range of $[-10, 4]$, let $g(x) = 2f(x - 3) + 4$. Find the domain and range of $g(x)$.",
+          "steps": [
+            "For the domain, $x - 3$ shifts the graph $3$ units right. Add $3$ to each endpoint of $(0, 5)$ to get $(3, 8)$.",
+            "For the range, first double the interval $[-10, 4]$ to get $[-20, 8]$.",
+            "Then shift up $4$ units by adding $4$ to both endpoints: $[-20 + 4, 8 + 4] = [-16, 12]$."
+          ],
+          "answer": "Domain: $(3, 8)$, Range: $[-16, 12]$"
+        },
+        {
+          "ref": "Question 16",
+          "stem": "Given that the graph of $f$ has a domain of $[-2, 4]$ and a range of $(-6, 8)$, let $g(x) = f\\left(\\frac{1}{2}x\\right) + 5$. Find the domain and range of $g(x)$.",
+          "steps": [
+            "For the domain, $\\frac{1}{2}x$ must lie in $[-2, 4]$, which stretches the graph horizontally by a factor of $2$. Multiply both endpoints by $2$ to get $[-4, 8]$.",
+            "For the range, $+ 5$ shifts the graph $5$ units up. Add $5$ to both endpoints of $(-6, 8)$ to get $(-1, 13)$."
+          ],
+          "answer": "Domain: $[-4, 8]$, Range: $(-1, 13)$"
+        }
+      ]
+    },
+    {
+      "heading": "Multi-Part Graph Analysis (Question 17)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 17a",
+          "stem": "The graph of $f$ consists of an upper semicircle from $(-5, 2)$ to $(-1, 2)$ peaking at $(-3, 4)$, a segment from $(-1, 2)$ to $(1, 1)$, and a segment from $(1, 1)$ to $(3, 2)$. Let $g(x) = 2f(x - 3) - 1$. Find the transformed key points and describe how to graph $g(x)$.",
+          "steps": [
+            "Inside, $x - 3$ shifts right $3$ (add $3$ to $x$). Outside, $2f$ stretches vertically by $2$ and $- 1$ shifts down $1$ (replace $y$ with $2y - 1$).",
+            "Apply $(x, y) \\to (x + 3, 2y - 1)$ to each key point: $(-5, 2) \\to (-2, 3)$, $(-3, 4) \\to (0, 7)$, $(-1, 2) \\to (2, 3)$, $(1, 1) \\to (4, 1)$, and $(3, 2) \\to (6, 3)$.",
+            "Graph an upper half-ellipse from $(-2, 3)$ to $(2, 3)$ peaking at $(0, 7)$, a segment down to $(4, 1)$, and a segment up to $(6, 3)$."
+          ],
+          "answer": "$(-2, 3)$, $(0, 7)$, $(2, 3)$, $(4, 1)$, $(6, 3)$ (upper half-ellipse peaking at $(0, 7)$, segment down to $(4, 1)$, segment up to $(6, 3)$)"
+        },
+        {
+          "ref": "Question 17b",
+          "stem": "Using the same function $f$ (defined from $x = -5$ to $x = 3$) and $g(x) = 2f(x - 3) - 1$, state the domain of $g(x)$.",
+          "steps": [
+            "The graph of $f$ starts at $x = -5$ and ends at $x = 3$, so its domain is $[-5, 3]$.",
+            "The transformation $x - 3$ shifts the graph $3$ units right, so add $3$ to both endpoints: $[-5 + 3, 3 + 3] = [-2, 6]$."
+          ],
+          "answer": "$[-2, 6]$"
+        },
+        {
+          "ref": "Question 17c",
+          "stem": "Using the same function $f$ (minimum $y = 1$ at $(1, 1)$ and maximum $y = 4$ at $(-3, 4)$) and $g(x) = 2f(x - 3) - 1$, state the range of $g(x)$.",
+          "steps": [
+            "The graph of $f$ spans vertically from $y = 1$ to $y = 4$, so its range is $[1, 4]$.",
+            "Apply the vertical rule $2y - 1$ to each endpoint: $2(1) - 1 = 1$ and $2(4) - 1 = 7$, giving $[1, 7]$."
+          ],
+          "answer": "$[1, 7]$"
+        },
+        {
+          "ref": "Question 17d",
+          "stem": "Using the same function $f$ (where $(-5, 2)$ is on the graph) and $g(x) = 2f(x - 3) - 1$, find $g(-2)$.",
+          "steps": [
+            "Substitute $x = -2$ into $g(x) = 2f(x - 3) - 1$: $g(-2) = 2f(-2 - 3) - 1 = 2f(-5) - 1$.",
+            "From the graph of $f$, $f(-5) = 2$.",
+            "Evaluate: $g(-2) = 2(2) - 1 = 3$."
+          ],
+          "answer": "$3$"
+        },
+        {
+          "ref": "Question 17e",
+          "stem": "Using the same function $f$ and $g(x) = 2f(x - 3) - 1$, find the zeros of $g(x)$.",
+          "steps": [
+            "Zeros occur where $g(x) = 0$, which is where the graph touches or crosses the $x$-axis.",
+            "From the range $[1, 7]$, the minimum value of $g(x)$ is $1 > 0$, so the graph stays strictly above the $x$-axis and never equals $0$."
+          ],
+          "answer": "No zeros"
+        },
+        {
+          "ref": "Question 17f",
+          "stem": "Using the same function $f$ (where $(-3, 4)$ is on the graph) and $g(x) = 2f(x - 3) - 1$, find the $y$-intercept of $g(x)$.",
+          "steps": [
+            "Find the $y$-intercept by evaluating $g(0)$: $g(0) = 2f(0 - 3) - 1 = 2f(-3) - 1$.",
+            "From the graph of $f$, $f(-3) = 4$.",
+            "Evaluate: $g(0) = 2(4) - 1 = 7$, so the $y$-intercept is $(0, 7)$."
+          ],
+          "answer": "$(0, 7)$"
+        }
+      ]
+    }
+  ]
+}

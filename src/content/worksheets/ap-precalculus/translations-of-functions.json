@@ -1,0 +1,245 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Translations of Functions",
+  "subtitle": "Shift graphs, rewrite equations, evaluate function tables, and update domain and range under translations and x-axis reflections.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Topic 1.12A · Oct 1",
+  "order": 12,
+  "footer": "11th Grade Precalculus · Translations of Functions",
+  "keyConcepts": [
+    {
+      "term": "Vertical translation ($f(x) + k$)",
+      "definition": "Shifts a graph up when $k > 0$ and down when $k < 0$. Every point $(x, y)$ moves to $(x, y + k)$, which changes the range but leaves the domain unchanged."
+    },
+    {
+      "term": "Horizontal translation ($f(x - h)$)",
+      "definition": "Shifts a graph right by $h$ when $h > 0$ (as in $f(x - 2)$) and left by $|h|$ when $h < 0$ (as in $f(x + 3)$). Every point $(x, y)$ moves to $(x + h, y)$, which changes the domain but leaves the range unchanged."
+    },
+    {
+      "term": "Reflection over the $x$-axis ($-f(x)$)",
+      "definition": "Negates every output value so $(x, y)$ becomes $(x, -y)$, flipping the graph upside down across the $x$-axis. When combined with a vertical shift like $-f(x) + k$, reflect first and then add $k$."
+    },
+    {
+      "term": "Interval notation for domain and range",
+      "definition": "Parentheses $($ and $)$ mark open endpoints that are excluded, while brackets $[$ and $]$ mark closed endpoints that are included. Negating an interval flips the signs and reverses the order so the smaller number stays on the left."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Graphical Transformations (Questions 1–6)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1",
+          "stem": "The graph of $f$ is a trapezoid formed by connecting the key points $(-4, 0)$, $(-2, 2)$, $(0, 2)$, and $(2, 0)$ with straight segments. Find the transformed key points of $g(x) = f(x - 2) + 4$.",
+          "steps": [
+            "Inside the parentheses, $x - 2$ shifts the graph $2$ units right (add $2$ to every $x$-coordinate).",
+            "Outside, $+ 4$ shifts the graph $4$ units up (add $4$ to every $y$-coordinate), giving the coordinate rule $(x, y) \\to (x + 2, y + 4)$.",
+            "Apply the rule to each key point: $(-4, 0) \\to (-2, 4)$, $(-2, 2) \\to (0, 6)$, $(0, 2) \\to (2, 6)$, and $(2, 0) \\to (4, 4)$."
+          ],
+          "answer": "$(-2, 4)$, $(0, 6)$, $(2, 6)$, $(4, 4)$"
+        },
+        {
+          "ref": "Question 2",
+          "stem": "Using the same graph of $f$ with key points $(-4, 0)$, $(-2, 2)$, $(0, 2)$, and $(2, 0)$, find the transformed key points and describe the graph of $g(x) = -f(x + 3)$.",
+          "steps": [
+            "Inside the parentheses, $x + 3$ shifts the graph $3$ units left (subtract $3$ from every $x$-coordinate).",
+            "The leading negative sign in $-f(x + 3)$ reflects the graph over the $x$-axis (multiply every $y$-coordinate by $-1$), giving $(x, y) \\to (x - 3, -y)$.",
+            "Transform each key point: $(-4, 0) \\to (-7, 0)$, $(-2, 2) \\to (-5, -2)$, $(0, 2) \\to (-3, -2)$, and $(2, 0) \\to (-1, 0)$.",
+            "The trapezoid flips upside down with a flat bottom at $y = -2$ from $x = -5$ to $x = -3$."
+          ],
+          "answer": "$(-7, 0)$, $(-5, -2)$, $(-3, -2)$, $(-1, 0)$ (inverted trapezoid with flat bottom at $y = -2$)"
+        },
+        {
+          "ref": "Question 3",
+          "stem": "The graph of $f$ consists of a lower semicircle from $(-5, 0)$ to $(-1, 0)$ with minimum at $(-3, -2)$, followed by a straight line segment from $(-1, 0)$ to $(2, 3)$. Find the transformed key points and describe the graph of $g(x) = -f(x) + 5$.",
+          "steps": [
+            "The negative sign in $-f(x)$ reflects the graph over the $x$-axis ($y \\to -y$), and $+ 5$ shifts the reflected graph $5$ units up, giving $(x, y) \\to (x, -y + 5)$.",
+            "Transform each key point: $(-5, 0) \\to (-5, 5)$, $(-3, -2) \\to (-3, 7)$, $(-1, 0) \\to (-1, 5)$, and $(2, 3) \\to (2, 2)$.",
+            "The graph becomes an upper semicircle from $(-5, 5)$ to $(-1, 5)$ peaking at $(-3, 7)$, followed by a line segment down to $(2, 2)$."
+          ],
+          "answer": "$(-5, 5)$, $(-3, 7)$, $(-1, 5)$, $(2, 2)$ (upper semicircle peaking at $(-3, 7)$, then segment down to $(2, 2)$)",
+          "tip": "Pay close attention to the sign outside $f(x)$: $+5$ shifts the reflected graph up $5$ units, whereas $-5$ shifts it down $5$ units. Reflect $y \\to -y$ first, then add $5$."
+        },
+        {
+          "ref": "Question 4",
+          "stem": "Using the same graph of $f$ (a lower semicircle from $(-5, 0)$ to $(-1, 0)$ with minimum $(-3, -2)$, followed by a segment from $(-1, 0)$ to $(2, 3)$), find the transformed key points of $g(x) = f(x - 5) - 3$.",
+          "steps": [
+            "Inside the parentheses, $x - 5$ shifts the graph $5$ units right (add $5$ to $x$). Outside, $- 3$ shifts it $3$ units down (subtract $3$ from $y$).",
+            "Apply $(x, y) \\to (x + 5, y - 3)$ to each key point: $(-5, 0) \\to (0, -3)$, $(-3, -2) \\to (2, -5)$, $(-1, 0) \\to (4, -3)$, and $(2, 3) \\to (7, 0)$."
+          ],
+          "answer": "$(0, -3)$, $(2, -5)$, $(4, -3)$, $(7, 0)$"
+        },
+        {
+          "ref": "Question 5",
+          "stem": "The graph of $f$ is a piecewise linear path connecting $(-2, -2)$, $(1, 3)$, $(2, 3)$, and $(5, 1)$. Find the transformed key points of $g(x) = f(x) - 4$.",
+          "steps": [
+            "Subtracting $4$ outside the function shifts every point $4$ units down while keeping all $x$-coordinates unchanged: $(x, y) \\to (x, y - 4)$.",
+            "Transform each key point: $(-2, -2) \\to (-2, -6)$, $(1, 3) \\to (1, -1)$, $(2, 3) \\to (2, -1)$, and $(5, 1) \\to (5, -3)$."
+          ],
+          "answer": "$(-2, -6)$, $(1, -1)$, $(2, -1)$, $(5, -3)$"
+        },
+        {
+          "ref": "Question 6",
+          "stem": "Using the same piecewise linear graph of $f$ connecting $(-2, -2)$, $(1, 3)$, $(2, 3)$, and $(5, 1)$, find the transformed key points and describe the graph of $g(x) = -f(x - 3) + 1$.",
+          "steps": [
+            "Identify each transformation: $x - 3$ shifts right $3$ (add $3$ to $x$), the leading negative reflects over the $x$-axis (negate $y$), and $+ 1$ shifts up $1$ (add $1$).",
+            "Combine these into the coordinate rule $(x, y) \\to (x + 3, -y + 1)$.",
+            "Transform each key point: $(-2, -2) \\to (1, 3)$, $(1, 3) \\to (4, -2)$, $(2, 3) \\to (5, -2)$, and $(5, 1) \\to (8, 0)$.",
+            "The graph starts high at $(1, 3)$, drops to a flat bottom at $y = -2$ from $x = 4$ to $x = 5$, and rises to $(8, 0)$."
+          ],
+          "answer": "$(1, 3)$, $(4, -2)$, $(5, -2)$, $(8, 0)$ (starts high at $(1, 3)$, flat bottom at $y = -2$, rises to $(8, 0)$)",
+          "tip": "Do not miss a leading negative sign in front of $f$. Always negate the $y$-values before adding $+1$ so the original peak flips into a flat bottom."
+        }
+      ]
+    },
+    {
+      "heading": "Algebraic Transformations (Questions 7–10)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 7",
+          "stem": "Given $f(x) = 4x + 3$ and $g(x) = f(x) + 5$, express $g(x)$ in terms of $x$.",
+          "steps": [
+            "Substitute $f(x) = 4x + 3$ into $g(x) = f(x) + 5$: $g(x) = (4x + 3) + 5$.",
+            "Combine the constant terms: $g(x) = 4x + 8$."
+          ],
+          "answer": "$g(x) = 4x + 8$"
+        },
+        {
+          "ref": "Question 8",
+          "stem": "Given $f(x) = 2x - 5$ and $g(x) = f(x + 3) + 4$, express $g(x)$ in terms of $x$.",
+          "steps": [
+            "Replace $x$ in $f(x) = 2x - 5$ with $(x + 3)$, then add $4$: $g(x) = 2(x + 3) - 5 + 4$.",
+            "Distribute $2$: $g(x) = 2x + 6 - 5 + 4$.",
+            "Combine like terms: $g(x) = 2x + 5$."
+          ],
+          "answer": "$g(x) = 2x + 5$"
+        },
+        {
+          "ref": "Question 9",
+          "stem": "Given $f(x) = x^3 + 2x^2$ and $g(x) = -f(x) + 5$, express $g(x)$ in terms of $x$.",
+          "steps": [
+            "Negate the entire function $f(x)$ using parentheses, then add $5$: $g(x) = -(x^3 + 2x^2) + 5$.",
+            "Distribute the negative sign to both terms inside the parentheses: $g(x) = -x^3 - 2x^2 + 5$."
+          ],
+          "answer": "$g(x) = -x^3 - 2x^2 + 5$"
+        },
+        {
+          "ref": "Question 10",
+          "stem": "Given $f(x) = 2x^2 - 3x + 1$ and $g(x) = f(x - 2) + 5$, express $g(x)$ in terms of $x$.",
+          "steps": [
+            "Replace every $x$ in $f(x)$ with $(x - 2)$ and add $5$: $g(x) = 2(x - 2)^2 - 3(x - 2) + 1 + 5$.",
+            "Expand $(x - 2)^2 = x^2 - 4x + 4$ and distribute $-3$: $g(x) = 2(x^2 - 4x + 4) - 3x + 6 + 6$.",
+            "Distribute $2$: $g(x) = 2x^2 - 8x + 8 - 3x + 12$.",
+            "Combine like terms: $g(x) = 2x^2 - 11x + 20$."
+          ],
+          "answer": "$g(x) = 2x^2 - 11x + 20$",
+          "tip": "Remember that $(x - 2)^2 = (x - 2)(x - 2) = x^2 - 4x + 4$, not $x^2 + 4$. Using the box method or FOIL helps keep track of the $-4x$ middle term."
+        }
+      ]
+    },
+    {
+      "heading": "Numeric Transformations from Tables (Questions 11–13)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 11",
+          "stem": "Use the given table of values for $f$. Let $g(x) = f(x) + 2$. Find $g(5)$.",
+          "table": {
+            "headers": ["$x$", "$f(x)$"],
+            "rows": [
+              { "cells": ["$-6$", "$2$"] },
+              { "cells": ["$-3$", "$8$"] },
+              { "cells": ["$2$", "$15$"] },
+              { "cells": ["$5$", "$-2$"] },
+              { "cells": ["$8$", "$-13$"] }
+            ]
+          },
+          "steps": [
+            "Substitute $x = 5$ into $g(x) = f(x) + 2$ to get $g(5) = f(5) + 2$.",
+            "Read $f(5)$ from the table: when $x = 5$, $f(5) = -2$.",
+            "Add $2$: $g(5) = -2 + 2 = 0$."
+          ],
+          "answer": "$0$"
+        },
+        {
+          "ref": "Question 12",
+          "stem": "Use the given table of values for $f$. Let $g(x) = f(x + 2) - 3$. Find $g(1)$.",
+          "table": {
+            "headers": ["$x$", "$f(x)$"],
+            "rows": [
+              { "cells": ["$0$", "$0$"] },
+              { "cells": ["$1$", "$2$"] },
+              { "cells": ["$2$", "$4$"] },
+              { "cells": ["$3$", "$8$"] },
+              { "cells": ["$4$", "$16$"] }
+            ]
+          },
+          "steps": [
+            "Substitute $x = 1$ into $g(x) = f(x + 2) - 3$: $g(1) = f(1 + 2) - 3 = f(3) - 3$.",
+            "Read $f(3)$ from the table: when $x = 3$, $f(3) = 8$.",
+            "Subtract $3$: $g(1) = 8 - 3 = 5$."
+          ],
+          "answer": "$5$"
+        },
+        {
+          "ref": "Question 13",
+          "stem": "Use the given table of values for $f$. Let $g(x) = -f(x - 2)$. Find $g(4)$.",
+          "table": {
+            "headers": ["$x$", "$f(x)$"],
+            "rows": [
+              { "cells": ["$-4$", "$-32$"] },
+              { "cells": ["$-2$", "$6$"] },
+              { "cells": ["$0$", "$-8$"] },
+              { "cells": ["$2$", "$21$"] },
+              { "cells": ["$4$", "$14$"] }
+            ]
+          },
+          "steps": [
+            "Substitute $x = 4$ into $g(x) = -f(x - 2)$: $g(4) = -f(4 - 2) = -f(2)$.",
+            "Read $f(2)$ from the table: when $x = 2$, $f(2) = 21$.",
+            "Apply the negative sign: $g(4) = -21$."
+          ],
+          "answer": "$-21$"
+        }
+      ]
+    },
+    {
+      "heading": "Domain and Range Transformations (Questions 14–16)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 14",
+          "stem": "Given that the graph of $f$ has a domain of $(-5, 3]$ and a range of $[-4, 8]$, let $g(x) = f(x + 5)$. Find the domain and range of $g(x)$.",
+          "steps": [
+            "The transformation $f(x + 5)$ is a horizontal shift $5$ units left, which changes only the domain.",
+            "Subtract $5$ from both endpoints of $(-5, 3]$ while keeping the same open and closed symbols: $(-5 - 5, 3 - 5] = (-10, -2]$.",
+            "Because there are no vertical transformations, the range remains $[-4, 8]$."
+          ],
+          "answer": "Domain: $(-10, -2]$, Range: $[-4, 8]$"
+        },
+        {
+          "ref": "Question 15",
+          "stem": "Given that the graph of $f$ has a domain of $(0, 5)$ and a range of $[-10, 4]$, let $g(x) = f(x - 2) + 4$. Find the domain and range of $g(x)$.",
+          "steps": [
+            "Inside the parentheses, $x - 2$ shifts the graph $2$ units right, so add $2$ to each endpoint of the domain $(0, 5)$ to get $(2, 7)$.",
+            "Outside, $+ 4$ shifts the graph $4$ units up, so add $4$ to each endpoint of the range $[-10, 4]$ to get $[-6, 8]$."
+          ],
+          "answer": "Domain: $(2, 7)$, Range: $[-6, 8]$"
+        },
+        {
+          "ref": "Question 16",
+          "stem": "Given that the graph of $f$ has a domain of $[-2, 4]$ and a range of $(-1, 8)$, let $g(x) = -f(x + 3) + 5$. Find the domain and range of $g(x)$.",
+          "steps": [
+            "For the domain, $x + 3$ shifts the graph $3$ units left. Subtract $3$ from each endpoint of $[-2, 4]$ to get $[-5, 1]$.",
+            "For the range, first apply the reflection $-f$: negating $(-1, 8)$ flips the signs to $1$ and $-8$, which reverses into $(-8, 1)$ in order from least to greatest.",
+            "Then apply $+ 5$ by adding $5$ to both endpoints of $(-8, 1)$: $(-8 + 5, 1 + 5) = (-3, 6)$."
+          ],
+          "answer": "Domain: $[-5, 1]$, Range: $(-3, 6)$",
+          "tip": "Whenever you negate a range interval, remember to flip the order so the smaller value is on the left before adding any vertical shift."
+        }
+      ]
+    }
+  ]
+}

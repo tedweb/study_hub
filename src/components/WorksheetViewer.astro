@@ -6,13 +6,25 @@ interface ProblemOption {
   text: string;
 }
 
+interface TableRow {
+  header?: string;
+  cells: string[];
+}
+
+interface ProblemTable {
+  headers?: string[];
+  rows: TableRow[];
+}
+
 interface Problem {
   ref: string;
   original?: boolean;
   stem: string;
+  table?: ProblemTable;
   options?: ProblemOption[];
   steps: string[];
   answer: string;
+  tip?: string;
 }
 
 interface WorksheetSection {
@@ -43,6 +55,31 @@ const { sections } = Astro.props;
         <div class={isOrig ? 'q orig' : 'q'}>
           <div class="qref">{p.ref}</div>
           <div class="stem" set:html={renderMath(p.stem)} />
+          {p.table && (
+            <div class="ws-table-wrap">
+              <table class="ws-table">
+                {p.table.headers && p.table.headers.length > 0 && (
+                  <thead>
+                    <tr>
+                      {p.table.headers.map((h) => (
+                        <th set:html={renderMath(h)} />
+                      ))}
+                    </tr>
+                  </thead>
+                )}
+                <tbody>
+                  {p.table.rows.map((row) => (
+                    <tr>
+                      {row.header !== undefined && <th scope="row" set:html={renderMath(row.header)} />}
+                      {row.cells.map((cell) => (
+                        <td set:html={renderMath(cell)} />
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
           {p.options && p.options.length > 0 && (
             <ul class="opts">
               {p.options.map((opt) => (
@@ -54,14 +91,19 @@ const { sections } = Astro.props;
             </ul>
           )}
           <details class="ws-sol">
-            <summary>Show solution</summary>
+            <summary>Show answer &amp; explanation</summary>
             <div class="soln">
-              {p.steps.map((step) => (
-                <div class="step" set:html={renderMath(step)} />
-              ))}
               <div class="ans">
                 Answer: <span set:html={renderMath(p.answer)} />
               </div>
+              {p.steps.map((step) => (
+                <div class="step" set:html={renderMath(step)} />
+              ))}
+              {p.tip && (
+                <div class="ws-tip">
+                  <strong>Study tip:</strong> <span set:html={renderMath(p.tip)} />
+                </div>
+              )}
             </div>
           </details>
         </div>

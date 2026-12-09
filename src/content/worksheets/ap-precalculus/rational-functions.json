@@ -1,0 +1,318 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Rational Functions & End Behavior",
+  "subtitle": "Determine end behavior, one-sided limits, holes, vertical asymptotes, and solutions to rational inequalities.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Topic 1.7 · Sep 18",
+  "order": 10,
+  "footer": "11th Grade Precalculus · Rational Functions & End Behavior",
+  "keyConcepts": [
+    {
+      "term": "End Behavior & Limit Notation",
+      "definition": "Describes what happens to the output $f(x)$ as $x$ decreases without bound ($x \\to -\\infty$) or increases without bound ($x \\to \\infty$)."
+    },
+    {
+      "term": "Leading-Term Test for Rational Functions",
+      "definition": "Compare the highest-power terms of the numerator and denominator: if the denominator's degree is larger, the limits are $0$; if degrees are equal, the limits equal the ratio of leading coefficients; if the numerator's degree is larger, divide the leading terms to see whether the outputs approach $\\infty$ or $-\\infty$."
+    },
+    {
+      "term": "One-Sided Limits ($x \\to c^-$ and $x \\to c^+$)",
+      "definition": "The value $f(x)$ approaches as $x$ gets close to $c$ from the left ($x < c$, written $c^-$) or from the right ($x > c$, written $c^+$)."
+    },
+    {
+      "term": "Holes vs. Vertical Asymptotes",
+      "definition": "A factor $(x - c)$ that cancels completely from the denominator creates a hole (removable discontinuity) at $x = c$. A factor $(x - c)$ that remains in the denominator after simplifying creates a vertical asymptote at $x = c$."
+    },
+    {
+      "term": "Rational Inequalities & Sign Charts",
+      "definition": "Locate critical values where the numerator is $0$ (zeros) or the denominator is $0$ (undefined), then test the sign on each interval. Include zeros only for $\\le$ or $\\ge$, and always exclude values that make the denominator $0$."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "End Behavior from Graphs & Equations",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1",
+          "stem": "In the given graph of $f(x)$, both the far-left and far-right ends of the curve level off toward the horizontal asymptote $y = 1$. Express the left-hand and right-hand end behavior of $f(x)$ using limit notation.",
+          "answer": "$\\lim_{x \\to -\\infty} f(x) = 1$ and $\\lim_{x \\to \\infty} f(x) = 1$",
+          "steps": [
+            "Left-hand end behavior describes what happens as $x \\to -\\infty$. Since the left branch approaches $y = 1$, we write $\\lim_{x \\to -\\infty} f(x) = 1$.",
+            "Right-hand end behavior describes what happens as $x \\to \\infty$. Since the right branch also approaches $y = 1$, we write $\\lim_{x \\to \\infty} f(x) = 1$."
+          ]
+        },
+        {
+          "ref": "Question 2",
+          "stem": "In the given graph of $g(x)$, both the far-left and far-right ends of the curve level off toward the horizontal asymptote $y = 2$. Express the left-hand and right-hand end behavior of $g(x)$ using limit notation.",
+          "answer": "$\\lim_{x \\to -\\infty} g(x) = 2$ and $\\lim_{x \\to \\infty} g(x) = 2$",
+          "steps": [
+            "As $x$ decreases without bound ($x \\to -\\infty$), the outputs approach the horizontal asymptote $y = 2$, so $\\lim_{x \\to -\\infty} g(x) = 2$.",
+            "As $x$ increases without bound ($x \\to \\infty$), the outputs also approach $y = 2$, so $\\lim_{x \\to \\infty} g(x) = 2$."
+          ]
+        },
+        {
+          "ref": "Question 3",
+          "stem": "Determine the left-hand and right-hand end behavior of $h(x) = \\frac{2x^2 - 2x + 1}{3x^2 + 5x + 7}$ using limit notation.",
+          "answer": "$\\lim_{x \\to -\\infty} h(x) = \\frac{2}{3}$ and $\\lim_{x \\to \\infty} h(x) = \\frac{2}{3}$",
+          "steps": [
+            "Identify the leading terms: $2x^2$ in the numerator and $3x^2$ in the denominator.",
+            "Because the numerator and denominator have the same degree ($2$), the function approaches the ratio of their leading coefficients: $\\frac{2}{3}$.",
+            "Therefore, $\\lim_{x \\to -\\infty} h(x) = \\frac{2}{3}$ and $\\lim_{x \\to \\infty} h(x) = \\frac{2}{3}$."
+          ]
+        },
+        {
+          "ref": "Question 4",
+          "stem": "Determine the left-hand and right-hand end behavior of $k(x) = \\frac{2x(x - 3)}{(x + 2)^2(x - 1)}$ using limit notation.",
+          "answer": "$\\lim_{x \\to -\\infty} k(x) = 0$ and $\\lim_{x \\to \\infty} k(x) = 0$",
+          "steps": [
+            "Find the degree of the numerator: $2x(x - 3)$ expands to a leading term of $2x^2$ (degree $2$).",
+            "Find the degree of the denominator: $(x + 2)^2(x - 1)$ expands to a leading term of $x^3$ (degree $3$).",
+            "Because the denominator has the greater degree, $k(x)$ approaches $0$ in both directions: $\\lim_{x \\to -\\infty} k(x) = 0$ and $\\lim_{x \\to \\infty} k(x) = 0$."
+          ]
+        },
+        {
+          "ref": "Question 5",
+          "stem": "Determine the left-hand and right-hand end behavior of $r(x) = \\frac{-2x^4 + 3x^2 + x - 1}{5x^2 + 2x + 3}$ using limit notation.",
+          "answer": "$\\lim_{x \\to -\\infty} r(x) = -\\infty$ and $\\lim_{x \\to \\infty} r(x) = -\\infty$",
+          "steps": [
+            "Form the ratio of the leading terms: $\\frac{-2x^4}{5x^2} = -\\frac{2}{5}x^2$.",
+            "Because $x^2$ is positive and grows without bound as $x \\to -\\infty$ and as $x \\to \\infty$, multiplying by $-\\frac{2}{5}$ sends the outputs toward $-\\infty$ on both sides.",
+            "Thus, $\\lim_{x \\to -\\infty} r(x) = -\\infty$ and $\\lim_{x \\to \\infty} r(x) = -\\infty$."
+          ]
+        },
+        {
+          "ref": "Question 6",
+          "stem": "Determine the left-hand and right-hand end behavior of $m(x) = \\frac{3(x - 1)^2(x + 5)}{(2x + 3)^2}$ using limit notation.",
+          "answer": "$\\lim_{x \\to -\\infty} m(x) = -\\infty$ and $\\lim_{x \\to \\infty} m(x) = \\infty$",
+          "steps": [
+            "Find the leading term of the numerator: $3 \\cdot x^2 \\cdot x = 3x^3$.",
+            "Find the leading term of the denominator: $(2x)^2 = 4x^2$.",
+            "Divide the leading terms to get the end-behavior model $\\frac{3x^3}{4x^2} = \\frac{3}{4}x$.",
+            "Since $\\frac{3}{4}x$ has positive slope, $\\lim_{x \\to -\\infty} m(x) = -\\infty$ and $\\lim_{x \\to \\infty} m(x) = \\infty$."
+          ],
+          "tip": "Be sure to square the coefficient $2$ in $(2x + 3)^2$ to get $4x^2$ (not $2x^2$) when finding the leading term of the denominator."
+        }
+      ]
+    },
+    {
+      "heading": "Graphical Limits & Asymptotes",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 7",
+          "stem": "In the graph of $f(x)$, the curve follows a rising slant asymptote (sloping upward from left to right). Find the value of $f(x)$ as the input values decrease without bound: $\\lim_{x \\to -\\infty} f(x)$.",
+          "answer": "$\\lim_{x \\to -\\infty} f(x) = -\\infty$",
+          "steps": [
+            "'Input values decrease without bound' means $x \\to -\\infty$ (moving far to the left on the graph).",
+            "Because the slant asymptote slopes upward from left to right, moving to the far left sends the curve downward without bound.",
+            "Therefore, $\\lim_{x \\to -\\infty} f(x) = -\\infty$."
+          ]
+        },
+        {
+          "ref": "Question 8",
+          "stem": "In the graph of $g(x)$, the right-hand branch approaches a horizontal asymptote at $y = 1$. Find the value of $g(x)$ as the input values increase without bound: $\\lim_{x \\to \\infty} g(x)$.",
+          "answer": "$\\lim_{x \\to \\infty} g(x) = 1$",
+          "steps": [
+            "'Input values increase without bound' means $x \\to \\infty$ (moving far to the right).",
+            "As you follow the curve to the far right, the $y$-values level off toward $1$, so $\\lim_{x \\to \\infty} g(x) = 1$."
+          ]
+        },
+        {
+          "ref": "Question 9",
+          "stem": "In the graph of $h(x)$, the curve passes continuously through an $x$-intercept at $(2, 0)$. Find $\\lim_{x \\to 2^-} h(x)$.",
+          "answer": "$\\lim_{x \\to 2^-} h(x) = 0$",
+          "steps": [
+            "The notation $x \\to 2^-$ means approaching $x = 2$ from the left ($x < 2$).",
+            "Tracing along the curve from the left toward $x = 2$, the $y$-values approach the $x$-intercept at $y = 0$."
+          ]
+        },
+        {
+          "ref": "Question 10",
+          "stem": "Using the same graph of $h(x)$, where the curve passes continuously through the $x$-intercept at $(2, 0)$, find $\\lim_{x \\to 2^+} h(x)$.",
+          "answer": "$\\lim_{x \\to 2^+} h(x) = 0$",
+          "steps": [
+            "The notation $x \\to 2^+$ means approaching $x = 2$ from the right ($x > 2$).",
+            "Tracing along the curve from the right toward $x = 2$, the $y$-values also approach $y = 0$."
+          ]
+        },
+        {
+          "ref": "Question 11",
+          "stem": "The graph of $h(x)$ has a vertical asymptote at $x = 3$, and the branch to the left of $x = 3$ plunges downward without bound. Find $\\lim_{x \\to 3^-} h(x)$.",
+          "answer": "$\\lim_{x \\to 3^-} h(x) = -\\infty$",
+          "steps": [
+            "Approach the vertical asymptote $x = 3$ from the left side ($x < 3$).",
+            "Because that branch goes straight down along the asymptote without stopping, $\\lim_{x \\to 3^-} h(x) = -\\infty$."
+          ]
+        },
+        {
+          "ref": "Question 12",
+          "stem": "Using the same graph of $h(x)$ with a vertical asymptote at $x = 3$, where the branch to the right of $x = 3$ rises upward without bound, find $\\lim_{x \\to 3^+} h(x)$.",
+          "answer": "$\\lim_{x \\to 3^+} h(x) = \\infty$",
+          "steps": [
+            "Approach the vertical asymptote $x = 3$ from the right side ($x > 3$).",
+            "Because the branch on the right rises steeply without bound, $\\lim_{x \\to 3^+} h(x) = \\infty$."
+          ]
+        },
+        {
+          "ref": "Question 13",
+          "stem": "In the graph of $k(x)$, the curve approaches an $x$-intercept at $(5, 0)$ from the left. Find $\\lim_{x \\to 5^-} k(x)$.",
+          "answer": "$\\lim_{x \\to 5^-} k(x) = 0$",
+          "steps": [
+            "Follow the graph of $k(x)$ as $x$ gets close to $5$ from the left ($x < 5$).",
+            "The curve approaches the $x$-axis at $(5, 0)$, so the output approaches $0$."
+          ]
+        },
+        {
+          "ref": "Question 14",
+          "stem": "The graph of $k(x)$ has a vertical asymptote at $x = 3$, and the branch immediately to the right of $x = 3$ rises upward without bound. Find $\\lim_{x \\to 3^+} k(x)$.",
+          "answer": "$\\lim_{x \\to 3^+} k(x) = \\infty$",
+          "steps": [
+            "Approach $x = 3$ from the right ($x > 3$).",
+            "The curve shoots upward along the vertical asymptote $x = 3$, so $\\lim_{x \\to 3^+} k(x) = \\infty$."
+          ]
+        },
+        {
+          "ref": "Question 15",
+          "stem": "In the graph of $k(x)$, the curve follows a decreasing slant asymptote (sloping downward from left to right). Find $\\lim_{x \\to -\\infty} k(x)$.",
+          "answer": "$\\lim_{x \\to -\\infty} k(x) = \\infty$",
+          "steps": [
+            "Because the slant asymptote slopes downward from left to right, moving to the far left ($x \\to -\\infty$) goes upward along the line.",
+            "Thus, as $x \\to -\\infty$, the output values increase without bound: $\\lim_{x \\to -\\infty} k(x) = \\infty$."
+          ]
+        },
+        {
+          "ref": "Question 16",
+          "stem": "Using the same graph of $k(x)$ that follows a decreasing slant asymptote, find $\\lim_{x \\to \\infty} k(x)$.",
+          "answer": "$\\lim_{x \\to \\infty} k(x) = -\\infty$",
+          "steps": [
+            "Moving to the far right ($x \\to \\infty$) follows the decreasing slant asymptote downward.",
+            "Thus, the output values decrease without bound: $\\lim_{x \\to \\infty} k(x) = -\\infty$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Algebraic Limits, Holes & Vertical Asymptotes",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 17",
+          "stem": "For $f(x) = \\frac{(x - 1)(x + 5)}{(x - 1)(x + 2)}$, find $\\lim_{x \\to 1^-} f(x)$ and $\\lim_{x \\to 1^+} f(x)$.",
+          "answer": "$\\lim_{x \\to 1^-} f(x) = 2$ and $\\lim_{x \\to 1^+} f(x) = 2$",
+          "steps": [
+            "Cancel the common factor $(x - 1)$ for $x \\ne 1$: $f(x) = \\frac{x + 5}{x + 2}$.",
+            "Because the factor canceled completely, $x = 1$ is a hole rather than a vertical asymptote.",
+            "Substitute $x = 1$ into the simplified expression to find the $y$-value of the hole: $\\frac{1 + 5}{1 + 2} = \\frac{6}{3} = 2$.",
+            "Both the left-hand and right-hand limits approach the hole's $y$-coordinate: $\\lim_{x \\to 1^-} f(x) = 2$ and $\\lim_{x \\to 1^+} f(x) = 2$."
+          ]
+        },
+        {
+          "ref": "Question 18",
+          "stem": "For $f(x) = \\frac{(x - 2)(x - 4)}{(x - 1)(x + 2)}$, find $\\lim_{x \\to 1^-} f(x)$ and $\\lim_{x \\to 1^+} f(x)$.",
+          "answer": "$\\lim_{x \\to 1^-} f(x) = -\\infty$ and $\\lim_{x \\to 1^+} f(x) = \\infty$",
+          "steps": [
+            "There is no $(x - 1)$ factor in the numerator, so $x = 1$ is a vertical asymptote and each one-sided limit is either $\\infty$ or $-\\infty$.",
+            "Evaluate the non-zero factors at $x = 1$: the numerator is $(1 - 2)(1 - 4) = (-1)(-3) = 3$ (positive), and the factor $(x + 2)$ is $1 + 2 = 3$ (positive).",
+            "So the sign near $x = 1$ depends only on $(x - 1)$. For $x \\to 1^-$ (like $0.9$), $x - 1 < 0$, making the fraction negative: $\\lim_{x \\to 1^-} f(x) = -\\infty$.",
+            "For $x \\to 1^+$ (like $1.1$), $x - 1 > 0$, making the fraction positive: $\\lim_{x \\to 1^+} f(x) = \\infty$."
+          ]
+        },
+        {
+          "ref": "Question 19",
+          "stem": "For $f(x) = \\frac{-2(x + 3)(x + 1)}{(x - 1)^2}$, find $\\lim_{x \\to 1^-} f(x)$ and $\\lim_{x \\to 1^+} f(x)$.",
+          "answer": "$\\lim_{x \\to 1^-} f(x) = -\\infty$ and $\\lim_{x \\to 1^+} f(x) = -\\infty$",
+          "steps": [
+            "Since $(x - 1)^2$ is only in the denominator, $x = 1$ is a vertical asymptote.",
+            "Evaluate the numerator near $x = 1$: $-2(1 + 3)(1 + 1) = -16$, which is negative.",
+            "The denominator $(x - 1)^2$ is squared, so it is always positive on both sides of $x = 1$ and approaches $0$.",
+            "A negative number divided by a tiny positive number approaches $-\\infty$ on both sides: $\\lim_{x \\to 1^-} f(x) = -\\infty$ and $\\lim_{x \\to 1^+} f(x) = -\\infty$."
+          ]
+        },
+        {
+          "ref": "Question 20",
+          "stem": "Find the $x$-values (and coordinates of any holes) for all holes and vertical asymptotes of $y = \\frac{(x + 3)(x - 2)}{(x + 3)^2(x - 2)}$.",
+          "answer": "Hole at $x = 2$, point $\\left(2, \\frac{1}{5}\\right)$; vertical asymptote at $x = -3$",
+          "steps": [
+            "Cancel the common factors $(x - 2)$ and one $(x + 3)$ to get $y = \\frac{1}{x + 3}$ for $x \\ne -3, 2$.",
+            "Because $(x - 2)$ cancels completely from the denominator, there is a hole at $x = 2$.",
+            "Plug $x = 2$ into the simplified function to get the hole's $y$-coordinate: $y = \\frac{1}{2 + 3} = \\frac{1}{5}$, so the hole is at $\\left(2, \\frac{1}{5}\\right)$.",
+            "One factor of $(x + 3)$ still remains in the denominator, so there is a vertical asymptote at $x = -3$."
+          ]
+        },
+        {
+          "ref": "Question 21",
+          "stem": "Find the $x$-values (and coordinates of any holes) for all holes and vertical asymptotes of $k(x) = \\frac{(x + 7)(x + 2)^3}{(x + 1)(x + 2)^2}$.",
+          "answer": "Hole at $x = -2$, point $(-2, 0)$; vertical asymptote at $x = -1$",
+          "steps": [
+            "Cancel $(x + 2)^2$ from the numerator and denominator: $k(x) = \\frac{(x + 7)(x + 2)}{x + 1}$ for $x \\ne -2, -1$.",
+            "Since every $(x + 2)$ factor cancels out of the denominator, $x = -2$ produces a hole.",
+            "Substitute $x = -2$ into the simplified form: $\\frac{(-2 + 7)(-2 + 2)}{-2 + 1} = \\frac{5 \\cdot 0}{-1} = 0$, so the hole is at $(-2, 0)$.",
+            "The factor $(x + 1)$ remains in the denominator, giving a vertical asymptote at $x = -1$."
+          ]
+        },
+        {
+          "ref": "Question 22",
+          "stem": "Find all holes and vertical asymptotes of $r(x) = \\frac{x^3 - x^2}{x^2 + 2x + 1}$.",
+          "answer": "No holes; vertical asymptote at $x = -1$",
+          "steps": [
+            "Factor both the numerator and denominator: $r(x) = \\frac{x^2(x - 1)}{(x + 1)^2}$.",
+            "There are no common factors between the numerator and denominator, so there are no holes.",
+            "Set the denominator equal to zero: $(x + 1)^2 = 0 \\implies x = -1$, which produces a vertical asymptote at $x = -1$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Rational Inequalities",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 23",
+          "stem": "Solve the rational inequality $\\frac{x - 3}{x + 2} \\le 0$ and express your answer in interval notation.",
+          "answer": "$(-2, 3]$",
+          "steps": [
+            "Find the critical values where the numerator is $0$ ($x = 3$) and where the denominator is $0$ ($x = -2$).",
+            "Test the sign of $\\frac{x - 3}{x + 2}$ on each interval: for $x < -2$, negative over negative is positive; for $-2 < x < 3$, negative over positive is negative; for $x > 3$, positive over positive is positive.",
+            "We want values $\\le 0$ (negative or zero). Include $x = 3$ since equality is allowed, and exclude $x = -2$ since division by zero is undefined.",
+            "The solution set is $(-2, 3]$."
+          ]
+        },
+        {
+          "ref": "Question 24",
+          "stem": "Solve the rational inequality $\\frac{(x - 1)^2(x + 2)}{x + 1} > 0$ and express your answer in interval notation.",
+          "answer": "$(-\\infty, -2) \\cup (-1, 1) \\cup (1, \\infty)$",
+          "steps": [
+            "Find the critical values: $x = -2$ and $x = 1$ (zeros of the numerator) and $x = -1$ (undefined denominator).",
+            "Note that $(x - 1)^2$ is never negative—it does not flip the sign at $x = 1$, though the expression equals $0$ there.",
+            "Test the intervals using the sign of $\\frac{x + 2}{x + 1}$: positive on $(-\\infty, -2)$, negative on $(-2, -1)$, and positive on $(-1, 1)$ and $(1, \\infty)$.",
+            "Because the inequality is strict ($> 0$), exclude the zeros $x = -2$ and $x = 1$ as well as the undefined value $x = -1$, giving $(-\\infty, -2) \\cup (-1, 1) \\cup (1, \\infty)$."
+          ]
+        },
+        {
+          "ref": "Question 25",
+          "stem": "Solve the rational inequality $\\frac{x^2 - x - 12}{x^2} \\ge 0$ and express your answer in interval notation.",
+          "answer": "$(-\\infty, -3] \\cup [4, \\infty)$",
+          "steps": [
+            "Factor the numerator: $\\frac{(x - 4)(x + 3)}{x^2} \\ge 0$.",
+            "Identify the critical values: $x = -3$ and $x = 4$ (zeros), and $x = 0$ (undefined).",
+            "For $x \\ne 0$, $x^2 > 0$, so the sign matches $(x - 4)(x + 3)$, which is positive on $(-\\infty, -3)$ and $(4, \\infty)$ and negative on $(-3, 0)$ and $(0, 4)$.",
+            "Include $x = -3$ and $x = 4$ (since equality is allowed) and note $x = 0$ is already outside those intervals, giving $(-\\infty, -3] \\cup [4, \\infty)$."
+          ]
+        },
+        {
+          "ref": "Question 26",
+          "stem": "Solve the rational inequality $\\frac{-2x(x - 3)^2}{(x + 2)(x - 4)^2} < 0$ and express your answer in interval notation.",
+          "answer": "$(-\\infty, -2) \\cup (0, 3) \\cup (3, 4) \\cup (4, \\infty)$",
+          "steps": [
+            "List all critical values: $x = 0$ and $x = 3$ (zeros of the numerator), and $x = -2$ and $x = 4$ (undefined denominator).",
+            "Away from $x = 3$ and $x = 4$, both $(x - 3)^2$ and $(x - 4)^2$ are positive, so they do not change the sign. The sign matches $\\frac{-x}{x + 2}$.",
+            "The expression $\\frac{-x}{x + 2}$ is negative when $x < -2$ (positive over negative) and when $x > 0$ (negative over positive), and positive on $(-2, 0)$.",
+            "Because the inequality is strict ($< 0$), exclude the zero $x = 3$ and the undefined value $x = 4$ from $(0, \\infty)$, as well as $x = 0$ and $x = -2$, giving $(-\\infty, -2) \\cup (0, 3) \\cup (3, 4) \\cup (4, \\infty)$."
+          ],
+          "tip": "Even-exponent factors like $(x - 3)^2$ do not change the sign on a sign chart, but you must still split the interval at their roots when the inequality is strict ($<$ or $>$) or when the factor is in the denominator."
+        }
+      ]
+    }
+  ]
+}

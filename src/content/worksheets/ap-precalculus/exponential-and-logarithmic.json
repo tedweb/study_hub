@@ -1,0 +1,430 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Exponential and Logarithmic Functions",
+  "subtitle": "Write arithmetic and geometric sequences, classify linear vs. exponential change, analyze transformations, and validate regression models.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Unit 2-A Review · Nov 16",
+  "order": 17,
+  "footer": "11th Grade Precalculus · Exponential and Logarithmic Functions",
+  "keyConcepts": [
+    {
+      "term": "Arithmetic vs. Geometric Sequences ($k$th-Term Form)",
+      "definition": "An arithmetic sequence adds a constant difference $d$: $a_n = a_k + d(n - k)$. A geometric sequence multiplies by a constant ratio $r$: $a_n = a_k r^{n - k}$."
+    },
+    {
+      "term": "Linear vs. Exponential Change",
+      "definition": "Over equal input steps, linear functions have equal output differences ($\\text{slope } m$), while exponential functions have equal output ratios ($\\text{base } b$)."
+    },
+    {
+      "term": "Growth, Decay & Concavity of $a \\cdot b^x$",
+      "definition": "For $a > 0$, $b > 1$ gives exponential growth (concave up) and $0 < b < 1$ gives exponential decay (concave up). Multiplying by a negative $a$ reflects across the $x$-axis and makes the graph concave down."
+    },
+    {
+      "term": "Equivalent Exponential Transformations",
+      "definition": "Because of exponent rules, a vertical stretch or compression by a power of the base (like $9 \\cdot 9^x = 9^{x+1}$) produces the exact same graph as a horizontal shift."
+    },
+    {
+      "term": "Residuals & Function Composition",
+      "definition": "A residual is $\\text{actual} - \\text{predicted}$ (negative means the model overestimated; positive means underestimated). For composition $g(f(x))$, always evaluate the inner function $f(x)$ first."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Sequences Using the kth Term (Questions 1–3)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1",
+          "stem": "Find an equation that gives the $n$th term $a_n$ of the sequence $\\{116, 136, 156, 176, \\ldots\\}$ using the $k$th term with $k = 2$.",
+          "answer": "$a_n = 136 + 20(n - 2)$",
+          "steps": [
+            "Check consecutive differences: $136 - 116 = 20$, $156 - 136 = 20$, and $176 - 156 = 20$. Because the difference is constant, the sequence is arithmetic with common difference $d = 20$.",
+            "Use the $k$th-term arithmetic formula $a_n = a_k + d(n - k)$.",
+            "With $k = 2$, the second term is $a_2 = 136$, giving $a_n = 136 + 20(n - 2)$.",
+            "Check: at $n = 1$, $a_1 = 136 + 20(-1) = 116$; at $n = 2$, $a_2 = 136$."
+          ],
+          "tip": "Always write $a_n$ (not $a_2$) on the left side of the equation since you are defining the general $n$th term, and verify that you used the $2$nd term ($136$) rather than another value."
+        },
+        {
+          "ref": "Question 2",
+          "stem": "Find an equation that gives the $n$th term $a_n$ of the sequence $\\left\\{2, \\frac{2}{3}, \\frac{2}{9}, \\frac{2}{27}, \\ldots\\right\\}$ using the $k$th term with $k = 1$.",
+          "answer": "$a_n = 2\\left(\\frac{1}{3}\\right)^{n - 1}$",
+          "steps": [
+            "Check consecutive ratios: $\\frac{2/3}{2} = \\frac{1}{3}$, $\\frac{2/9}{2/3} = \\frac{1}{3}$, and $\\frac{2/27}{2/9} = \\frac{1}{3}$. Because each term is multiplied by $\\frac{1}{3}$, the sequence is geometric with common ratio $r = \\frac{1}{3}$.",
+            "Use the $k$th-term geometric formula $a_n = a_k r^{n - k}$.",
+            "With $k = 1$, the first term is $a_1 = 2$, giving $a_n = 2\\left(\\frac{1}{3}\\right)^{n - 1}$."
+          ]
+        },
+        {
+          "ref": "Question 3",
+          "stem": "For the sequence $\\{8, 5, 2, -1, \\ldots\\}$, what is the $315$th term?",
+          "answer": "$a_{315} = -934$",
+          "steps": [
+            "Find the pattern between consecutive terms: $5 - 8 = -3$, $2 - 5 = -3$, and $-1 - 2 = -3$. This is an arithmetic sequence with $a_1 = 8$ and $d = -3$.",
+            "Write the $n$th-term formula: $a_n = 8 - 3(n - 1)$.",
+            "Substitute $n = 315$: $a_{315} = 8 - 3(315 - 1) = 8 - 3(314) = 8 - 942 = -934$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Linear vs. Exponential Classification (Questions 4–8)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 4",
+          "stem": "A function passes through the points $(3, 6)$, $(4, 11)$, and $(5, 16)$. Could this function represent a linear function, an exponential function, or neither? Support your answer.",
+          "answer": "Linear (with slope $m = 5$; equation $y = 5x - 9$)",
+          "steps": [
+            "The $x$-values increase by $1$ each step ($3 \\to 4 \\to 5$).",
+            "Find the output differences: $11 - 6 = 5$ and $16 - 11 = 5$. A constant difference over equal input steps fits a linear function with slope $m = 5$.",
+            "Check the output ratios: $\\frac{11}{6} \\neq \\frac{16}{11}$, so the points do not fit an exponential function $ab^x$.",
+            "An equation through $(3, 6)$ is $y - 6 = 5(x - 3)$, or $y = 5x - 9$."
+          ]
+        },
+        {
+          "ref": "Question 5",
+          "stem": "A function passes through the points $(-10, 3)$, $(-9, 6)$, and $(-8, 12)$. Could this function represent a linear function, an exponential function, or neither? Support your answer.",
+          "answer": "Exponential (with common ratio $b = 2$; equation $y = 3 \\cdot 2^{x + 10}$)",
+          "steps": [
+            "The $x$-values increase by $1$ each step ($-10 \\to -9 \\to -8$).",
+            "Find the output ratios: $\\frac{6}{3} = 2$ and $\\frac{12}{6} = 2$. Multiplying by a constant $2$ over equal input steps fits an exponential function with base $b = 2$.",
+            "Check the differences: $6 - 3 = 3$ and $12 - 6 = 6$, which are not equal, so it is not linear.",
+            "Anchored at $(-10, 3)$, the equation is $y = 3 \\cdot 2^{x + 10}$."
+          ]
+        },
+        {
+          "ref": "Question 6",
+          "stem": "The function $f$ in the table below is known to be either linear or exponential. Which is it? Justify your answer.",
+          "table": {
+            "rows": [
+              { "header": "$x$", "cells": ["6", "11", "16"] },
+              { "header": "$f(x)$", "cells": ["10", "13", "16"] }
+            ]
+          },
+          "answer": "Linear (with slope $m = \\frac{3}{5}$; equation $f(x) = 10 + \\frac{3}{5}(x - 6)$)",
+          "steps": [
+            "Check the input intervals: $11 - 6 = 5$ and $16 - 11 = 5$, so the inputs increase by $5$ each time.",
+            "Check the output changes: $13 - 10 = 3$ and $16 - 13 = 3$, giving a constant average rate of change of $\\frac{3}{5}$ across both intervals.",
+            "Because the function is stated to be either linear or exponential and the rate of change is constant, it must be linear with slope $m = \\frac{3}{5}$."
+          ],
+          "tip": "Be sure to divide $\\Delta y$ by $\\Delta x$ when finding the slope: $f(x)$ goes up by $3$ while $x$ goes up by $5$, so the slope is $\\frac{3}{5}$, not $3$."
+        },
+        {
+          "ref": "Question 7",
+          "stem": "Is the function $y = -\\left(\\frac{3}{5}\\right)^x$ linear or exponential? Identify the constant (slope or ratio) that causes the output values to change.",
+          "answer": "Exponential; common ratio $b = \\frac{3}{5}$",
+          "steps": [
+            "Because the independent variable $x$ is in the exponent, the function is exponential.",
+            "Compare consecutive outputs for a $1$-unit increase in $x$: $\\frac{f(x + 1)}{f(x)} = \\frac{-(3/5)^{x + 1}}{-(3/5)^x} = \\frac{3}{5}$.",
+            "Therefore, the common ratio (base) is $b = \\frac{3}{5}$."
+          ],
+          "tip": "The negative sign in front is a leading coefficient of $-1$, not part of the base—the common ratio is still positive $\\frac{3}{5}$."
+        },
+        {
+          "ref": "Question 8",
+          "stem": "Is the function $y - 7 = 6(x - 4)$ linear or exponential? Identify the constant (slope or ratio) that causes the output values to change.",
+          "answer": "Linear; slope $m = 6$",
+          "steps": [
+            "The equation is written in point-slope form $y - y_1 = m(x - x_1)$ (or $y = 6x - 17$ in slope-intercept form), which is linear.",
+            "The constant slope is $m = 6$, meaning every $1$-unit increase in $x$ adds $6$ to $y$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Writing & Analyzing Exponential Functions (Questions 9–14)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 9",
+          "stem": "It is known that $y$ is an exponential function passing through the points $(3, 6)$ and $(9, 42)$. Write an equation for this function.",
+          "answer": "$y = 6 \\cdot 7^{(x - 3)/6}$ (or $y = \\frac{6}{\\sqrt{7}}\\left(7^{1/6}\\right)^x$)",
+          "steps": [
+            "Write the exponential function anchored at $(3, 6)$: $y = 6b^{x - 3}$.",
+            "Substitute the second point $(9, 42)$: $42 = 6b^{9 - 3} = 6b^6$.",
+            "Divide by $6$ to get $b^6 = 7$, so the one-unit base is $b = 7^{1/6}$.",
+            "Substitute $b = 7^{1/6}$ back in: $y = 6\\left(7^{1/6}\\right)^{x - 3} = 6 \\cdot 7^{(x - 3)/6}$ (or, in $y = ab^x$ form, $y = \\frac{6}{\\sqrt{7}}\\left(7^{1/6}\\right)^x$).",
+            "Check: at $x = 3$, $y = 6 \\cdot 7^0 = 6$; at $x = 9$, $y = 6 \\cdot 7^1 = 42$."
+          ]
+        },
+        {
+          "ref": "Question 10",
+          "stem": "The value $4 \\cdot 4 \\cdot 4 \\cdot 6$ is an output value of an exponential function of the form $f(x) = a \\cdot b^x$, where $a$ and $b$ are constants. Write the function $f(x)$ along with the input value $x$ that produces this output.",
+          "answer": "$f(x) = 6 \\cdot 4^x$, where $x = 3$ (output $384$)",
+          "steps": [
+            "Reorder the factors so the single constant is in front and the repeated factor is grouped: $4 \\cdot 4 \\cdot 4 \\cdot 6 = 6 \\cdot 4^3$.",
+            "Match this to $f(x) = a \\cdot b^x$: the initial value is $a = 6$, the base is $b = 4$, and the exponent (input) is $x = 3$.",
+            "So $f(x) = 6 \\cdot 4^x$ at $x = 3$, which evaluates to $6 \\cdot 64 = 384$."
+          ]
+        },
+        {
+          "ref": "Question 11",
+          "stem": "Identify whether the exponential function $f(x) = 1.4(0.07)^x$ represents exponential growth or decay, and justify your response.",
+          "answer": "Exponential decay (with a $93\\%$ decay rate)",
+          "steps": [
+            "Look at the leading coefficient $a = 1.4 > 0$ and the base $b = 0.07$.",
+            "Because $0 < 0.07 < 1$, each $1$-unit increase in $x$ multiplies the positive output by $0.07$, keeping only $7\\%$ of the previous value.",
+            "Therefore, the function represents exponential decay with a decay rate of $1 - 0.07 = 0.93$, or $93\\%$."
+          ]
+        },
+        {
+          "ref": "Question 12",
+          "stem": "Is the exponential function $f(x) = 8(1.7)^x$ increasing or decreasing?",
+          "answer": "Increasing",
+          "steps": [
+            "The leading coefficient is positive ($a = 8 > 0$) and the base is greater than $1$ ($b = 1.7 > 1$).",
+            "Each $1$-unit increase in $x$ multiplies the positive output by $1.7$ (a $70\\%$ increase), so the function is increasing."
+          ]
+        },
+        {
+          "ref": "Question 13",
+          "stem": "Is the exponential function $f(x) = -(6)^x$ concave up or concave down?",
+          "answer": "Concave down",
+          "steps": [
+            "The parent function $y = 6^x$ is always positive, increasing, and concave up.",
+            "Multiplying by $-1$ reflects the graph across the $x$-axis, flipping its concavity to concave down.",
+            "You can verify with values at $x = 0, 1, 2$: outputs are $-1, -6, -36$, with changes $-5$ and $-30$—the rates of change are decreasing (becoming more negative), which means concave down."
+          ]
+        },
+        {
+          "ref": "Question 14",
+          "stem": "Find $\\displaystyle \\lim_{x \\to -\\infty} f(x)$ for the function $f(x) = 4(0.3)^x$.",
+          "answer": "$\\displaystyle \\lim_{x \\to -\\infty} 4(0.3)^x = +\\infty$",
+          "steps": [
+            "Rewrite $0.3$ as a fraction: $f(x) = 4\\left(\\frac{3}{10}\\right)^x = 4\\left(\\frac{10}{3}\\right)^{-x}$.",
+            "As $x \\to -\\infty$, the exponent $-x$ goes to $+\\infty$.",
+            "Because $\\frac{10}{3} > 1$, raising it to larger and larger positive powers makes the expression grow without bound, so the limit is $+\\infty$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Transformations & Evaluating Exponential Expressions (Questions 15–20)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 15",
+          "stem": "Let $f(x) = 9^x$ and $g(x) = f(x) \\cdot 9$. Name the transformation(s) of $f$ that produce $g$.",
+          "answer": "Vertical stretch by a factor of $9$ (equivalently, a horizontal shift left $1$ unit)",
+          "steps": [
+            "Multiplying the output $f(x)$ by $9$ gives a vertical stretch by a factor of $9$.",
+            "Notice that by exponent rules, $g(x) = 9^x \\cdot 9^1 = 9^{x + 1} = f(x + 1)$, so shifting $f$ left $1$ unit produces the exact same graph.",
+            "State one of these equivalent descriptions—do not apply both together."
+          ]
+        },
+        {
+          "ref": "Question 16",
+          "stem": "Let $f(x) = 2^x$ and $g(x) = \\frac{f(x)}{16}$. Name the transformation(s) of $f$ that produce $g$.",
+          "answer": "Vertical compression by a factor of $\\frac{1}{16}$ (equivalently, a horizontal shift right $4$ units)",
+          "steps": [
+            "Dividing the output $f(x)$ by $16$ is the same as multiplying by $\\frac{1}{16}$, which is a vertical compression by a factor of $\\frac{1}{16}$.",
+            "Since $16 = 2^4$, exponent rules give $g(x) = \\frac{2^x}{2^4} = 2^{x - 4} = f(x - 4)$, which is equivalently a horizontal shift right $4$ units."
+          ]
+        },
+        {
+          "ref": "Question 17",
+          "stem": "Let $f(x) = 7^x$ and $g(x) = (f(x))^{-3}$. Name the transformation(s) of $f$ that produce $g$.",
+          "answer": "Reflection across the $y$-axis and a horizontal compression by a factor of $\\frac{1}{3}$",
+          "steps": [
+            "Substitute $f(x) = 7^x$ and apply the power-of-a-power rule: $g(x) = (7^x)^{-3} = 7^{-3x} = f(-3x)$.",
+            "Because the $-3$ multiplies the input $x$, it causes horizontal transformations: the negative sign reflects the graph across the $y$-axis, and multiplying $x$ by $3$ horizontally compresses the graph by a factor of $\\frac{1}{3}$."
+          ],
+          "tip": "The exponent $-3$ outside $f(x)$ is not a vertical multiplier—rewriting $(7^x)^{-3}$ as $7^{-3x} = f(-3x)$ shows that the change happens to the input $x$."
+        },
+        {
+          "ref": "Question 18",
+          "stem": "Let $f(x) = 7^x$ and $g(x) = -\\frac{f(x)}{49}$. Name the transformation(s) of $f$ that produce $g$.",
+          "answer": "Reflection across the $x$-axis and vertical compression by a factor of $\\frac{1}{49}$ (equivalently, reflection across the $x$-axis and horizontal shift right $2$ units)",
+          "steps": [
+            "The negative sign outside $f(x)$ reflects the graph across the $x$-axis, and dividing by $49$ vertically compresses the graph by a factor of $\\frac{1}{49}$.",
+            "Alternatively, since $49 = 7^2$, $g(x) = -\\frac{7^x}{7^2} = -7^{x - 2} = -f(x - 2)$, which is a reflection across the $x$-axis combined with a shift right $2$ units."
+          ]
+        },
+        {
+          "ref": "Question 19",
+          "stem": "Let $h(x) = 6 \\cdot 4^{x/3}$. Evaluate $h(2)$.",
+          "answer": "$h(2) = 12\\sqrt[3]{2} \\approx 15.119$",
+          "steps": [
+            "Substitute $x = 2$ into $h(x)$: $h(2) = 6 \\cdot 4^{2/3}$.",
+            "Use $a^{m/n} = \\sqrt[n]{a^m}$: $4^{2/3} = \\sqrt[3]{4^2} = \\sqrt[3]{16} = \\sqrt[3]{8 \\cdot 2} = 2\\sqrt[3]{2}$.",
+            "Multiply by $6$: $h(2) = 6 \\cdot 2\\sqrt[3]{2} = 12\\sqrt[3]{2} \\approx 15.119$."
+          ]
+        },
+        {
+          "ref": "Question 20",
+          "stem": "Let $h(x) = 9 \\cdot 2^{x/5}$. Evaluate $h(-1)$.",
+          "answer": "$h(-1) = \\frac{9}{\\sqrt[5]{2}} \\approx 7.835$",
+          "steps": [
+            "Substitute $x = -1$ into $h(x)$: $h(-1) = 9 \\cdot 2^{-1/5}$.",
+            "Rewrite the negative exponent as a reciprocal: $2^{-1/5} = \\frac{1}{2^{1/5}} = \\frac{1}{\\sqrt[5]{2}}$.",
+            "Multiply by $9$ to get $h(-1) = \\frac{9}{\\sqrt[5]{2}} \\approx 7.835$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Shifted Models, Regression & Residual Plots (Questions 21–24)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 21",
+          "stem": "The table below gives values for an exponential function in the form $f(x) = a(b)^x + k$. Write the equation for this exponential function.",
+          "table": {
+            "rows": [
+              { "header": "$x$", "cells": ["0", "1", "2", "3", "4"] },
+              { "header": "$f(x)$", "cells": ["3", "6", "18", "66", "258"] }
+            ]
+          },
+          "answer": "$f(x) = 4^x + 2$",
+          "steps": [
+            "Calculate consecutive output differences: $6 - 3 = 3$, $18 - 6 = 12$, $66 - 18 = 48$, and $258 - 66 = 192$.",
+            "Find the ratio of consecutive differences: $\\frac{12}{3} = 4$, $\\frac{48}{12} = 4$, and $\\frac{192}{48} = 4$. Because $f(x + 1) - f(x) = ab^x(b - 1)$, this constant ratio equals the base $b = 4$.",
+            "Substitute $x = 0$ and $x = 1$ into $f(x) = a(4)^x + k$: $a + k = 3$ and $4a + k = 6$.",
+            "Subtract the first equation from the second: $3a = 3$, so $a = 1$, and then $k = 3 - 1 = 2$.",
+            "Write the equation $f(x) = 1 \\cdot 4^x + 2 = 4^x + 2$, and check: $f(2) = 16 + 2 = 18$, $f(4) = 256 + 2 = 258$."
+          ]
+        },
+        {
+          "ref": "Question 22(a)",
+          "stem": "The table below gives the weight of a catfish (in pounds) at selected weeks $t$. Use exponential regression $f(t) = ab^t$ to model all five data points in the table. Round the displayed equation to three decimal places, and keep the unrounded equation for parts (b)–(f).",
+          "table": {
+            "rows": [
+              { "header": "Week ($t$)", "cells": ["1", "3", "6", "8", "9"] },
+              { "header": "Weight (pounds)", "cells": ["0.08", "0.2", "0.467", "0.501", "0.7"] }
+            ]
+          },
+          "answer": "$f(t) \\approx 0.078(1.288)^t$ (unrounded: $a \\approx 0.077663637$, $b \\approx 1.287951199$)",
+          "steps": [
+            "Enter the five week values $(1, 3, 6, 8, 9)$ and five weight values $(0.08, 0.2, 0.467, 0.501, 0.7)$ into your calculator and run exponential regression (`ExpReg`), storing the full equation.",
+            "The regression finds $a \\approx 0.077663636923$ and $b \\approx 1.287951198834$.",
+            "Rounded to three decimal places, the model is $f(t) \\approx 0.078(1.288)^t$ (note: although the prompt mentions the first eight weeks, include the week $9$ entry from the table)."
+          ]
+        },
+        {
+          "ref": "Question 22(b)",
+          "stem": "According to the unrounded regression model from Question 22(a), how much is the catfish predicted to weigh after $5$ weeks?",
+          "answer": "Approximately $0.275$ pounds",
+          "steps": [
+            "Substitute $t = 5$ into the unrounded model: $f(5) \\approx 0.077663636923(1.287951198834)^5 \\approx 0.275242$.",
+            "Round to three decimal places: approximately $0.275$ pounds (an interpolation since $t = 5$ lies between weeks $1$ and $9$)."
+          ]
+        },
+        {
+          "ref": "Question 22(c)",
+          "stem": "According to the unrounded regression model from Question 22(a), how much is the catfish predicted to weigh after $7$ weeks?",
+          "answer": "Approximately $0.457$ pounds",
+          "steps": [
+            "Substitute $t = 7$ into the unrounded model: $f(7) \\approx 0.077663636923(1.287951198834)^7 \\approx 0.456577$.",
+            "Round to three decimal places: approximately $0.457$ pounds."
+          ]
+        },
+        {
+          "ref": "Question 22(d)",
+          "stem": "If the model from Question 22(a) continues past $9$ weeks, when is the catfish predicted to weigh $1$ pound?",
+          "answer": "$t \\approx 10.098$ weeks of age",
+          "steps": [
+            "Set the unrounded model equal to $1$: $1 = ab^t$.",
+            "Solve for $t$ using logarithms: $b^t = \\frac{1}{a}$, so $t = \\frac{\\ln(1/a)}{\\ln b}$.",
+            "Substitute the unrounded values $a \\approx 0.077663636923$ and $b \\approx 1.287951198834$: $t \\approx \\frac{\\ln(1/0.077663636923)}{\\ln(1.287951198834)} \\approx 10.098164$.",
+            "The catfish is predicted to reach $1$ pound at approximately $10.098$ weeks (an extrapolation beyond the observed $9$ weeks)."
+          ]
+        },
+        {
+          "ref": "Question 22(e)",
+          "stem": "Use the unrounded model from Question 22(a) to find the error (residual) at $t = 8$.",
+          "answer": "Residual $\\approx -0.087$ pounds (absolute error $\\approx 0.087$ pounds)",
+          "steps": [
+            "From the table, the actual weight at $t = 8$ is $0.501$ pounds.",
+            "Evaluate the unrounded model at $t = 8$: $f(8) \\approx 0.077663636923(1.287951198834)^8 \\approx 0.588048$ pounds.",
+            "Compute the residual ($\\text{actual} - \\text{predicted}$): $0.501 - 0.588048 \\approx -0.087048$, or approximately $-0.087$ pounds."
+          ]
+        },
+        {
+          "ref": "Question 22(f)",
+          "stem": "Is the predicted weight at $t = 8$ from Question 22(e) an overestimate or an underestimate of the actual weight?",
+          "answer": "Overestimate (by approximately $0.087$ pounds)",
+          "steps": [
+            "Compare the predicted weight ($0.588$ pounds) to the actual weight ($0.501$ pounds): $0.588048 > 0.501$.",
+            "Because the predicted value is larger than the actual value (and the residual is negative), the model overestimates the weight by approximately $0.087$ pounds."
+          ]
+        },
+        {
+          "ref": "Question 23",
+          "stem": "A student creates an exponential regression model for a data set. Its residual plot shows roughly $20$ points scattered fairly evenly above and below the horizontal $0$ line across the full width of the plot, with no clear curve, trend, or funnel shape. Is the model appropriate? Why or why not?",
+          "answer": "Yes, the exponential model appears appropriate because the residuals are randomly scattered around $0$ with no clear pattern.",
+          "steps": [
+            "Check the residual plot for systematic shape: the residuals appear on both sides of $0$ without forming a curve or an upward/downward trend.",
+            "Their vertical spread is also reasonably consistent across the plot.",
+            "Because no clear pattern remains in the errors, the exponential regression captures the overall relationship well and is appropriate."
+          ]
+        },
+        {
+          "ref": "Question 24(a)",
+          "stem": "A regression model was calculated comparing students' SAT scores (input) to their first-year college GPA (output). On the residual plot (with SAT score on the horizontal axis and GPA residuals on the vertical axis around $0$), point $P$ is located well below the $0$ line at $(1050, -0.633)$. What does point $P$ indicate in context?",
+          "answer": "A student with an SAT score of $1050$ earned a first-year college GPA that was $0.633$ points lower than the model predicted (the model overestimated this student's GPA by $0.633$ points).",
+          "steps": [
+            "The horizontal coordinate $1050$ is the student's SAT score, and the vertical coordinate $-0.633$ is the residual: $\\text{Residual} = \\text{actual GPA} - \\text{predicted GPA}$.",
+            "Substitute $-0.633$: $-0.633 = \\text{actual GPA} - \\text{predicted GPA}$, so $\\text{actual GPA} = \\text{predicted GPA} - 0.633$.",
+            "This means the student's actual GPA was $0.633$ points below the model's prediction (the model overestimated by $0.633$)."
+          ],
+          "tip": "The $y$-coordinate on a residual plot is the prediction error, not the student's actual GPA."
+        },
+        {
+          "ref": "Question 24(b)",
+          "stem": "On the same SAT-vs.-GPA residual plot from Question 24(a), point $Q$ is located above the $0$ line at $(1420, 0.3)$. What does point $Q$ indicate in context?",
+          "answer": "A student with an SAT score of $1420$ earned a first-year college GPA that was $0.3$ points higher than the model predicted (the model underestimated this student's GPA by $0.3$ points).",
+          "steps": [
+            "The input $1420$ is the student's SAT score, and the positive residual $0.3$ means $0.3 = \\text{actual GPA} - \\text{predicted GPA}$.",
+            "Therefore, $\\text{actual GPA} = \\text{predicted GPA} + 0.3$: the student's actual GPA was $0.3$ points higher than predicted."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Function Composition from Tables (Question 25)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 25(a)",
+          "stem": "Use the values for $g(x)$ and $f(x)$ in the table below to find $g(f(4))$.",
+          "table": {
+            "headers": ["$x$", "$g(x)$", "$f(x)$"],
+            "rows": [
+              { "cells": ["-5", "4", "5"] },
+              { "cells": ["-2", "10", "9"] },
+              { "cells": ["0", "-2", "0"] },
+              { "cells": ["4", "8", "-2"] }
+            ]
+          },
+          "answer": "$g(f(4)) = 10$",
+          "steps": [
+            "Evaluate the inner function $f(4)$ first: in the row $x = 4$, $f(4) = -2$.",
+            "Use that output $-2$ as the input to $g$: in the row $x = -2$, $g(-2) = 10$.",
+            "Therefore, $g(f(4)) = g(-2) = 10$."
+          ]
+        },
+        {
+          "ref": "Question 25(b)",
+          "stem": "Use the values for $g(x)$ and $f(x)$ in the table below to find $(f \\circ g)(0)$.",
+          "table": {
+            "headers": ["$x$", "$g(x)$", "$f(x)$"],
+            "rows": [
+              { "cells": ["-5", "4", "5"] },
+              { "cells": ["-2", "10", "9"] },
+              { "cells": ["0", "-2", "0"] },
+              { "cells": ["4", "8", "-2"] }
+            ]
+          },
+          "answer": "$(f \\circ g)(0) = 9$",
+          "steps": [
+            "Rewrite the composition notation $(f \\circ g)(0)$ as $f(g(0))$.",
+            "Evaluate the inner function $g(0)$ first: in the row $x = 0$, $g(0) = -2$.",
+            "Use $-2$ as the input to $f$: in the row $x = -2$, $f(-2) = 9$.",
+            "Therefore, $(f \\circ g)(0) = f(-2) = 9$."
+          ]
+        }
+      ]
+    }
+  ]
+}
