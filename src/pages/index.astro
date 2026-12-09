@@ -4,7 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE } from '../config/site';
 
 const subjects = (await getCollection('subjects')).sort((a, b) =>
-  a.data.title.localeCompare(b.data.title)
+  a.data.title.localeCompare(b.data.title, undefined, { numeric: true })
 );
 
 const [guides, worksheets, quizzes, tests] = await Promise.all([
