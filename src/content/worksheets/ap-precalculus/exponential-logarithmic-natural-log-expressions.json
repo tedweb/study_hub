@@ -1,0 +1,452 @@
+{
+  "subject": "ap-precalculus",
+  "title": "Exponential, Logarithmic, and Natural Log Expressions",
+  "subtitle": "Rewriting exponential and log forms, expanding and condensing logs, estimating log values, solving equations, and log transformations.",
+  "pill": "AP Precalculus · Study Prep Worksheet",
+  "badge": "Topics 2.9, 2.12–2.13 · Dec 7",
+  "order": 18,
+  "footer": "11th Grade Precalculus · Exponential, Logarithmic, and Natural Log Expressions",
+  "keyConcepts": [
+    {
+      "term": "Exponential ↔ Logarithm Form",
+      "definition": "$\\log_b A = c \\iff b^c = A$ (for $b > 0$, $b \\ne 1$, and $A > 0$). A logarithm is just the exponent you put on base $b$ to get $A$."
+    },
+    {
+      "term": "Common Log ($\\log$) vs. Natural Log ($\\ln$)",
+      "definition": "$\\log x$ has an invisible base of $10$, and $\\ln x$ has an invisible base of $e \\approx 2.718$."
+    },
+    {
+      "term": "Product, Quotient, and Power Rules",
+      "definition": "Inside a single log: multiplication splits into addition ($\\log_b(MN) = \\log_b M + \\log_b N$), division splits into subtraction ($\\log_b(M/N) = \\log_b M - \\log_b N$), and exponents move out front ($\\log_b(M^p) = p\\log_b M$)."
+    },
+    {
+      "term": "Change of Base Formula",
+      "definition": "$\\log_b A = \\frac{\\ln A}{\\ln b} = \\frac{\\log A}{\\log b}$, which lets you evaluate any base logarithm on a standard calculator."
+    },
+    {
+      "term": "Logarithm Domain Rule",
+      "definition": "The input (argument) inside any logarithm must be strictly positive ($> 0$). Always check candidate solutions in the original equation to catch extraneous answers."
+    },
+    {
+      "term": "One-to-One Property",
+      "definition": "If $b^M = b^N$ or $\\log_b M = \\log_b N$ with the same valid base $b$, then $M = N$."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Converting & Evaluating Logarithms (Questions 1–8)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1",
+          "stem": "Rewrite $\\log_7\\!\\left(\\frac{1}{49}\\right) = -2$ in exponential form.",
+          "answer": "$7^{-2} = \\frac{1}{49}$",
+          "steps": [
+            "Use the conversion rule $\\log_b A = c \\iff b^c = A$, where the logarithm's value becomes the exponent.",
+            "Here the base is $b = 7$, the exponent is $c = -2$, and the output is $A = \\frac{1}{49}$.",
+            "Putting those pieces into $b^c = A$ gives $7^{-2} = \\frac{1}{49}$ (the negative exponent gives the reciprocal of $7^2 = 49$)."
+          ]
+        },
+        {
+          "ref": "Question 2",
+          "stem": "Rewrite $\\log_9 81 = 2$ in exponential form.",
+          "answer": "$9^2 = 81$",
+          "steps": [
+            "Identify the three parts of $\\log_b A = c$: base $b = 9$, result $A = 81$, and exponent $c = 2$.",
+            "Rewrite using $b^c = A$: $9^2 = 81$."
+          ]
+        },
+        {
+          "ref": "Question 3",
+          "stem": "Rewrite $64^{2/3} = 16$ in logarithmic form.",
+          "answer": "$\\log_{64} 16 = \\frac{2}{3}$",
+          "steps": [
+            "In $64^{2/3} = 16$, the base is $b = 64$, the exponent is $c = \\frac{2}{3}$, and the result is $A = 16$.",
+            "A logarithm asks \"what power of the base gives the result?\" so the exponent goes by itself on the other side: $\\log_{64} 16 = \\frac{2}{3}$.",
+            "Quick check: the cube root of $64$ is $4$, and squaring $4$ gives $16$."
+          ]
+        },
+        {
+          "ref": "Question 4",
+          "stem": "Rewrite $10^{-3} = \\frac{1}{1000}$ in logarithmic form.",
+          "answer": "$\\log_{10}\\!\\left(\\frac{1}{1000}\\right) = -3$",
+          "steps": [
+            "Here the base is $b = 10$, the exponent is $c = -3$, and the result is $A = \\frac{1}{1000}$.",
+            "Using $b^c = A \\iff \\log_b A = c$, write $\\log_{10}\\!\\left(\\frac{1}{1000}\\right) = -3$ (which can also be written as $\\log\\!\\left(\\frac{1}{1000}\\right) = -3$)."
+          ]
+        },
+        {
+          "ref": "Question 5",
+          "stem": "Approximate $\\log 4.7$ to the nearest thousandth.",
+          "answer": "$0.672$",
+          "steps": [
+            "The common logarithm $\\log 4.7$ uses base $10$.",
+            "Evaluating on a calculator gives $\\log 4.7 \\approx 0.672097\\ldots$",
+            "The fourth decimal digit is $0$, so rounding to three decimal places gives $0.672$."
+          ]
+        },
+        {
+          "ref": "Question 6",
+          "stem": "Approximate $\\ln 1.4$ to the nearest thousandth.",
+          "answer": "$0.336$",
+          "steps": [
+            "The natural logarithm $\\ln 1.4$ uses base $e$.",
+            "Evaluating on a calculator gives $\\ln 1.4 \\approx 0.336472\\ldots$",
+            "The fourth decimal digit is $4$, so rounding to three decimal places gives $0.336$."
+          ]
+        },
+        {
+          "ref": "Question 7",
+          "stem": "Approximate $\\log_3 1.05$ to the nearest thousandth.",
+          "answer": "$0.044$",
+          "steps": [
+            "Apply the change-of-base formula $\\log_b A = \\frac{\\ln A}{\\ln b}$ so you can compute it with the calculator's $\\ln$ (or $\\log$) key:",
+            "$$\\log_3 1.05 = \\frac{\\ln 1.05}{\\ln 3} \\approx 0.044410\\ldots$$",
+            "Rounding to the nearest thousandth gives $0.044$."
+          ]
+        },
+        {
+          "ref": "Question 8",
+          "stem": "Evaluate $\\log_5(-125)$ over the real numbers.",
+          "answer": "Undefined over the real numbers",
+          "steps": [
+            "Setting $\\log_5(-125) = y$ is equivalent to asking for a real exponent $y$ such that $5^y = -125$.",
+            "Because a positive base raised to any real power is always strictly positive ($5^y > 0$ for all real $y$), $5^y$ can never equal $-125$.",
+            "Therefore, $\\log_5(-125)$ is undefined over the real numbers."
+          ],
+          "tip": "You can never take the logarithm of zero or a negative number in real-valued precalculus."
+        }
+      ]
+    },
+    {
+      "heading": "Expanding Logarithmic Expressions (Questions 9–12)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 9",
+          "stem": "Expand $\\log_2(abc^6)$ completely (assuming positive variables).",
+          "answer": "$\\log_2 a + \\log_2 b + 6\\log_2 c$",
+          "steps": [
+            "Use the product rule to split the multiplication of $a$, $b$, and $c^6$ into a sum of separate logarithms: $\\log_2 a + \\log_2 b + \\log_2(c^6)$.",
+            "Use the power rule to move the exponent $6$ in front of $\\log_2 c$: $\\log_2 a + \\log_2 b + 6\\log_2 c$."
+          ],
+          "tip": "On the full real domain where $ab > 0$ and $c \\ne 0$ (even if $a, b,$ or $c$ are negative), keep outputs defined with absolute values: $\\log_2 |a| + \\log_2 |b| + 6\\log_2 |c|$."
+        },
+        {
+          "ref": "Question 10",
+          "stem": "Expand $\\log_5\\!\\left(\\frac{12^3}{7^5}\\right)$ completely.",
+          "answer": "$3\\log_5 12 - 5\\log_5 7$",
+          "steps": [
+            "Apply the quotient rule to subtract the denominator's logarithm from the numerator's logarithm: $\\log_5(12^3) - \\log_5(7^5)$.",
+            "Apply the power rule to move each exponent in front of its logarithm: $3\\log_5 12 - 5\\log_5 7$."
+          ]
+        },
+        {
+          "ref": "Question 11",
+          "stem": "Expand $\\log(z^4\\sqrt{x})$ completely (assuming positive variables).",
+          "answer": "$4\\log z + \\frac{1}{2}\\log x$",
+          "steps": [
+            "Rewrite the square root as a fractional exponent: $\\sqrt{x} = x^{1/2}$, giving $\\log(z^4 x^{1/2})$.",
+            "Use the product rule to split the product into a sum: $\\log(z^4) + \\log(x^{1/2})$.",
+            "Use the power rule to bring both exponents out front: $4\\log z + \\frac{1}{2}\\log x$."
+          ],
+          "tip": "Because $z^4$ is non-negative even when $z < 0$, on the full real domain ($z \\ne 0$ and $x > 0$) the expansion uses $|z|$: $4\\log|z| + \\frac{1}{2}\\log x$."
+        },
+        {
+          "ref": "Question 12",
+          "stem": "Expand $\\ln\\!\\left(\\left(\\frac{a^3}{b}\\right)^6\\right)$ completely (assuming positive variables).",
+          "answer": "$18\\ln a - 6\\ln b$",
+          "steps": [
+            "First bring the outer exponent $6$ in front using the power rule: $6\\ln\\!\\left(\\frac{a^3}{b}\\right)$.",
+            "Split the fraction with the quotient rule and move the exponent $3$ out front: $6(3\\ln a - \\ln b)$.",
+            "Distribute the $6$ to get $18\\ln a - 6\\ln b$."
+          ],
+          "tip": "On the full real domain ($a \\ne 0$ and $b \\ne 0$), use absolute values: $18\\ln|a| - 6\\ln|b|$."
+        }
+      ]
+    },
+    {
+      "heading": "Condensing Logarithmic Expressions (Questions 13–16)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 13",
+          "stem": "Condense $6\\log_9 a + 4\\log_9 b$ into a single logarithm (for $a > 0$ and $b > 0$).",
+          "answer": "$\\log_9(a^6 b^4)$",
+          "steps": [
+            "Use the power rule in reverse to move each coefficient inside as an exponent: $\\log_9(a^6) + \\log_9(b^4)$.",
+            "Use the product rule in reverse to combine the sum of same-base logarithms into a single product: $\\log_9(a^6 b^4)$."
+          ]
+        },
+        {
+          "ref": "Question 14",
+          "stem": "Condense $2\\log_9 a - 4\\log_9 b - 2\\log_9 5$ into a single logarithm (for $a > 0$ and $b > 0$).",
+          "answer": "$\\log_9\\!\\left(\\frac{a^2}{25b^4}\\right)$",
+          "steps": [
+            "Move each coefficient inside as an exponent: $\\log_9(a^2) - \\log_9(b^4) - \\log_9(5^2)$, where $5^2 = 25$.",
+            "Factor out the minus sign on the last two terms or apply the quotient rule left-to-right: every subtracted log puts its argument in the denominator.",
+            "Combining into one fraction gives $\\log_9\\!\\left(\\frac{a^2}{25b^4}\\right)$."
+          ],
+          "tip": "A quick shortcut when condensing: terms with a $+$ sign go in the numerator, and terms with a $-$ sign go in the denominator."
+        },
+        {
+          "ref": "Question 15",
+          "stem": "Condense $24 - \\frac{1}{2}\\log_3 b$ into a single logarithm (for $b > 0$).",
+          "answer": "$\\log_3\\!\\left(\\frac{3^{24}}{\\sqrt{b}}\\right)$",
+          "steps": [
+            "To combine a plain number $24$ with a base-$3$ log, rewrite $24$ as a base-$3$ logarithm using $c = \\log_3(3^c)$: $24 = \\log_3(3^{24})$.",
+            "Move the coefficient $\\frac{1}{2}$ inside as an exponent: $\\frac{1}{2}\\log_3 b = \\log_3(b^{1/2}) = \\log_3(\\sqrt{b})$.",
+            "Use the quotient rule to combine the difference into a single log: $\\log_3\\!\\left(\\frac{3^{24}}{\\sqrt{b}}\\right)$."
+          ]
+        },
+        {
+          "ref": "Question 16",
+          "stem": "Condense $x + 4\\log_7 w$ into a single logarithm (for $w > 0$).",
+          "answer": "$\\log_7(7^x w^4)$",
+          "steps": [
+            "Rewrite the standalone term $x$ as a base-$7$ logarithm: $x = \\log_7(7^x)$.",
+            "Move the coefficient $4$ inside as an exponent: $4\\log_7 w = \\log_7(w^4)$.",
+            "Combine the sum with the product rule: $\\log_7(7^x w^4)$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Estimating Logarithms Using Given Values (Questions 17–20)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 17",
+          "stem": "Given that $\\log_a 3 \\approx 0.6$, estimate $\\log_a 9$.",
+          "answer": "$1.2$",
+          "steps": [
+            "Write $9$ as a power of $3$: $9 = 3^2$.",
+            "Use the power rule to pull the exponent $2$ out front: $\\log_a 9 = \\log_a(3^2) = 2\\log_a 3$.",
+            "Substitute the given estimate $\\log_a 3 \\approx 0.6$: $2(0.6) = 1.2$."
+          ]
+        },
+        {
+          "ref": "Question 18",
+          "stem": "Given that $\\log_b 6 \\approx 0.8$ and $\\log_b 11 \\approx 1.1$, estimate $\\log_b\\!\\left(\\frac{36}{11}\\right)$.",
+          "answer": "$0.5$",
+          "steps": [
+            "Rewrite $36$ as $6^2$ so everything uses $6$ and $11$: $\\log_b\\!\\left(\\frac{6^2}{11}\\right)$.",
+            "Apply the quotient and power rules: $2\\log_b 6 - \\log_b 11$.",
+            "Substitute the given estimates: $2(0.8) - 1.1 = 1.6 - 1.1 = 0.5$."
+          ]
+        },
+        {
+          "ref": "Question 19",
+          "stem": "Given that $\\log_x 4 \\approx 0.7$ and $\\log_x 6 \\approx 0.9$, estimate $\\log_x\\!\\left(\\frac{4}{9}\\right)$.",
+          "answer": "$-0.4$",
+          "steps": [
+            "Notice that $\\frac{4}{9} = \\left(\\frac{2}{3}\\right)^2 = \\left(\\frac{4}{6}\\right)^2$, which uses only $4$ and $6$.",
+            "Apply the power rule and quotient rule: $\\log_x\\!\\left(\\left(\\frac{4}{6}\\right)^2\\right) = 2(\\log_x 4 - \\log_x 6)$.",
+            "Substitute the given estimates: $2(0.7 - 0.9) = 2(-0.2) = -0.4$."
+          ],
+          "tip": "When a fraction does not immediately show the given numbers, check if you can scale both top and bottom by the same factor (here $\\frac{2}{3} = \\frac{4}{6}$)."
+        },
+        {
+          "ref": "Question 20",
+          "stem": "Given that $\\log_x 10 \\approx 1.2$ and $\\log_x 6 \\approx 0.9$, estimate $\\log_x\\!\\left(\\frac{25}{9}\\right)$.",
+          "answer": "$0.6$",
+          "steps": [
+            "Rewrite $\\frac{25}{9}$ as $\\left(\\frac{5}{3}\\right)^2$, and multiply top and bottom by $2$ to get $\\left(\\frac{10}{6}\\right)^2$.",
+            "Apply the power and quotient rules: $\\log_x\\!\\left(\\left(\\frac{10}{6}\\right)^2\\right) = 2(\\log_x 10 - \\log_x 6)$.",
+            "Substitute the given estimates: $2(1.2 - 0.9) = 2(0.3) = 0.6$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Solving Exponential & Logarithmic Equations (Questions 21–32)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 21",
+          "stem": "Solve for $r$: $2^{2r+1} = 2^{-3r-3}$.",
+          "answer": "$r = -\\frac{4}{5}$",
+          "steps": [
+            "Both sides already have the same base ($2$). Because exponential functions are one-to-one, equal outputs mean the exponents must be equal:",
+            "$$2r + 1 = -3r - 3$$",
+            "Add $3r$ to both sides and subtract $1$: $5r = -4$, so $r = -\\frac{4}{5}$."
+          ]
+        },
+        {
+          "ref": "Question 22",
+          "stem": "Solve for $v$: $64^{-2v} = 16$.",
+          "answer": "$v = -\\frac{1}{3}$",
+          "steps": [
+            "Rewrite both $64$ and $16$ with a common base of $2$ (or $4$): $64 = 2^6$ and $16 = 2^4$.",
+            "Substitute and multiply the exponents on the left: $(2^6)^{-2v} = 2^4 \\Longrightarrow 2^{-12v} = 2^4$.",
+            "Equate the exponents: $-12v = 4 \\Longrightarrow v = -\\frac{4}{12} = -\\frac{1}{3}$."
+          ]
+        },
+        {
+          "ref": "Question 23",
+          "stem": "Solve for $n$: $6^{3n} \\cdot \\frac{1}{36} = \\frac{1}{6}$.",
+          "answer": "$n = \\frac{1}{3}$",
+          "steps": [
+            "Multiply both sides by $36$ to isolate the exponential term $6^{3n}$:",
+            "$$6^{3n} = 36 \\cdot \\frac{1}{6} = 6^1$$",
+            "Since both sides have base $6$, set the exponents equal: $3n = 1 \\Longrightarrow n = \\frac{1}{3}$."
+          ]
+        },
+        {
+          "ref": "Question 24",
+          "stem": "Solve for $p$: $-10e^{p-3} + 4 = -17$.",
+          "answer": "$p = 3 + \\ln\\!\\left(\\frac{21}{10}\\right)$",
+          "steps": [
+            "Isolate $e^{p-3}$ first: subtract $4$ to get $-10e^{p-3} = -21$, then divide by $-10$ to get $e^{p-3} = \\frac{21}{10}$.",
+            "Take the natural logarithm ($\\ln$) of both sides to undo base $e$: $p - 3 = \\ln\\!\\left(\\frac{21}{10}\\right)$.",
+            "Add $3$ to both sides: $p = 3 + \\ln\\!\\left(\\frac{21}{10}\\right)$."
+          ]
+        },
+        {
+          "ref": "Question 25",
+          "stem": "Solve for $n$: $-4 \\cdot 13^{n+4} - 2 = -38$.",
+          "answer": "$n = \\log_{13} 9 - 4$",
+          "steps": [
+            "Isolate $13^{n+4}$: add $2$ to get $-4 \\cdot 13^{n+4} = -36$, then divide by $-4$ to get $13^{n+4} = 9$.",
+            "Convert to base-$13$ logarithmic form to bring the exponent down: $n + 4 = \\log_{13} 9$.",
+            "Subtract $4$ from both sides: $n = \\log_{13} 9 - 4$."
+          ]
+        },
+        {
+          "ref": "Question 26",
+          "stem": "Solve for $k$: $\\log_{20}(2k + 5) = \\log_{20}(-4k)$.",
+          "answer": "$k = -\\frac{5}{6}$",
+          "steps": [
+            "First note the domain: both arguments must be positive, so $2k + 5 > 0$ and $-4k > 0$, meaning $-\\frac{5}{2} < k < 0$.",
+            "Because both sides are single logarithms with base $20$, equate their arguments: $2k + 5 = -4k$.",
+            "Solve for $k$: $6k = -5 \\Longrightarrow k = -\\frac{5}{6}$.",
+            "Domain check: $-\\frac{5}{2} < -\\frac{5}{6} < 0$ (both arguments equal $\\frac{10}{3} > 0$), so $k = -\\frac{5}{6}$ is valid."
+          ]
+        },
+        {
+          "ref": "Question 27",
+          "stem": "Solve for $x$: $\\log_{18} x + \\log_{18}(x + 8) = \\log_{18}(18 + x)$.",
+          "answer": "$x = 2$",
+          "steps": [
+            "Domain check: all arguments must be positive ($x > 0$, $x + 8 > 0$, $18 + x > 0$), so we require $x > 0$.",
+            "Condense the left side with the product rule: $\\log_{18}[x(x + 8)] = \\log_{18}(18 + x)$.",
+            "Equate the arguments and solve the quadratic:",
+            "$$x(x + 8) = 18 + x \\Longrightarrow x^2 + 7x - 18 = 0 \\Longrightarrow (x + 9)(x - 2) = 0$$",
+            "The candidates are $x = -9$ and $x = 2$. Since $x > 0$ is required, $-9$ is extraneous, leaving $x = 2$ (check: $2(2+8) = 20 = 18+2$)."
+          ]
+        },
+        {
+          "ref": "Question 28",
+          "stem": "Solve for $x$: $4 + \\log_8(9x) = 5$.",
+          "answer": "$x = \\frac{8}{9}$",
+          "steps": [
+            "Subtract $4$ from both sides to isolate the logarithm: $\\log_8(9x) = 1$.",
+            "Convert from log form to exponential form: $9x = 8^1 = 8$.",
+            "Divide by $9$ to get $x = \\frac{8}{9}$. Since $9\\left(\\frac{8}{9}\\right) = 8 > 0$, the solution is valid."
+          ]
+        },
+        {
+          "ref": "Question 29",
+          "stem": "Solve for $x$: $\\log(-5x - 1) + \\log 2 = 2$.",
+          "answer": "$x = -\\frac{51}{5}$",
+          "steps": [
+            "Domain check: the first log requires $-5x - 1 > 0$, so $x < -\\frac{1}{5}$.",
+            "Combine the two base-$10$ logs using the product rule: $\\log[2(-5x - 1)] = 2$.",
+            "Convert to exponential form ($10^2 = 100$):",
+            "$$2(-5x - 1) = 100 \\Longrightarrow -10x - 2 = 100 \\Longrightarrow -10x = 102 \\Longrightarrow x = -\\frac{51}{5}$$",
+            "Check: $-5\\left(-\\frac{51}{5}\\right) - 1 = 51 - 1 = 50 > 0$, and $\\log(50 \\cdot 2) = \\log 100 = 2$."
+          ]
+        },
+        {
+          "ref": "Question 30",
+          "stem": "Solve for $x$: $\\ln x + \\ln(x + 10) = \\ln 11$.",
+          "answer": "$x = 1$",
+          "steps": [
+            "Domain check: both $\\ln x$ and $\\ln(x + 10)$ must have positive arguments, so $x > 0$.",
+            "Combine the left side into a single natural log: $\\ln[x(x + 10)] = \\ln 11$.",
+            "Equate arguments and factor:",
+            "$$x(x + 10) = 11 \\Longrightarrow x^2 + 10x - 11 = 0 \\Longrightarrow (x + 11)(x - 1) = 0$$",
+            "The candidates are $x = -11$ and $x = 1$. Only $x = 1$ satisfies $x > 0$, so $x = 1$."
+          ]
+        },
+        {
+          "ref": "Question 31",
+          "stem": "Solve for $x$: $\\log_{12}(x - 9) = 1 - \\log_{12}(x + 2)$.",
+          "answer": "$x = 10$",
+          "steps": [
+            "Domain check: we need $x - 9 > 0$ and $x + 2 > 0$, so $x > 9$.",
+            "Move both logarithms to the left side and combine them: $\\log_{12}(x - 9) + \\log_{12}(x + 2) = 1 \\Longrightarrow \\log_{12}[(x - 9)(x + 2)] = 1$.",
+            "Convert to exponential form ($12^1 = 12$):",
+            "$$(x - 9)(x + 2) = 12 \\Longrightarrow x^2 - 7x - 18 = 12 \\Longrightarrow x^2 - 7x - 30 = 0 \\Longrightarrow (x - 10)(x + 3) = 0$$",
+            "The candidates are $x = 10$ and $x = -3$. Only $x = 10$ satisfies $x > 9$, so $x = 10$."
+          ]
+        },
+        {
+          "ref": "Question 32",
+          "stem": "Solve for $x$: $\\log_8 5 - \\log_8 x = 2$.",
+          "answer": "$x = \\frac{5}{64}$",
+          "steps": [
+            "Domain check: $\\log_8 x$ requires $x > 0$.",
+            "Combine the difference using the quotient rule: $\\log_8\\!\\left(\\frac{5}{x}\\right) = 2$.",
+            "Convert to exponential form ($8^2 = 64$): $\\frac{5}{x} = 64 \\Longrightarrow x = \\frac{5}{64}$, which is positive and valid."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Error Analysis, Intersections & Log Transformations (Questions 33–36)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 33",
+          "stem": "A student tried to solve $12 = 33 - 3e^x$ and wrote $12 = 30e^x$ as the first step. Identify the mistake and find the correct solution.",
+          "answer": "Mistake: combined unlike terms ($33$ and $-3e^x$); correct solution: $x = \\ln 7$",
+          "steps": [
+            "The error is combining $33 - 3e^x$ into $30e^x$. Those are not like terms because $33$ does not have an $e^x$ factor (and multiplication $-3 \\cdot e^x$ comes before subtraction).",
+            "To solve properly, subtract $33$ from both sides first: $12 - 33 = -3e^x \\Longrightarrow -21 = -3e^x$.",
+            "Divide by $-3$: $e^x = 7$.",
+            "Take the natural log of both sides: $x = \\ln 7$ (check: $33 - 3e^{\\ln 7} = 33 - 3(7) = 12$)."
+          ]
+        },
+        {
+          "ref": "Question 34",
+          "stem": "Find the $x$-coordinate(s) of all intersection points of $f(x) = \\log(x + 40) - \\log x$ and $g(x) = \\log(x + 4)$.",
+          "answer": "$\\{5\\}$ (only $x = 5$)",
+          "steps": [
+            "Find the common domain of the original functions: $x + 40 > 0$, $x > 0$, and $x + 4 > 0$ together require $x > 0$.",
+            "Set $f(x) = g(x)$: $\\log(x + 40) - \\log x = \\log(x + 4)$.",
+            "Add $\\log x$ to both sides and condense the right side: $\\log(x + 40) = \\log[x(x + 4)]$.",
+            "Equate the arguments and solve:",
+            "$$x + 40 = x(x + 4) \\Longrightarrow x^2 + 3x - 40 = 0 \\Longrightarrow (x + 8)(x - 5) = 0$$",
+            "The algebraic candidates are $x = -8$ and $x = 5$. Since the original term $\\log x$ requires $x > 0$, $-8$ is outside the domain. Only $x = 5$ works ($\\log 45 - \\log 5 = \\log 9$)."
+          ],
+          "tip": "Always check the domain of the original equations before condensing—even if $-8$ makes $x + 40$ positive, $\\log(-8)$ is undefined."
+        },
+        {
+          "ref": "Question 35",
+          "stem": "Describe the transformation that takes the graph of $g(x) = \\log_9 x$ to the graph of $f(x) = \\log_3 x$ (for $x > 0$), and write $f(x)$ in terms of $g(x)$.",
+          "answer": "$f(x) = 2g(x)$; vertical dilation (stretch) by a factor of $2$",
+          "steps": [
+            "Use the change-of-base formula to write $g(x) = \\log_9 x$ in base $3$:",
+            "$$g(x) = \\frac{\\log_3 x}{\\log_3 9} = \\frac{\\log_3 x}{2} = \\frac{1}{2}f(x)$$",
+            "Multiply both sides by $2$ to solve for $f(x)$ in terms of $g(x)$: $f(x) = 2g(x)$.",
+            "Multiplying the output of $g(x)$ by $2$ stretches the graph vertically by a factor of $2$."
+          ],
+          "tip": "Pay attention to direction: $g(x) = \\frac{1}{2}f(x)$ shrinks $f$ to $g$, whereas $f(x) = 2g(x)$ stretches $g$ to $f$."
+        },
+        {
+          "ref": "Question 36",
+          "stem": "Rewrite $g(x) = \\log_6(24x^2)$ in terms of $f(x) = \\log_6 x$ (for $x > 0$) to identify the transformations from $f$ to $g$.",
+          "answer": "$g(x) = \\log_6 24 + 2f(x)$ (or $1 + \\log_6 4 + 2f(x)$); vertical stretch by $2$ and vertical shift up by $\\log_6 24$",
+          "steps": [
+            "For $x > 0$, split the product inside $g(x) = \\log_6(24x^2)$: $g(x) = \\log_6 24 + \\log_6(x^2)$.",
+            "Move the exponent $2$ in front using the power rule: $g(x) = \\log_6 24 + 2\\log_6 x$.",
+            "Substitute $f(x) = \\log_6 x$: $g(x) = \\log_6 24 + 2f(x)$ (note also that $\\log_6 24 = \\log_6(6 \\cdot 4) = 1 + \\log_6 4$).",
+            "This represents a vertical dilation by a factor of $2$ followed by a vertical translation up by $\\log_6 24 = 1 + \\log_6 4$."
+          ],
+          "tip": "The full domain of $g(x) = \\log_6(24x^2)$ is $x \\ne 0$. While $g(x) = \\log_6 24 + 2f(x)$ matches the positive branch ($x > 0$), for all nonzero $x$ the formula is $g(x) = \\log_6 24 + 2\\log_6|x|$, where the left branch mirrors the right branch across the $y$-axis."
+        }
+      ]
+    }
+  ]
+}
