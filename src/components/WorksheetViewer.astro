@@ -20,6 +20,8 @@ interface Problem {
   ref: string;
   original?: boolean;
   stem: string;
+  image?: string;
+  imageAlt?: string;
   table?: ProblemTable;
   options?: ProblemOption[];
   steps: string[];
@@ -55,6 +57,11 @@ const { sections } = Astro.props;
         <div class={isOrig ? 'q orig' : 'q'}>
           <div class="qref">{p.ref}</div>
           <div class="stem" set:html={renderMath(p.stem)} />
+          {p.image && (
+            <div class="ws-visual">
+              <img src={p.image} alt={p.imageAlt ?? `Diagram for ${p.ref}`} loading="lazy" />
+            </div>
+          )}
           {p.table && (
             <div class="ws-table-wrap">
               <table class="ws-table">

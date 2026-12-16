@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340" role="img" aria-label="Graph of piecewise linear function f with vertices at (-4, -3), (-2, -1), (0, 3), and (4, 5)">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#1e293b" />
+    </marker>
+    <marker id="arrow-rev" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1.5 L 2 5 L 10 8.5 z" fill="#1e293b" />
+    </marker>
+    <marker id="curve-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#173f73" />
+    </marker>
+    <marker id="curve-arrow-rev" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1.5 L 2 5 L 10 8.5 z" fill="#173f73" />
+    </marker>
+  </defs>
+  <rect width="440" height="340" fill="#ffffff" rx="8" />
+    <line x1="42.0" y1="42" x2="42.0" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="77.6" y1="42" x2="77.6" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="113.2" y1="42" x2="113.2" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="148.8" y1="42" x2="148.8" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="184.4" y1="42" x2="184.4" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="220.0" y1="42" x2="220.0" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="255.6" y1="42" x2="255.6" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="291.2" y1="42" x2="291.2" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="326.8" y1="42" x2="326.8" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="362.4" y1="42" x2="362.4" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="398.0" y1="42" x2="398.0" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="280.0" x2="398.0" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="253.6" x2="398.0" y2="253.6" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="227.1" x2="398.0" y2="227.1" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="200.7" x2="398.0" y2="200.7" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="174.2" x2="398.0" y2="174.2" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="147.8" x2="398.0" y2="147.8" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="121.3" x2="398.0" y2="121.3" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="94.9" x2="398.0" y2="94.9" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="68.4" x2="398.0" y2="68.4" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="42.0" x2="398.0" y2="42.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="34" y1="174.2" x2="408" y2="174.2" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow-rev)" />
+  <text x="413" y="178.2" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-style="italic" font-weight="700" fill="#1e293b">x</text>
+  <line x1="220.0" y1="288" x2="220.0" y2="32" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow-rev)" />
+  <text x="220.0" y="27" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-style="italic" font-weight="700" fill="#1e293b">y</text>
+  <line x1="42.0" y1="171.2" x2="42.0" y2="177.2" stroke="#1e293b" stroke-width="1.2" />
+  <text x="42.0" y="189.2" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-5</text>
+  <line x1="77.6" y1="171.2" x2="77.6" y2="177.2" stroke="#1e293b" stroke-width="1.2" />
+  <text x="77.6" y="189.2" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-4</text>
+  <line x1="113.2" y1="171.2" x2="113.2" y2="177.2" stroke="#1e293b" stroke-width="1.2" />
+  <text x="113.2" y="189.2" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-3</text>
+  <line x1="148.8" y1="171.2" x2="148.8" y2="177.2" stroke="#1e293b" stroke-width="1.2" />
+  <text x="148.8" y="189.2" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-2</text>
+  <line x1="184.4" y1="171.2" x2="184.4" y2="177.2" stroke="#1e293b" stroke-width="1.2" />
+  <text x="184.4" y="189.2" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-1</text>
+  <line x1="255.6" y1="171.2" x2="255.6" y2="177.2" stroke="#1e293b" stroke-width="1.2" />
+  <text x="255.6" y="189.2" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">1</text>
+  <line x1="291.2" y1="171.2" x2="291.2" y2="177.2" stroke="#1e293b" stroke-width="1.2" />
+  <text x="291.2" y="189.2" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">2</text>
+  <line x1="326.8" y1="171.2" x2="326.8" y2="177.2" stroke="#1e293b" stroke-width="1.2" />
+  <text x="326.8" y="189.2" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">3</text>
+  <line x1="362.4" y1="171.2" x2="362.4" y2="177.2" stroke="#1e293b" stroke-width="1.2" />
+  <text x="362.4" y="189.2" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">4</text>
+  <line x1="398.0" y1="171.2" x2="398.0" y2="177.2" stroke="#1e293b" stroke-width="1.2" />
+  <text x="398.0" y="189.2" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">5</text>
+  <line x1="217.0" y1="280.0" x2="223.0" y2="280.0" stroke="#1e293b" stroke-width="1.2" />
+  <text x="213.0" y="284.0" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-4</text>
+  <line x1="217.0" y1="253.6" x2="223.0" y2="253.6" stroke="#1e293b" stroke-width="1.2" />
+  <text x="213.0" y="257.6" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-3</text>
+  <line x1="217.0" y1="227.1" x2="223.0" y2="227.1" stroke="#1e293b" stroke-width="1.2" />
+  <text x="213.0" y="231.1" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-2</text>
+  <line x1="217.0" y1="200.7" x2="223.0" y2="200.7" stroke="#1e293b" stroke-width="1.2" />
+  <text x="213.0" y="204.7" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-1</text>
+  <line x1="217.0" y1="147.8" x2="223.0" y2="147.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="213.0" y="151.8" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">1</text>
+  <line x1="217.0" y1="121.3" x2="223.0" y2="121.3" stroke="#1e293b" stroke-width="1.2" />
+  <text x="213.0" y="125.3" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">2</text>
+  <line x1="217.0" y1="94.9" x2="223.0" y2="94.9" stroke="#1e293b" stroke-width="1.2" />
+  <text x="213.0" y="98.9" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">3</text>
+  <line x1="217.0" y1="68.4" x2="223.0" y2="68.4" stroke="#1e293b" stroke-width="1.2" />
+  <text x="213.0" y="72.4" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">4</text>
+  <line x1="217.0" y1="42.0" x2="223.0" y2="42.0" stroke="#1e293b" stroke-width="1.2" />
+  <text x="213.0" y="46.0" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">5</text>
+  <text x="214.0" y="188.2" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">O</text>
+  <path d="M 77.60 253.56 L 148.80 200.67 L 220.00 94.89 L 362.40 42.00" fill="none" stroke="#173f73" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="77.6" cy="253.6" r="4.5" fill="#173f73" />
+  <circle cx="148.8" cy="200.7" r="4.5" fill="#173f73" />
+  <circle cx="220.0" cy="94.9" r="4.5" fill="#173f73" />
+  <circle cx="362.4" cy="42.0" r="4.5" fill="#173f73" />
+  <text x="220.0" y="328" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#1e293b">Graph of f</text>
+</svg>

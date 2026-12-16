@@ -1,0 +1,1151 @@
+{
+  "subject": "ap-precalculus",
+  "group": "Final Review",
+  "title": "Final Exam Worksheet",
+  "subtitle": "Units 1–2 comprehensive review (Topics 1.1–2.9): all 50 worksheet problems with expandable step-by-step solutions, plain-English explanations, and Unit 1–2 quick rules.",
+  "pill": "AP Precalculus · Final Review",
+  "badge": "Final Review · Units 1–2",
+  "order": 1,
+  "footer": "11th Grade Precalculus · Final Exam Worksheet (Units 1–2, Topics 1.1–2.9)",
+  "keyConcepts": [
+    {
+      "term": "Rate of Change & Concavity (Unit 1 Reference)",
+      "definition": "A function is <strong>increasing</strong> where its rate of change is positive and <strong>decreasing</strong> where its rate of change is negative. It is <strong>concave up</strong> where the rate of change is increasing (curves upward like a cup) and <strong>concave down</strong> where the rate of change is decreasing. Average rate of change on $[a, b]$ is $\\frac{f(b) - f(a)}{b - a}$."
+    },
+    {
+      "term": "Tables, Finite Differences & Polynomial Degree",
+      "definition": "Over equal-length input intervals ($\\Delta x$ constant): if output differences are increasing, the function can be <strong>concave up</strong>; if decreasing, <strong>concave down</strong>. If the $n$th differences are constant (and nonzero), the least possible polynomial degree is $n$."
+    },
+    {
+      "term": "Even & Odd Symmetry",
+      "definition": "An <strong>even</strong> function satisfies $f(-x) = f(x)$ ($y$-axis symmetry; opposite inputs give equal outputs). An <strong>odd</strong> function satisfies $f(-x) = -f(x)$ (origin symmetry; opposite inputs give opposite outputs)."
+    },
+    {
+      "term": "Rational Functions: Asymptotes, Holes & Zeros",
+      "definition": "Compare highest powers in numerator $N$ and denominator $D$: if $\\deg(N) < \\deg(D)$, HA is $y = 0$; if $\\deg(N) = \\deg(D)$, HA is the ratio of leading coefficients; if $\\deg(N) = \\deg(D) + 1$, use polynomial long division for a slant asymptote. Factors in $D$ that cancel completely create <strong>holes</strong>; factors still left in $D$ after canceling create <strong>vertical asymptotes</strong>; factors left only in $N$ give <strong>zeros</strong>."
+    },
+    {
+      "term": "Function Transformations $a\\,f(b(x - h)) + k$",
+      "definition": "Outside parameters ($a$, $k$) act vertically in order: $a$ scales $y$ by $a$ (reflecting over the $x$-axis if $a < 0$) and $+k$ shifts up $k$. Inside parameters ($b$, $h$) act horizontally in reverse: $b$ scales $x$ by $\\frac{1}{b}$ (reflecting over the $y$-axis if $b < 0$) and $x - h$ shifts right $h$."
+    },
+    {
+      "term": "Arithmetic & Geometric Sequences",
+      "definition": "Arithmetic sequences add a constant difference $d$: $a_n = a_k + d(n - k)$. Geometric sequences multiply by a constant ratio $r$: $g_n = g_k r^{n - k}$."
+    },
+    {
+      "term": "Exponential vs. Logarithmic Change & Exponent Rules",
+      "definition": "Exponential functions show proportional outputs over equal additive input steps; logarithmic functions show equal additive outputs over proportional input steps. Use $b^{cx} = (b^c)^x$ and $b^{x+k} = b^k \\cdot b^x$ to rewrite exponential forms."
+    },
+    {
+      "term": "Inverses, Compositions, Log Rules & Residuals",
+      "definition": "For composition $g(f(x))$, evaluate the inner function first; $f^{-1}(y) = x$ means $f(x) = y$. Use $\\log_b(ab) = \\log_b a + \\log_b b$ and $\\log_b(x^n) = n\\log_b x$. A residual is $\\text{actual} - \\text{predicted}$; a linear model is appropriate when the residual plot shows random scatter with no pattern."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Polynomial Graphs & Behavior (Questions 1–3)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 1",
+          "stem": "The polynomial $f$ is shown for $-5 \\le x \\le 5$. Local extrema occur at $x = -2$ and $x = 2$; an inflection point occurs at $x = 0$.<br>(a) Where is $f$ increasing?<br>(b) Where is $f$ concave down?",
+          "image": "/images/worksheets/ap-precalculus/final-exam-worksheet/q01-graph-f.svg",
+          "imageAlt": "Graph of polynomial f(x) on [-5, 5] with local maximum at x = -2, inflection point at x = 0, and local minimum at x = 2",
+          "answer": "(a) $(-5, -2)$ and $(2, 5)$ (or $[-5, -2]$ and $[2, 5]$); (b) $(-5, 0)$",
+          "steps": [
+            "<strong>Part (a) — Where $f$ is increasing:</strong> Read the graph from left to right and look for where the $y$-values go uphill. Starting at $x = -5$, the curve rises until it reaches the local maximum at $x = -2$. It then goes downhill from $x = -2$ to the local minimum at $x = 2$, and rises again from $x = 2$ to $x = 5$. So $f$ is increasing on $(-5, -2)$ and $(2, 5)$.",
+            "<strong>Part (b) — Where $f$ is concave down:</strong> A graph is concave down where it bends downward like an upside-down bowl (or where its slope is decreasing). From $x = -5$ up to the inflection point at $x = 0$, the graph bends downward around its peak at $x = -2$. At $x = 0$, the curvature switches to concave up (bowl opening upward) through $x = 2$ to $x = 5$. Thus $f$ is concave down on $(-5, 0)$."
+          ],
+          "tip": "Always check whether a question asks about the function itself (uphill = increasing, downhill = decreasing) or its curvature (upside-down bowl = concave down, right-side-up bowl = concave up). Inflection points mark where concavity switches."
+        },
+        {
+          "ref": "Question 2",
+          "stem": "The graph of $h$ has relative extrema at $x = -3$ and $x = 2$, and an inflection point at $x = -1$. State intervals where $h$ is:<br>(a) increasing and concave down;<br>(b) decreasing and concave up;<br>(c) decreasing at a decreasing rate;<br>(d) increasing at an increasing rate.",
+          "image": "/images/worksheets/ap-precalculus/final-exam-worksheet/q02-graph-h.svg",
+          "imageAlt": "Graph of h(x) with relative minimum at x = -3, inflection point at x = -1, and relative maximum at x = 2",
+          "answer": "(a) $(-1, 2)$; (b) $(-\\infty, -3)$; (c) $(2, \\infty)$; (d) $(-3, -1)$",
+          "steps": [
+            "First break the $x$-axis at the key $x$-values ($-3$, $-1$, $2$) and note both direction and concavity on each piece:<ul><li>On $(-\\infty, -3)$: going downhill (decreasing) and bending upward (concave up).</li><li>On $(-3, -1)$: going uphill (increasing) and bending upward (concave up).</li><li>On $(-1, 2)$: going uphill (increasing) and bending downward (concave down).</li><li>On $(2, \\infty)$: going downhill (decreasing) and bending downward (concave down).</li></ul>",
+            "<strong>(a) Increasing and concave down:</strong> Uphill and bending downward occurs on $(-1, 2)$.",
+            "<strong>(b) Decreasing and concave up:</strong> Downhill and bending upward occurs on $(-\\infty, -3)$.",
+            "<strong>(c) Decreasing at a decreasing rate:</strong> \"Decreasing\" means going downhill, and \"at a decreasing rate\" means the rate of change (slope) is decreasing—which is the definition of <strong>concave down</strong>. Downhill and concave down occurs on $(2, \\infty)$.",
+            "<strong>(d) Increasing at an increasing rate:</strong> \"Increasing\" means going uphill, and \"at an increasing rate\" means the slope is increasing—which is <strong>concave up</strong>. Uphill and concave up occurs on $(-3, -1)$."
+          ],
+          "tip": "Translate AP Precalculus phrasing directly: \"at an increasing rate\" = concave up; \"at a decreasing rate\" = concave down. You do not need to guess what \"faster\" or \"slower\" means—just match the concavity!"
+        },
+        {
+          "ref": "Question 3",
+          "stem": "For the graph of $k$ on $[-6, 6]$, points $A$, $B$, and $C$ are inflection points. True or false?<br>(a) The rate of change of $k$ is increasing on $(4, 6)$.<br>(b) $k$ increases at a decreasing rate on $(2, 4)$.<br>(c) $k$ increases on $(-6, -4)$ and $(4, 6)$.",
+          "image": "/images/worksheets/ap-precalculus/final-exam-worksheet/q03-graph-k.svg",
+          "imageAlt": "Graph of k(x) on [-6, 6] with inflection points labeled A, B, and C",
+          "answer": "(a) True; (b) False; (c) True",
+          "steps": [
+            "<strong>(a) True:</strong> \"The rate of change of $k$ is increasing\" means $k$ is <strong>concave up</strong>. After inflection point $C$ (at $x = 2$), the graph forms an upward-opening bowl around the local minimum at $x = 4$, so $k$ is concave up on $(2, 6)$, and therefore also on $(4, 6)$.",
+            "<strong>(b) False:</strong> On $(2, 4)$, the graph of $k$ is going <strong>downhill</strong> (decreasing toward the local minimum at $x = 4$), not increasing. Furthermore, because $(2, 4)$ is after inflection point $C$, the graph is concave up (its rate of change is increasing). Both parts of the statement fail.",
+            "<strong>(c) True:</strong> Reading left to right, the graph rises from $x = -6$ to the peak near $x = -4$ (specifically on $(-6, -4)$), and rises again from the valley at $x = 4$ to $x = 6$. Thus $k$ is increasing on both $(-6, -4)$ and $(4, 6)$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Rates of Change, Concavity & Degree (Questions 4–8)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 4",
+          "stem": "Find the average rate of change of $f(x) = 2x^3 - x + 1$ on $[1, 2]$.",
+          "answer": "$13$",
+          "steps": [
+            "Use the average rate of change formula on $[a, b] = [1, 2]$:$$\\text{AROC} = \\frac{f(2) - f(1)}{2 - 1}$$",
+            "Evaluate $f(2)$ and $f(1)$:$$f(2) = 2(2)^3 - 2 + 1 = 16 - 2 + 1 = 15$$ $$f(1) = 2(1)^3 - 1 + 1 = 2 - 1 + 1 = 2$$",
+            "Divide the change in output by the change in input:$$\\text{AROC} = \\frac{15 - 2}{2 - 1} = \\frac{13}{1} = 13$$"
+          ]
+        },
+        {
+          "ref": "Question 5",
+          "stem": "Find the average rate of change of each function over the indicated interval.<br>(a) $g(x) = \\begin{cases} 4 - 2x & \\text{if } x < 3 \\\\ x^2 + 2 & \\text{if } x \\ge 3 \\end{cases}$ on $[-1, 4]$.<br>(b) $k$ on $[-2, 1]$, using the table.",
+          "table": {
+            "headers": [
+              "$x$",
+              "$-2$",
+              "$0$",
+              "$1$",
+              "$5$"
+            ],
+            "rows": [
+              {
+                "header": "$k(x)$",
+                "cells": [
+                  "$8$",
+                  "$-3$",
+                  "$4$",
+                  "$7$"
+                ]
+              }
+            ]
+          },
+          "answer": "(a) $\\frac{12}{5}$ (or $2.4$); (b) $-\\frac{4}{3}$",
+          "steps": [
+            "<strong>Part (a):</strong> Average rate of change only depends on the two endpoints, $x = -1$ and $x = 4$.",
+            "Since $-1 < 3$, use the top branch for $g(-1)$: $g(-1) = 4 - 2(-1) = 4 + 2 = 6$.",
+            "Since $4 \\ge 3$, use the bottom branch for $g(4)$: $g(4) = 4^2 + 2 = 16 + 2 = 18$.",
+            "Compute the slope between $(-1, 6)$ and $(4, 18)$:$$\\frac{g(4) - g(-1)}{4 - (-1)} = \\frac{18 - 6}{5} = \\frac{12}{5} = 2.4$$",
+            "<strong>Part (b):</strong> Read $k(-2) = 8$ and $k(1) = 4$ directly from the table, then compute the slope on $[-2, 1]$:$$\\frac{k(1) - k(-2)}{1 - (-2)} = \\frac{4 - 8}{3} = -\\frac{4}{3}$$"
+          ],
+          "tip": "For a piecewise function, you do not need to split the interval when finding average rate of change—only the outputs at the two endpoints matter."
+        },
+        {
+          "ref": "Question 6",
+          "stem": "Could $g$ be concave up, concave down, or neither? Explain.",
+          "table": {
+            "headers": [
+              "$x$",
+              "$0$",
+              "$2$",
+              "$4$",
+              "$6$",
+              "$8$"
+            ],
+            "rows": [
+              {
+                "header": "$g(x)$",
+                "cells": [
+                  "$-3$",
+                  "$1$",
+                  "$7$",
+                  "$11$",
+                  "$15$"
+                ]
+              }
+            ]
+          },
+          "answer": "Neither",
+          "steps": [
+            "Check that the input values are evenly spaced: $x$ increases by $2$ each step ($0 \\to 2 \\to 4 \\to 6 \\to 8$).",
+            "Find the consecutive differences in $g(x)$ (or rates of change over each interval of width $2$):$$1 - (-3) = 4, \\quad 7 - 1 = 6, \\quad 11 - 7 = 4, \\quad 15 - 11 = 4$$",
+            "Notice that the output changes go from $+4$ up to $+6$, then back down to $+4$ and stay at $+4$.",
+            "Because the differences neither consistently increase (required for concave up) nor consistently decrease (required for concave down), $g$ is <strong>neither</strong> concave up nor concave down on $[0, 8]$."
+          ]
+        },
+        {
+          "ref": "Question 7",
+          "stem": "Could $h$ be concave up, concave down, or neither? Explain.",
+          "table": {
+            "headers": [
+              "$x$",
+              "$-3$",
+              "$0$",
+              "$3$",
+              "$6$",
+              "$9$"
+            ],
+            "rows": [
+              {
+                "header": "$h(x)$",
+                "cells": [
+                  "$-10$",
+                  "$-3$",
+                  "$2$",
+                  "$4$",
+                  "$5$"
+                ]
+              }
+            ]
+          },
+          "answer": "Concave down",
+          "steps": [
+            "Check that the $x$-values are evenly spaced: each step adds $3$ ($-3 \\to 0 \\to 3 \\to 6 \\to 9$).",
+            "Compute the first differences in $h(x)$:$$-3 - (-10) = 7, \\quad 2 - (-3) = 5, \\quad 4 - 2 = 2, \\quad 5 - 4 = 1$$",
+            "The output changes are $7, 5, 2, 1$, which are strictly <strong>decreasing</strong> over equal-length input intervals (so the average rates of change $\\frac{7}{3}, \\frac{5}{3}, \\frac{2}{3}, \\frac{1}{3}$ are decreasing).",
+            "Therefore, $h$ could be <strong>concave down</strong>."
+          ]
+        },
+        {
+          "ref": "Question 8",
+          "stem": "Determine the least possible degree of the polynomial $g$. Show finite differences.",
+          "table": {
+            "headers": [
+              "$x$",
+              "$0$",
+              "$2$",
+              "$4$",
+              "$6$",
+              "$8$",
+              "$10$"
+            ],
+            "rows": [
+              {
+                "header": "$g(x)$",
+                "cells": [
+                  "$12$",
+                  "$8$",
+                  "$6$",
+                  "$6$",
+                  "$8$",
+                  "$12$"
+                ]
+              }
+            ]
+          },
+          "answer": "Degree $2$ (quadratic)",
+          "steps": [
+            "Verify the $x$-values are evenly spaced ($\\Delta x = 2$).",
+            "Compute the <strong>first differences</strong> $\\Delta^1 g$:$$8 - 12 = -4, \\quad 6 - 8 = -2, \\quad 6 - 6 = 0, \\quad 8 - 6 = 2, \\quad 12 - 8 = 4$$",
+            "Since the first differences ($-4, -2, 0, 2, 4$) are not constant, compute the <strong>second differences</strong> $\\Delta^2 g$:$$-2 - (-4) = 2, \\quad 0 - (-2) = 2, \\quad 2 - 0 = 2, \\quad 4 - 2 = 2$$",
+            "Because the <strong>second differences</strong> are constant and nonzero ($2$), the least possible degree of the polynomial $g$ is $2$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Symmetry & Rational Function Foundations (Questions 9–13)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 9",
+          "stem": "Determine whether each function is even, odd, or neither.<br>(a) $y = 2x^3 - 3x + 9$<br>(b) $f(x) = x^4 - 3$<br>(c) $g(x) = -6x^5 + 2x^3 - x$",
+          "answer": "(a) Neither; (b) Even; (c) Odd",
+          "steps": [
+            "<strong>(a) $y = 2x^3 - 3x + 9$:</strong> Replace $x$ with $-x$: $y(-x) = 2(-x)^3 - 3(-x) + 9 = -2x^3 + 3x + 9$. This is neither equal to the original $2x^3 - 3x + 9$ (even) nor its opposite $-2x^3 + 3x - 9$ (odd) because the constant $+9$ ($9x^0$) stays positive. So it is <strong>neither</strong>.",
+            "<strong>(b) $f(x) = x^4 - 3$:</strong> Evaluate $f(-x) = (-x)^4 - 3 = x^4 - 3 = f(x)$. Since $f(-x) = f(x)$, $f$ is <strong>even</strong>.",
+            "<strong>(c) $g(x) = -6x^5 + 2x^3 - x$:</strong> Evaluate $g(-x) = -6(-x)^5 + 2(-x)^3 - (-x) = 6x^5 - 2x^3 + x = -(-6x^5 + 2x^3 - x) = -g(x)$. Since $g(-x) = -g(x)$, $g$ is <strong>odd</strong>."
+          ],
+          "tip": "For polynomials, a nonzero constant term behaves like $cx^0$ (an even power). A polynomial with both odd powers and a nonzero constant like $+9$ is always <strong>neither</strong> even nor odd."
+        },
+        {
+          "ref": "Question 10",
+          "stem": "The polynomial $k$ is even and the polynomial $p$ is odd.<br>(a) Find $a$ and $b$.<br>(b) Find $k(2) + p(-2)$.",
+          "table": {
+            "headers": [
+              "$x$",
+              "$-3$",
+              "$-2$",
+              "$1$",
+              "$3$",
+              "$6$"
+            ],
+            "rows": [
+              {
+                "header": "$k(x)$",
+                "cells": [
+                  "$8$",
+                  "$-6$",
+                  "$4$",
+                  "$a$",
+                  "$-1$"
+                ]
+              },
+              {
+                "header": "$x$",
+                "cells": [
+                  "$-5$",
+                  "$-4$",
+                  "$-3$",
+                  "$2$",
+                  "$b$"
+                ]
+              },
+              {
+                "header": "$p(x)$",
+                "cells": [
+                  "$4$",
+                  "$-3$",
+                  "$2$",
+                  "$7$",
+                  "$3$"
+                ]
+              }
+            ]
+          },
+          "answer": "(a) $a = 8$ and $b = 4$; (b) $-13$",
+          "steps": [
+            "<strong>Part (a) — Find $a$:</strong> Since $k$ is <strong>even</strong>, $k(-x) = k(x)$. Looking at $x = -3$, the table gives $k(-3) = 8$, so $a = k(3) = k(-3) = 8$.",
+            "<strong>Part (a) — Find $b$:</strong> Since $p$ is <strong>odd</strong>, $p(-x) = -p(x)$. The table gives $p(-4) = -3$, so $p(4) = -p(-4) = -(-3) = 3$. Looking at the column where $p(b) = 3$, we get $b = 4$.",
+            "<strong>Part (b) — Find $k(2) + p(-2)$:</strong><ul><li>Because $k$ is even, $k(2) = k(-2) = -6$.</li><li>Because $p$ is odd, $p(-2) = -p(2) = -7$.</li></ul>Add them together:$$k(2) + p(-2) = -6 + (-7) = -13$$"
+          ]
+        },
+        {
+          "ref": "Question 11",
+          "stem": "For each rational function, identify whether it has a horizontal asymptote, slant asymptote, or neither.<br>(a) $\\frac{2x^2 - 3x + 1}{x^3 + 1}$<br>(b) $\\frac{x^2 + x - 5}{3x^2 - 2x + 1}$<br>(c) $\\frac{x^3 + 4x^2 + 5x - 6}{3x^2 - 7}$<br>(d) $\\frac{-2x^4 + 3x^2 + 8}{x^2 - 6x - 11}$",
+          "answer": "(a) Horizontal asymptote ($y = 0$); (b) Horizontal asymptote ($y = \\frac{1}{3}$); (c) Slant asymptote ($y = \\frac{1}{3}x + \\frac{4}{3}$); (d) Neither",
+          "steps": [
+            "Compare the degree of the numerator ($N$) to the degree of the denominator ($D$):",
+            "<strong>(a)</strong> $\\deg(N) = 2 < \\deg(D) = 3$ (bottom heavy): has a <strong>horizontal asymptote</strong> at $y = 0$.",
+            "<strong>(b)</strong> $\\deg(N) = 2 = \\deg(D) = 2$ (same degree): has a <strong>horizontal asymptote</strong> at the ratio of leading coefficients, $y = \\frac{1}{3}$.",
+            "<strong>(c)</strong> $\\deg(N) = 3$ and $\\deg(D) = 2$, so $\\deg(N) = \\deg(D) + 1$ (top heavy by exactly $1$): has a <strong>slant asymptote</strong> (dividing $x^3 + 4x^2 + 5x - 6$ by $3x^2 - 7$ gives $y = \\frac{1}{3}x + \\frac{4}{3}$).",
+            "<strong>(d)</strong> $\\deg(N) = 4$ and $\\deg(D) = 2$, so $\\deg(N) \\ge \\deg(D) + 2$: has <strong>neither</strong> a horizontal nor a slant asymptote (end behavior follows $y = -2x^2$)."
+          ]
+        },
+        {
+          "ref": "Question 12",
+          "stem": "Solve the inequality. Write your answer in interval notation.$$\\frac{x - 2}{x + 3} \\le 0$$",
+          "answer": "$(-3, 2]$",
+          "steps": [
+            "Find the critical values where the numerator or denominator equals $0$:<ul><li>Numerator $x - 2 = 0 \\implies x = 2$ (included because $\\le 0$ allows equality to $0$).</li><li>Denominator $x + 3 = 0 \\implies x = -3$ (always excluded because division by $0$ is undefined).</li></ul>",
+            "Test the three intervals $(-\\infty, -3)$, $(-3, 2)$, and $(2, \\infty)$:<ul><li>$x = -4$: $\\frac{-6}{-1} = +6 > 0$ (false)</li><li>$x = 0$: $\\frac{-2}{3} < 0$ (true)</li><li>$x = 3$: $\\frac{1}{6} > 0$ (false)</li></ul>",
+            "Combining the valid region $(-3, 2)$ with the included endpoint $x = 2$ (and excluding $x = -3$) gives $(-3, 2]$."
+          ],
+          "tip": "Never put a square bracket on a vertical asymptote (a zero of the denominator)! Even with $\\le$ or $\\ge$, denominator zeros always use parentheses."
+        },
+        {
+          "ref": "Question 13",
+          "stem": "Solve the inequality. Write your answer in interval notation.$$\\frac{x^2 + 3x - 28}{x^2 - 9x} < 0$$",
+          "answer": "$(-7, 0) \\cup (4, 9)$",
+          "steps": [
+            "Factor both the numerator and denominator completely:$$\\frac{(x + 7)(x - 4)}{x(x - 9)} < 0$$",
+            "List all boundary points (all excluded because the inequality is strict $<$): $x = -7, 0, 4, 9$.",
+            "Build a sign chart using one test value per interval (all four factors have multiplicity $1$, so signs alternate):<ul><li>$x = 10$ (far right): $\\frac{(+)(+)}{(+)(+)} = +$</li><li>$x = 5$ on $(4, 9)$: $\\frac{(+)(+)}{(+)(-)} = -$ (valid)</li><li>$x = 1$ on $(0, 4)$: $\\frac{(+)(-)}{(+)(-)} = +$</li><li>$x = -1$ on $(-7, 0)$: $\\frac{(+)(-)}{(-)(-)} = -$ (valid)</li><li>$x = -8$ on $(-\\infty, -7)$: $\\frac{(-)(-)}{(-)(-)} = +$</li></ul>",
+            "Select the intervals where the fraction is negative ($< 0$): $(-7, 0) \\cup (4, 9)$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Rational Functions: Holes & Asymptotes (Questions 14–18)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 14",
+          "stem": "Identify and label every $x$-value where the graph has a hole or vertical asymptote.$$f(x) = \\frac{3x(x - 6)(x + 4)}{(x - 1)(x + 4)}$$",
+          "answer": "Hole at $x = -4$; Vertical asymptote at $x = 1$",
+          "steps": [
+            "Look at the factors that make the denominator zero: $x = 1$ and $x = -4$.",
+            "The factor $(x + 4)$ appears in both the numerator and the denominator with multiplicity $1$, so it cancels completely from the denominator. That creates a <strong>hole</strong> at $x = -4$.",
+            "The factor $(x - 1)$ remains in the denominator after simplifying, so $x = 1$ is a <strong>vertical asymptote</strong>."
+          ]
+        },
+        {
+          "ref": "Question 15",
+          "stem": "Identify and label every $x$-value where the graph has a hole or vertical asymptote.$$g(x) = \\frac{(x - 3)(x + 2)}{(x - 3)^2(x - 8)}$$",
+          "answer": "No holes; Vertical asymptotes at $x = 3$ and $x = 8$",
+          "steps": [
+            "Cancel the common factor $(x - 3)$ once from the numerator and denominator:$$g(x) = \\frac{x + 2}{(x - 3)(x - 8)}, \\quad x \\neq 3$$",
+            "Notice that $(x - 3)$ still remains in the denominator! Because the denominator's multiplicity ($2$) is greater than the numerator's multiplicity ($1$), the factor did not cancel completely out of the denominator.",
+            "Therefore, both $x = 3$ and $x = 8$ are <strong>vertical asymptotes</strong>, and there are no holes."
+          ],
+          "tip": "A factor creates a hole ONLY if it cancels completely out of the denominator (numerator multiplicity $\\ge$ denominator multiplicity). If any copy of $(x - c)$ survives in the denominator, $x = c$ is a vertical asymptote."
+        },
+        {
+          "ref": "Question 16",
+          "stem": "Identify and label every $x$-value where the graph has a hole or vertical asymptote.$$k(x) = \\frac{x^2 - 4x - 12}{x^2 - 12x + 36}$$",
+          "answer": "No holes; Vertical asymptote at $x = 6$",
+          "steps": [
+            "Factor the numerator and denominator:$$k(x) = \\frac{(x - 6)(x + 2)}{(x - 6)^2}$$",
+            "Cancel one $(x - 6)$ factor to get $\\frac{x + 2}{x - 6}$ (for $x \\neq 6$).",
+            "Because one factor of $(x - 6)$ still remains in the denominator, $x = 6$ is a <strong>vertical asymptote</strong> (not a hole)."
+          ]
+        },
+        {
+          "ref": "Question 17",
+          "stem": "Write the equation of the horizontal or slant asymptote.$$f(x) = \\frac{x^2 + 4x - 11}{3x^2 - 2x + 3}$$",
+          "answer": "$y = \\frac{1}{3}$",
+          "steps": [
+            "Compare the highest powers in the numerator and denominator: both have degree $2$ ($x^2$ and $3x^2$).",
+            "When degrees are equal, the horizontal asymptote is the ratio of the leading coefficients:$$y = \\frac{1}{3}$$"
+          ]
+        },
+        {
+          "ref": "Question 18",
+          "stem": "Write the equation of the horizontal or slant asymptote.$$h(x) = \\frac{4x^2 - 3x + 5}{x + 2}$$",
+          "answer": "$y = 4x - 11$",
+          "steps": [
+            "The numerator has degree $2$ and the denominator has degree $1$ (exactly $1$ higher), so $h$ has a slant asymptote.",
+            "Perform polynomial or synthetic division dividing $4x^2 - 3x + 5$ by $x + 2$ (using root $x = -2$):<ul><li>Bring down $4$.</li><li>Multiply $4(-2) = -8$, add to $-3$ to get $-11$.</li><li>Multiply $-11(-2) = 22$, add to $5$ to get remainder $27$.</li></ul>",
+            "So $h(x) = 4x - 11 + \\frac{27}{x + 2}$. As $|x| \\to \\infty$, the remainder term $\\frac{27}{x + 2} \\to 0$, leaving the slant asymptote $y = 4x - 11$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Rational Graphs & Transformations (Questions 19–23)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 19",
+          "stem": "Which expression could represent the graph of $f$?",
+          "image": "/images/worksheets/ap-precalculus/final-exam-worksheet/q19-graph-rational.svg",
+          "imageAlt": "Graph of rational function f(x) with vertical asymptote at x = 2, horizontal asymptote at y = 1, x-intercept at (-1, 0), and a hole at (5, 2)",
+          "options": [
+            {
+              "label": "A",
+              "text": "$\\frac{(x + 1)(x - 2)}{(x - 2)(x - 5)}$"
+            },
+            {
+              "label": "B",
+              "text": "$\\frac{(x + 1)(x - 5)}{(x - 2)(x - 5)}$"
+            },
+            {
+              "label": "C",
+              "text": "$\\frac{(x - 1)(x + 5)}{(x + 2)(x + 5)}$"
+            },
+            {
+              "label": "D",
+              "text": "$\\frac{(x + 1)(x - 5)}{(x - 1)(x - 2)}$"
+            }
+          ],
+          "answer": "B — $\\frac{(x + 1)(x - 5)}{(x - 2)(x - 5)}$",
+          "steps": [
+            "Read the three key features from the graph of $f$:<ul><li><strong>$x$-intercept (zero):</strong> crosses at $x = -1$, so $(x + 1)$ must be an un-canceled factor in the numerator.</li><li><strong>Vertical asymptote:</strong> vertical line at $x = 2$, so $(x - 2)$ must remain in the denominator.</li><li><strong>Hole:</strong> open circle at $(5, 2)$, so $(x - 5)$ must appear in <em>both</em> the numerator and denominator and cancel out.</li></ul>",
+            "Putting those factors together gives $f(x) = \\frac{(x + 1)(x - 5)}{(x - 2)(x - 5)}$, which matches choice <strong>B</strong>.",
+            "Quick check on the hole's $y$-value: after canceling $(x - 5)$, $\\frac{5 + 1}{5 - 2} = \\frac{6}{3} = 2$, matching the open circle at $(5, 2)$."
+          ]
+        },
+        {
+          "ref": "Question 20",
+          "stem": "Let $r(x) = \\frac{x^2 + x - 6}{x^3 - 5x^2 + 6x}$. Which values are zeros of $r$?",
+          "options": [
+            {
+              "label": "A",
+              "text": "$x = 2$ only"
+            },
+            {
+              "label": "B",
+              "text": "$x = -3$ only"
+            },
+            {
+              "label": "C",
+              "text": "$x = 0$ and $x = 3$ only"
+            },
+            {
+              "label": "D",
+              "text": "$x = 0, 2, 3$"
+            }
+          ],
+          "answer": "B — $x = -3$ only",
+          "steps": [
+            "Factor the numerator and denominator completely:$$r(x) = \\frac{(x + 3)(x - 2)}{x(x^2 - 5x + 6)} = \\frac{(x + 3)(x - 2)}{x(x - 3)(x - 2)}$$",
+            "Cancel the common factor $(x - 2)$, which is a <strong>hole</strong> at $x = 2$ (so $x = 2$ is undefined, NOT a zero).",
+            "The remaining factors in the denominator give vertical asymptotes at $x = 0$ and $x = 3$ (also undefined).",
+            "Only $x = -3$ makes the numerator $0$ without making the denominator $0$, so the only zero of $r$ is $x = -3$ (choice <strong>B</strong>)."
+          ]
+        },
+        {
+          "ref": "Question 21",
+          "stem": "Let $g(x) = 3f(x - 2)$. Describe the transformations of $f$ that result in $g$.",
+          "answer": "Vertical dilation by a factor of $3$ and horizontal translation right $2$ units",
+          "steps": [
+            "The coefficient $3$ outside $f$ multiplies every output by $3$, producing a <strong>vertical dilation by a factor of $3$</strong>.",
+            "Inside the parentheses, $x - 2$ replaces $x$, which shifts every input in the positive direction—a <strong>horizontal translation right $2$ units</strong>."
+          ],
+          "tip": "Watch out for the sign inside $f(x - h)$! Subtracting $2$ inside moves the graph <strong>right</strong> $2$ units (since $x = 2$ makes $x - 2 = 0$), not left."
+        },
+        {
+          "ref": "Question 22",
+          "stem": "Let $n(x) = -2m(-x)$. Describe the transformations of $m$ that result in $n$.",
+          "answer": "Vertical dilation by a factor of $2$, reflection over the $x$-axis, and reflection over the $y$-axis",
+          "steps": [
+            "The negative sign outside ($-m(\\dots)$) negates every $y$-value, causing a <strong>reflection over the $x$-axis</strong> ($y = 0$).",
+            "The factor $2$ outside scales every $y$-value by $2$, causing a <strong>vertical dilation by a factor of $2$</strong>.",
+            "The negative sign inside ($-x$) negates every $x$-value, causing a <strong>reflection over the $y$-axis</strong> ($x = 0$)."
+          ]
+        },
+        {
+          "ref": "Question 23",
+          "stem": "Let $g(x) = f(3x) + 2$. Using the table, find (a) $g(3)$ and (b) $g(-1)$.",
+          "table": {
+            "headers": [
+              "$x$",
+              "$-9$",
+              "$-3$",
+              "$-1$",
+              "$0$",
+              "$3$",
+              "$6$",
+              "$9$"
+            ],
+            "rows": [
+              {
+                "header": "$f(x)$",
+                "cells": [
+                  "$2$",
+                  "$-1$",
+                  "$4$",
+                  "$3$",
+                  "$-2$",
+                  "$5$",
+                  "$-6$"
+                ]
+              }
+            ]
+          },
+          "answer": "(a) $-4$; (b) $1$",
+          "steps": [
+            "<strong>(a)</strong> Substitute $x = 3$: $g(3) = f(3 \\cdot 3) + 2 = f(9) + 2$. From the table, $f(9) = -6$, so $g(3) = -6 + 2 = -4$.",
+            "<strong>(b)</strong> Substitute $x = -1$: $g(-1) = f(3 \\cdot (-1)) + 2 = f(-3) + 2$. From the table, $f(-3) = -1$, so $g(-1) = -1 + 2 = 1$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Graphical Transformations (Questions 24–26)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 24",
+          "stem": "The graph of $h$ is horizontally dilated by a factor of $\\frac{1}{2}$, vertically dilated by a factor of $3$, then translated vertically by $-5$ units. If $k(x) = a\\,h(bx) + c$, find $a$, $b$, and $c$.",
+          "answer": "$a = 3$, $b = 2$, $c = -5$ (so $k(x) = 3h(2x) - 5$)",
+          "steps": [
+            "A vertical dilation by a factor of $3$ sets the outside multiplier $a = 3$.",
+            "A horizontal dilation by a factor of $\\frac{1}{2}$ uses the reciprocal inside $h$: $b = \\frac{1}{1/2} = 2$.",
+            "A vertical translation by $-5$ units (down $5$) sets the constant term $c = -5$."
+          ]
+        },
+        {
+          "ref": "Question 25",
+          "stem": "The graph of $f$ consists of three line segments, with $-4 \\le x \\le 4$. Find the transformed endpoints and sketch description for $g(x) = f(x + 1) - 2$.",
+          "image": "/images/worksheets/ap-precalculus/final-exam-worksheet/q25-graph-f.svg",
+          "imageAlt": "Graph of piecewise linear function f with vertices at (-4, -3), (-1, 1), (2, -1), and (4, 3)",
+          "answer": "Vertices: $(-5, -5)$, $(-2, -1)$, $(1, -3)$, and $(3, 1)$ (domain $-5 \\le x \\le 3$)",
+          "steps": [
+            "Read the four corner points of $f$ from the graph: $(-4, -3)$, $(-1, 1)$, $(2, -1)$, and $(4, 3)$.",
+            "The transformation $g(x) = f(x + 1) - 2$ shifts the graph <strong>left $1$ unit</strong> and <strong>down $2$ units</strong>, applying the rule $(x, y) \\mapsto (x - 1, y - 2)$.",
+            "Transform each vertex:<ul><li>$(-4, -3) \\to (-5, -5)$</li><li>$(-1, 1) \\to (-2, -1)$</li><li>$(2, -1) \\to (1, -3)$</li><li>$(4, 3) \\to (3, 1)$</li></ul>",
+            "Connect those four new points with three straight segments in order."
+          ]
+        },
+        {
+          "ref": "Question 26",
+          "stem": "The graph of $f$ consists of three line segments, with $-3 \\le x \\le 4$. Find the transformed endpoints and sketch description for $k(x) = -2f(x + 3) + 1$.",
+          "image": "/images/worksheets/ap-precalculus/final-exam-worksheet/q26-graph-f.svg",
+          "imageAlt": "Graph of piecewise linear function f with vertices at (-3, 3), (-1, 3), (1, -2), and (4, 1)",
+          "answer": "Vertices: $(-6, -5)$, $(-4, -5)$, $(-2, 5)$, and $(1, -1)$ (domain $-6 \\le x \\le 1$)",
+          "steps": [
+            "Read the four corner points of $f$ from the graph: $(-3, 3)$, $(-1, 3)$, $(1, -2)$, and $(4, 1)$.",
+            "Identify the coordinate rule from $k(x) = -2f(x + 3) + 1$:<ul><li>Inside $+3$: shift left $3$ ($x \\mapsto x - 3$).</li><li>Outside $-2f(\\dots) + 1$: reflect over the $x$-axis, stretch vertically by $2$, and shift up $1$ ($y \\mapsto -2y + 1$).</li></ul>",
+            "Transform each vertex using $(x, y) \\mapsto (x - 3, -2y + 1)$:<ul><li>$(-3, 3) \\to (-3 - 3, -2(3) + 1) = (-6, -5)$</li><li>$(-1, 3) \\to (-1 - 3, -2(3) + 1) = (-4, -5)$</li><li>$(1, -2) \\to (1 - 3, -2(-2) + 1) = (-2, 5)$</li><li>$(4, 1) \\to (4 - 3, -2(1) + 1) = (1, -1)$</li></ul>",
+            "Connect the four transformed vertices in order with line segments."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Domain, Range, Regression & Sequences (Questions 27–30)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 27",
+          "stem": "Find the domain and range of each transformed function.<br>(a) $k$: domain $[-4, 8]$, range $[-7, 3]$; $r(x) = 2k\\left(\\frac{x}{3}\\right) + 1$.<br>(b) $f$: domain $[-10, 0]$, range $[-8, 6]$; $p(x) = -3f(2x)$.",
+          "answer": "(a) Domain: $[-12, 24]$, Range: $[-13, 7]$; (b) Domain: $[-5, 0]$, Range: $[-18, 24]$",
+          "steps": [
+            "<strong>Part (a):</strong><ul><li><strong>Domain:</strong> Place the inside expression $\\frac{x}{3}$ between the original domain bounds: $-4 \\le \\frac{x}{3} \\le 8$. Multiply all parts by $3$: $-12 \\le x \\le 24$, giving $[-12, 24]$.</li><li><strong>Range:</strong> Apply $y \\mapsto 2y + 1$ to the original range endpoints: $2(-7) + 1 = -13$ and $2(3) + 1 = 7$, giving $[-13, 7]$.</li></ul>",
+            "<strong>Part (b):</strong><ul><li><strong>Domain:</strong> Solve $-10 \\le 2x \\le 0$. Divide by $2$: $-5 \\le x \\le 0$, giving $[-5, 0]$.</li><li><strong>Range:</strong> Apply $y \\mapsto -3y$ to the original range endpoints: $-3(-8) = 24$ and $-3(6) = -18$. Write from least to greatest: $[-18, 24]$.</li></ul>"
+          ],
+          "tip": "Whenever a vertical multiplier is negative (like $-3$), it reverses the order of the range endpoints—always write the final interval from smallest to largest!"
+        },
+        {
+          "ref": "Question 28",
+          "stem": "<strong>Calculator active.</strong> Use the seven ordered pairs.<br>(a) Which model best fits: linear, quadratic, or cubic? Explain.<br>(b) Write the regression equation.<br>(c) Find the residual when $x = 6.1$.",
+          "table": {
+            "headers": [
+              "$x$",
+              "$0$",
+              "$2.5$",
+              "$4.1$",
+              "$5$",
+              "$6.1$",
+              "$7.5$",
+              "$10$"
+            ],
+            "rows": [
+              {
+                "header": "$y$",
+                "cells": [
+                  "$40$",
+                  "$11.5$",
+                  "$3.4$",
+                  "$2.1$",
+                  "$3.7$",
+                  "$11.25$",
+                  "$39.5$"
+                ]
+              }
+            ]
+          },
+          "answer": "(a) Quadratic; (b) $y = 1.509x^2 - 15.138x + 39.997$; (c) $-0.086$",
+          "steps": [
+            "<strong>(a) Best model:</strong> Notice the outputs decrease symmetrically from $40$ (at $x = 0$) down to a single minimum near $2.1$ (at $x = 5$) and then rise symmetrically back to $39.5$ (at $x = 10$). This single-turning-point U-shape fits a <strong>quadratic</strong> model ($R^2 \\approx 0.99998$). A linear model cannot curve ($R^2 \\approx 0.0003$), and a cubic model adds no meaningful improvement over the quadratic.",
+            "<strong>(b) Regression equation:</strong> Running <code>QuadReg</code> on a graphing calculator yields:$$y \\approx 1.509x^2 - 15.138x + 39.997$$",
+            "<strong>(c) Residual at $x = 6.1$:</strong> First compute the predicted value using the unrounded regression model:$$\\hat{y}(6.1) \\approx 1.5085(6.1)^2 - 15.1383(6.1) + 39.9973 \\approx 3.786$$Then subtract $\\text{actual} - \\text{predicted}$:$$\\text{Residual} = 3.7 - 3.786 = -0.086$$"
+          ]
+        },
+        {
+          "ref": "Question 29",
+          "stem": "Write an equation for the arithmetic sequence with $a_4 = 7$ and $a_9 = -3$. Then find the $11$th term.",
+          "answer": "$a_n = 7 - 2(n - 4)$ (or $a_n = -2n + 15$), and $a_{11} = -7$",
+          "steps": [
+            "Find the common difference $d$ using the $k$th-term slope formula:$$d = \\frac{a_9 - a_4}{9 - 4} = \\frac{-3 - 7}{5} = \\frac{-10}{5} = -2$$",
+            "Write the $n$th-term equation anchored at $k = 4$ ($a_4 = 7$):$$a_n = 7 - 2(n - 4)$$(Simplified, this is $a_n = -2n + 15$.)",
+            "Substitute $n = 11$:$$a_{11} = 7 - 2(11 - 4) = 7 - 14 = -7$$"
+          ]
+        },
+        {
+          "ref": "Question 30",
+          "stem": "Write an equation for the geometric sequence with $g_3 = 12$ and $g_6 = 1.5$. Then find the $8$th term.",
+          "answer": "$g_n = 12\\left(\\frac{1}{2}\\right)^{n - 3}$, and $g_8 = \\frac{3}{8}$ (or $0.375$)",
+          "steps": [
+            "Use $g_6 = g_3 r^{6 - 3}$ to find the common ratio $r$:$$1.5 = 12r^3 \\implies r^3 = \\frac{1.5}{12} = \\frac{1}{8} \\implies r = \\frac{1}{2}$$",
+            "Write the $n$th-term equation anchored at $k = 3$ ($g_3 = 12$):$$g_n = 12\\left(\\frac{1}{2}\\right)^{n - 3}$$(Equivalently, $g_n = 48\\left(\\frac{1}{2}\\right)^{n - 1}$.)",
+            "Substitute $n = 8$:$$g_8 = 12\\left(\\frac{1}{2}\\right)^{8 - 3} = 12\\left(\\frac{1}{32}\\right) = \\frac{12}{32} = \\frac{3}{8} = 0.375$$"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sequences & Exponential Functions (Questions 31–35)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 31",
+          "stem": "Write an equation for the geometric sequence with $g_1 = -3$ and $g_6 = 96$. Then find the $8$th term.",
+          "answer": "$g_n = -3(-2)^{n - 1}$, and $g_8 = 384$",
+          "steps": [
+            "Use $g_6 = g_1 r^{6 - 1}$ to solve for $r$:$$96 = -3r^5 \\implies r^5 = -32 \\implies r = -2$$",
+            "Write the equation using $g_1 = -3$:$$g_n = -3(-2)^{n - 1}$$",
+            "Substitute $n = 8$:$$g_8 = -3(-2)^{7} = -3(-128) = 384$$"
+          ],
+          "tip": "Because the exponent $5$ is odd, $r^5 = -32$ gives a single negative real root $r = -2$, so the sequence alternates signs."
+        },
+        {
+          "ref": "Question 32",
+          "stem": "A bacteria colony is modeled by a geometric sequence starting on day $1$. The population on day $5$ is $7{,}000$ and on day $8$ is $32{,}000$. Find the population on day $7$.",
+          "answer": "$19{,}281$ bacteria (exact: $7000\\left(\\frac{32}{7}\\right)^{2/3} \\approx 19{,}281.14$)",
+          "steps": [
+            "Let $g_5 = 7000$ and $g_8 = 32000$. Use $g_8 = g_5 r^{8 - 5}$ to find the daily growth factor $r$:$$32000 = 7000r^3 \\implies r^3 = \\frac{32}{7} \\implies r = \\left(\\frac{32}{7}\\right)^{1/3} \\approx 1.65965$$",
+            "Find the population on day $7$ using $g_7 = g_5 r^{7 - 5} = g_5 r^2$:$$g_7 = 7000\\left(\\frac{32}{7}\\right)^{2/3} \\approx 19{,}281.14$$",
+            "Rounding to the nearest whole bacterium (or three decimal places for AP accuracy: $19{,}281.138$), there are about $19{,}281$ bacteria on day $7$."
+          ]
+        },
+        {
+          "ref": "Question 33",
+          "stem": "The number of people waiting for a roller coaster to reopen is modeled by an arithmetic sequence. After $7$ minutes, $46$ people are in line; after $15$ minutes, $134$ people are in line. How many are in line after $19$ minutes?",
+          "answer": "$178$ people",
+          "steps": [
+            "Find the constant rate $d$ (people joining per minute) using $a_7 = 46$ and $a_{15} = 134$:$$d = \\frac{134 - 46}{15 - 7} = \\frac{88}{8} = 11\\text{ people/min}$$",
+            "Use the $k$th-term formula anchored at $a_{15} = 134$ (or $a_7 = 46$):$$a_{19} = 134 + 11(19 - 15) = 134 + 44 = 178$$"
+          ]
+        },
+        {
+          "ref": "Question 34",
+          "stem": "Which expression could represent the graph of $f$?",
+          "image": "/images/worksheets/ap-precalculus/final-exam-worksheet/q34-graph-exp.svg",
+          "imageAlt": "Graph of exponential decay function f passing through Quadrant II and Quadrant I, approaching the positive x-axis",
+          "options": [
+            {
+              "label": "A",
+              "text": "$\\frac{1}{2}(3)^x$"
+            },
+            {
+              "label": "B",
+              "text": "$-2\\left(\\frac{1}{3}\\right)^x$"
+            },
+            {
+              "label": "C",
+              "text": "$2\\left(\\frac{1}{3}\\right)^x$"
+            },
+            {
+              "label": "D",
+              "text": "$-3\\left(\\frac{1}{2}\\right)^x$"
+            }
+          ],
+          "answer": "C — $2\\left(\\frac{1}{3}\\right)^x$",
+          "steps": [
+            "The entire graph lies <strong>above</strong> the $x$-axis ($y > 0$), which requires $a > 0$ in $f(x) = ab^x$. This eliminates choices B and D (both have $a < 0$, which would sit below the $x$-axis).",
+            "Reading left to right, the graph is <strong>decreasing</strong> toward $y = 0$ as $x \\to \\infty$. That describes exponential decay, which requires $0 < b < 1$.",
+            "Choice A has $b = 3 > 1$ (exponential growth, increasing left to right), whereas choice <strong>C</strong> has $a = 2 > 0$ and $b = \\frac{1}{3} \\in (0, 1)$, matching the graph."
+          ]
+        },
+        {
+          "ref": "Question 35",
+          "stem": "The exponential function $g(x) = ab^x$ has positive constants $a, b$. Does $g$ demonstrate growth or decay? Justify using $a$ and $b$.",
+          "table": {
+            "headers": [
+              "$x$",
+              "$0$",
+              "$1$",
+              "$2$",
+              "$3$",
+              "$4$"
+            ],
+            "rows": [
+              {
+                "header": "$g(x)$",
+                "cells": [
+                  "$72$",
+                  "$24$",
+                  "$8$",
+                  "$\\frac{8}{3}$",
+                  "$\\frac{8}{9}$"
+                ]
+              }
+            ]
+          },
+          "answer": "Exponential decay ($a = 72 > 0$ and $0 < b = \\frac{1}{3} < 1$)",
+          "steps": [
+            "Find $a$ using $x = 0$: $g(0) = ab^0 = a = 72$, so $a > 0$.",
+            "Find $b$ by taking the ratio of consecutive outputs over a $1$-unit step in $x$:$$b = \\frac{24}{72} = \\frac{1}{3}, \\quad \\frac{8}{24} = \\frac{1}{3}, \\quad \\frac{8/3}{8} = \\frac{1}{3}$$",
+            "Because $a = 72 > 0$ and $0 < b = \\frac{1}{3} < 1$, the outputs shrink toward $0$ as $x$ increases, so $g$ demonstrates <strong>exponential decay</strong>."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Exponential Expressions & Behavior (Questions 36–40)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 36",
+          "stem": "Which is equivalent to $y = 4^{3x}$?",
+          "options": [
+            {
+              "label": "A",
+              "text": "$y = 12^x$"
+            },
+            {
+              "label": "B",
+              "text": "$y = 3 \\cdot 4^x$"
+            },
+            {
+              "label": "C",
+              "text": "$y = 64^x$"
+            },
+            {
+              "label": "D",
+              "text": "$y = 64 \\cdot 4^x$"
+            }
+          ],
+          "answer": "C — $y = 64^x$",
+          "steps": [
+            "Apply the power-of-a-power exponent rule $(b^m)^n = b^{mn}$:$$y = 4^{3x} = (4^3)^x$$",
+            "Since $4^3 = 4 \\cdot 4 \\cdot 4 = 64$, this simplifies to $y = 64^x$ (choice <strong>C</strong>)."
+          ]
+        },
+        {
+          "ref": "Question 37",
+          "stem": "Which is equivalent to $y = 3^{x + 3}$?",
+          "options": [
+            {
+              "label": "A",
+              "text": "$y = 27^x$"
+            },
+            {
+              "label": "B",
+              "text": "$y = 9 \\cdot 3^x$"
+            },
+            {
+              "label": "C",
+              "text": "$y = 27 + 3^x$"
+            },
+            {
+              "label": "D",
+              "text": "$y = 27 \\cdot 3^x$"
+            }
+          ],
+          "answer": "D — $y = 27 \\cdot 3^x$",
+          "steps": [
+            "Apply the product rule for exponents $b^{m + n} = b^m \\cdot b^n$:$$y = 3^{x + 3} = 3^3 \\cdot 3^x$$",
+            "Evaluate $3^3 = 27$ to obtain $y = 27 \\cdot 3^x$ (choice <strong>D</strong>)."
+          ]
+        },
+        {
+          "ref": "Question 38",
+          "stem": "For $g(x) = -2e^{-x}$, describe the end behavior as $x$ approaches negative infinity and positive infinity. Use limit notation.",
+          "answer": "$\\lim_{x \\to -\\infty} g(x) = -\\infty$ and $\\lim_{x \\to \\infty} g(x) = 0$",
+          "steps": [
+            "Rewrite $g(x)$ with a positive exponent inside the base:$$g(x) = -2\\left(\\frac{1}{e}\\right)^x$$Since $e \\approx 2.718 > 1$, the base is $0 < \\frac{1}{e} < 1$ and the leading coefficient is $a = -2 < 0$.",
+            "<strong>As $x \\to -\\infty$:</strong> $\\left(\\frac{1}{e}\\right)^x = e^{-x} \\to \\infty$. Multiplying by $-2$ sends the outputs down without bound:$$\\lim_{x \\to -\\infty} g(x) = -\\infty$$",
+            "<strong>As $x \\to \\infty$:</strong> $\\left(\\frac{1}{e}\\right)^x \\to 0$, so $-2 \\cdot 0 = 0$:$$\\lim_{x \\to \\infty} g(x) = 0$$"
+          ]
+        },
+        {
+          "ref": "Question 39",
+          "stem": "The exponential function $h$ decreases at an increasing rate. Which expression could represent $h$?",
+          "options": [
+            {
+              "label": "A",
+              "text": "$-5(4)^x$"
+            },
+            {
+              "label": "B",
+              "text": "$5(4)^x$"
+            },
+            {
+              "label": "C",
+              "text": "$5\\left(\\frac{1}{4}\\right)^x$"
+            },
+            {
+              "label": "D",
+              "text": "$-5\\left(\\frac{1}{4}\\right)^x$"
+            }
+          ],
+          "answer": "C — $5\\left(\\frac{1}{4}\\right)^x$",
+          "steps": [
+            "\"Decreases at an increasing rate\" means two things: $h$ is <strong>decreasing</strong> and <strong>concave up</strong>.",
+            "An exponential function $a\\,b^x$ is concave up whenever $a > 0$ (above the $x$-axis) and concave down whenever $a < 0$. So we need $a > 0$, eliminating choices A and D.",
+            "Between B ($5(4)^x$, which increases) and C ($5\\left(\\frac{1}{4}\\right)^x$, which decreases toward $0$), only choice <strong>C</strong> is both decreasing and concave up."
+          ]
+        },
+        {
+          "ref": "Question 40",
+          "stem": "Which function type best models these data: exponential or logarithmic? Justify using the relationship between input and output changes.",
+          "table": {
+            "headers": [
+              "$x$",
+              "$2$",
+              "$5$",
+              "$8$",
+              "$11$",
+              "$14$"
+            ],
+            "rows": [
+              {
+                "header": "$f(x)$",
+                "cells": [
+                  "$3$",
+                  "$6$",
+                  "$12$",
+                  "$24$",
+                  "$48$"
+                ]
+              }
+            ]
+          },
+          "answer": "Exponential",
+          "steps": [
+            "Check the input changes: $5 - 2 = 3$, $8 - 5 = 3$, $11 - 8 = 3$, and $14 - 11 = 3$. The inputs increase by a constant additive amount ($+3$).",
+            "Check the output changes: $\\frac{6}{3} = 2$, $\\frac{12}{6} = 2$, $\\frac{24}{12} = 2$, and $\\frac{48}{24} = 2$. The outputs change proportionally (multiply by $2$ each step).",
+            "Because equal-length additive changes in input produce proportional (multiplicative) changes in output, the data are best modeled by an <strong>exponential</strong> function."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Logarithmic Models, Inverses & Composition (Questions 41–45)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 41",
+          "stem": "Which function type best models these data: exponential or logarithmic? Justify using the relationship between input and output changes.",
+          "table": {
+            "headers": [
+              "$x$",
+              "$81$",
+              "$27$",
+              "$9$",
+              "$3$",
+              "$1$"
+            ],
+            "rows": [
+              {
+                "header": "$h(x)$",
+                "cells": [
+                  "$2$",
+                  "$4$",
+                  "$6$",
+                  "$8$",
+                  "$10$"
+                ]
+              }
+            ]
+          },
+          "answer": "Logarithmic",
+          "steps": [
+            "Check the input changes: $\\frac{27}{81} = \\frac{1}{3}$, $\\frac{9}{27} = \\frac{1}{3}$, $\\frac{3}{9} = \\frac{1}{3}$, and $\\frac{1}{3} = \\frac{1}{3}$. The inputs change proportionally (multiplied by $\\frac{1}{3}$).",
+            "Check the output changes: $4 - 2 = 2$, $6 - 4 = 2$, $8 - 6 = 2$, and $10 - 8 = 2$. The outputs increase by a constant additive amount ($+2$).",
+            "Because proportional changes in input correspond to equal-length additive changes in output, the data are best modeled by a <strong>logarithmic</strong> function."
+          ],
+          "tip": "Remember: logarithmic functions are the inverses of exponential functions, so the roles of $x$ and $y$ swap! Proportional $x$ + additive $y$ = Logarithmic."
+        },
+        {
+          "ref": "Question 42",
+          "stem": "Use the table for $g$ and $h$ (where $f^{-1}$ and $h^{-1}$ denote inverses). Find $h^{-1}(2)$, or indicate that it is not defined.",
+          "table": {
+            "headers": [
+              "$x$",
+              "$-5$",
+              "$-3$",
+              "$-1$",
+              "$1$",
+              "$2$",
+              "$5$"
+            ],
+            "rows": [
+              {
+                "header": "$g(x)$",
+                "cells": [
+                  "$2$",
+                  "$5$",
+                  "$-2$",
+                  "$-3$",
+                  "$-5$",
+                  "$4$"
+                ]
+              },
+              {
+                "header": "$h(x)$",
+                "cells": [
+                  "$5$",
+                  "$4$",
+                  "$2$",
+                  "$0$",
+                  "$-2$",
+                  "$-4$"
+                ]
+              }
+            ]
+          },
+          "answer": "$-1$",
+          "steps": [
+            "The inverse expression $h^{-1}(2)$ asks: \"Which input $x$ gives $h(x) = 2$?\"",
+            "Scan the $h(x)$ row in the table for the output value $2$. It appears under $x = -1$ ($h(-1) = 2$).",
+            "Therefore, $h^{-1}(2) = -1$."
+          ]
+        },
+        {
+          "ref": "Question 43",
+          "stem": "Use the graph of $f$ (consisting of three line segments). Find $f^{-1}(2)$, or indicate that it is not defined.",
+          "image": "/images/worksheets/ap-precalculus/final-exam-worksheet/q42-45-graph-f.svg",
+          "imageAlt": "Graph of piecewise linear function f with vertices at (-5, -3), (-3, -1), (-2, 1), and (4, 4)",
+          "answer": "$0$",
+          "steps": [
+            "The inverse expression $f^{-1}(2)$ asks: \"Which $x$-value on the graph of $f$ has a $y$-coordinate equal to $2$?\"",
+            "Locate $y = 2$ on the vertical axis and move across to the curve: the line segment from $(-2, 1)$ to $(4, 4)$ crosses the $y$-axis at $(0, 2)$, so $f(0) = 2$.",
+            "Note that $f$ is strictly increasing across $[-5, 4]$, so the output $2$ occurs only once. Thus $f^{-1}(2) = 0$."
+          ]
+        },
+        {
+          "ref": "Question 44",
+          "stem": "Let $k(x) = (g \\circ f)(x) = g(f(x))$. Using the graph of $f$ and the table for $g$, find $k(0)$, or indicate that it is not defined.",
+          "image": "/images/worksheets/ap-precalculus/final-exam-worksheet/q42-45-graph-f.svg",
+          "imageAlt": "Graph of piecewise linear function f with vertices at (-5, -3), (-3, -1), (-2, 1), and (4, 4)",
+          "table": {
+            "headers": [
+              "$x$",
+              "$-5$",
+              "$-3$",
+              "$-1$",
+              "$1$",
+              "$2$",
+              "$5$"
+            ],
+            "rows": [
+              {
+                "header": "$g(x)$",
+                "cells": [
+                  "$2$",
+                  "$5$",
+                  "$-2$",
+                  "$-3$",
+                  "$-5$",
+                  "$4$"
+                ]
+              },
+              {
+                "header": "$h(x)$",
+                "cells": [
+                  "$5$",
+                  "$4$",
+                  "$2$",
+                  "$0$",
+                  "$-2$",
+                  "$-4$"
+                ]
+              }
+            ]
+          },
+          "answer": "$-5$",
+          "steps": [
+            "Work from the inside out: $k(0) = g(f(0))$.",
+            "From the graph of $f$, find $f(0)$: the point on the graph at $x = 0$ is $(0, 2)$, so $f(0) = 2$.",
+            "Now evaluate $g(2)$ using the table: at $x = 2$, $g(2) = -5$. Thus $k(0) = -5$."
+          ]
+        },
+        {
+          "ref": "Question 45",
+          "stem": "Let $l(x) = (f^{-1} \\circ h)(x) = f^{-1}(h(x))$. Using the table for $h$ and the graph of $f$, find $l(2)$, or indicate that it is not defined.",
+          "image": "/images/worksheets/ap-precalculus/final-exam-worksheet/q42-45-graph-f.svg",
+          "imageAlt": "Graph of piecewise linear function f with vertices at (-5, -3), (-3, -1), (-2, 1), and (4, 4)",
+          "table": {
+            "headers": [
+              "$x$",
+              "$-5$",
+              "$-3$",
+              "$-1$",
+              "$1$",
+              "$2$",
+              "$5$"
+            ],
+            "rows": [
+              {
+                "header": "$g(x)$",
+                "cells": [
+                  "$2$",
+                  "$5$",
+                  "$-2$",
+                  "$-3$",
+                  "$-5$",
+                  "$4$"
+                ]
+              },
+              {
+                "header": "$h(x)$",
+                "cells": [
+                  "$5$",
+                  "$4$",
+                  "$2$",
+                  "$0$",
+                  "$-2$",
+                  "$-4$"
+                ]
+              }
+            ]
+          },
+          "answer": "$-4$",
+          "steps": [
+            "Work from the inside out: $l(2) = f^{-1}(h(2))$.",
+            "From the table, at $x = 2$, $h(2) = -2$. So we need $f^{-1}(-2)$.",
+            "Locate $y = -2$ on the graph of $f$: the leftmost segment connects $(-5, -3)$ to $(-3, -1)$ with slope $1$, passing directly through $(-4, -2)$.",
+            "Since $f(-4) = -2$, we have $f^{-1}(-2) = -4$, so $l(2) = -4$."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Logarithms, Residuals & Modeling (Questions 46–50)",
+      "variant": "practice",
+      "problems": [
+        {
+          "ref": "Question 46",
+          "stem": "Evaluate each expression exactly.<br>(a) $\\log_6(3) + \\log_6(2)$<br>(b) $\\ln(e^3) + \\log_9\\left(\\frac{1}{3}\\right)$",
+          "answer": "(a) $1$; (b) $\\frac{5}{2}$ (or $2.5$)",
+          "steps": [
+            "<strong>Part (a):</strong> Use the product rule $\\log_b(M) + \\log_b(N) = \\log_b(MN)$:$$\\log_6(3) + \\log_6(2) = \\log_6(3 \\cdot 2) = \\log_6(6) = 1$$",
+            "<strong>Part (b):</strong> Evaluate each logarithm separately:<ul><li>$\\ln(e^3) = 3$ because $\\ln$ is base $e$ and $\\ln(e^k) = k$.</li><li>For $\\log_9\\left(\\frac{1}{3}\\right)$, ask \"$9$ to what power equals $\\frac{1}{3}$?\" Since $9^{1/2} = 3$, $9^{-1/2} = \\frac{1}{3}$, so $\\log_9\\left(\\frac{1}{3}\\right) = -\\frac{1}{2}$.</li></ul>Add the two results:$$3 + \\left(-\\frac{1}{2}\\right) = \\frac{5}{2} = 2.5$$"
+          ]
+        },
+        {
+          "ref": "Question 47",
+          "stem": "A linear regression models a client's maximum bench press over time. The residual plot is shown. Is the linear model appropriate? Explain using the pattern in the residual plot.",
+          "image": "/images/worksheets/ap-precalculus/final-exam-worksheet/q47-residual-plot.svg",
+          "imageAlt": "Residual plot showing residuals randomly scattered above and below zero with no clear pattern",
+          "answer": "Yes; the linear model is appropriate because the residuals show no pattern (random scatter around $0$).",
+          "steps": [
+            "Look at how the dots are distributed relative to the horizontal line at $\\text{Residual} = 0$.",
+            "The residuals alternate unpredictably above and below $0$ across the entire time range without forming a curve (like a U-shape or arch) or fanning out.",
+            "Because there is <strong>no systematic pattern</strong> in the residual plot, the linear regression model is appropriate for the data."
+          ]
+        },
+        {
+          "ref": "Question 48",
+          "stem": "(a) A social media app has $14$ million users at $t = 0$ years. Users increase by $21\\%$ each month. Write $P(t)$ in millions, with $t$ in years.<br>(b) Polonium-209 has a half-life of $102$ years: $P(y) = A_0(0.5)^{y / 102}$. Write an equivalent model $L(t)$ in days, using $t = 365y$.",
+          "answer": "(a) $P(t) = 14(1.21)^{12t}$ (or $\\approx 14(9.850)^t$); (b) $L(t) = A_0(0.5)^{\\frac{t}{37{,}230}}$",
+          "steps": [
+            "<strong>Part (a):</strong> A $21\\%$ increase each month gives a monthly growth factor of $1 + 0.21 = 1.21$.",
+            "Since $t$ is measured in <strong>years</strong>, there are $12t$ months in $t$ years. Starting at $14$ million at $t = 0$:$$P(t) = 14(1.21)^{12t}$$ (Equivalently, $1.21^{12} \\approx 9.8497$, so $P(t) \\approx 14(9.850)^t$.)",
+            "<strong>Part (b):</strong> Since $t = 365y$, solve for $y$ in terms of $t$: $y = \\frac{t}{365}$.",
+            "Substitute $y = \\frac{t}{365}$ into $P(y) = A_0(0.5)^{y / 102}$:$$L(t) = A_0(0.5)^{\\frac{t / 365}{102}} = A_0(0.5)^{\\frac{t}{365 \\cdot 102}} = A_0(0.5)^{\\frac{t}{37{,}230}}$$"
+          ],
+          "tip": "Always check the units of the exponent! A $102$-year half-life is $102 \\times 365 = 37{,}230$ days, so when $t = 37{,}230$ days, the exponent equals $1$ and the amount is halved."
+        },
+        {
+          "ref": "Question 49",
+          "stem": "<strong>Calculator active.</strong> Use exponential regression $y = ab^x$ to model the data. What is the predicted value of $k(3)$?",
+          "table": {
+            "headers": [
+              "$x$",
+              "$-1$",
+              "$0$",
+              "$2$",
+              "$4$"
+            ],
+            "rows": [
+              {
+                "header": "$k(x)$",
+                "cells": [
+                  "$7$",
+                  "$5$",
+                  "$3$",
+                  "$1$"
+                ]
+              }
+            ]
+          },
+          "options": [
+            {
+              "label": "A",
+              "text": "$1.654$"
+            },
+            {
+              "label": "B",
+              "text": "$1.834$"
+            },
+            {
+              "label": "C",
+              "text": "$1.983$"
+            },
+            {
+              "label": "D",
+              "text": "$2.200$"
+            }
+          ],
+          "answer": "A — $1.654$",
+          "steps": [
+            "Enter the $x$-values $\\{-1, 0, 2, 4\\}$ into $L_1$ and the $k(x)$-values $\\{7, 5, 3, 1\\}$ into $L_2$, then run <code>ExpReg</code>.",
+            "The calculator returns $a \\approx 5.130466$ and $b \\approx 0.685666$, so the model is:$$k(x) \\approx 5.130466(0.685666)^x$$",
+            "Evaluate at $x = 3$:$$k(3) \\approx 5.130466(0.685666)^3 \\approx 1.65384 \\approx 1.654$$",
+            "This matches choice <strong>A</strong>."
+          ]
+        },
+        {
+          "ref": "Question 50",
+          "stem": "<strong>Calculator active.</strong> A wind turbine produces noise of $105\\text{ dB}$ at $d = 0$ meters and $49\\text{ dB}$ at $d = 100$ meters. Model the noise by $S(d) = ab^d$.<br>(a) Write two equations to find $a$ and $b$.<br>(b) Find $a$ and $b$.<br>(c) Find the average rate of change of noise over $[0, 100]$. Include units.",
+          "answer": "(a) $ab^0 = 105$ and $ab^{100} = 49$; (b) $a = 105$, $b = \\left(\\frac{49}{105}\\right)^{1/100} \\approx 0.9924$; (c) $-0.56\\text{ dB/meter}$",
+          "steps": [
+            "<strong>Part (a):</strong> Substitute the two ordered pairs $(0, 105)$ and $(100, 49)$ into $S(d) = ab^d$:$$ab^0 = 105 \\quad \\text{and} \\quad ab^{100} = 49$$",
+            "<strong>Part (b):</strong> From the first equation, $b^0 = 1$, so $a = 105$. Substitute $a = 105$ into the second equation:$$105b^{100} = 49 \\implies b^{100} = \\frac{49}{105} = \\frac{7}{15}$$Raise both sides to the $\\frac{1}{100}$ power:$$b = \\left(\\frac{7}{15}\\right)^{1/100} \\approx 0.992408$$",
+            "<strong>Part (c):</strong> Compute the average rate of change over $[0, 100]$:$$\\text{AROC} = \\frac{S(100) - S(0)}{100 - 0} = \\frac{49 - 105}{100} = \\frac{-56}{100} = -0.56\\text{ dB/meter}$$"
+          ]
+        }
+      ]
+    }
+  ]
+}

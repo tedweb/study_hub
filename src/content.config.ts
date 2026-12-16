@@ -45,6 +45,7 @@ const worksheets = defineCollection({
     subtitle: z.string().optional(),
     pill: z.string().optional(),
     badge: z.string().optional(),
+    group: z.string().optional(),
     order: z.number().optional(),
     relatedGuide: z.string().optional(),
     footer: z.string().optional(),
@@ -65,6 +66,8 @@ const worksheets = defineCollection({
             ref: z.string(),
             original: z.boolean().optional(),
             stem: z.string(),
+            image: z.string().optional(),
+            imageAlt: z.string().optional(),
             table: z
               .object({
                 headers: z.array(z.string()).optional(),

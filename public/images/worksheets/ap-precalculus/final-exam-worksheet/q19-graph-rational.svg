@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" role="img" aria-label="Graph of rational function f(x) with vertical asymptote at x = 2, horizontal asymptote at y = 1, x-intercept at (-1, 0), and a hole at (5, 2)">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#1e293b" />
+    </marker>
+    <marker id="arrow-rev" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1.5 L 2 5 L 10 8.5 z" fill="#1e293b" />
+    </marker>
+    <marker id="curve-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#173f73" />
+    </marker>
+    <marker id="curve-arrow-rev" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1.5 L 2 5 L 10 8.5 z" fill="#173f73" />
+    </marker>
+  </defs>
+  <rect width="480" height="340" fill="#ffffff" rx="8" />
+    <line x1="42.0" y1="42" x2="42.0" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="66.8" y1="42" x2="66.8" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="91.5" y1="42" x2="91.5" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="116.2" y1="42" x2="116.2" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="141.0" y1="42" x2="141.0" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="165.8" y1="42" x2="165.8" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="190.5" y1="42" x2="190.5" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="215.2" y1="42" x2="215.2" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="240.0" y1="42" x2="240.0" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="264.8" y1="42" x2="264.8" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="289.5" y1="42" x2="289.5" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="314.2" y1="42" x2="314.2" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="339.0" y1="42" x2="339.0" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="363.8" y1="42" x2="363.8" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="388.5" y1="42" x2="388.5" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="413.2" y1="42" x2="413.2" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="438.0" y1="42" x2="438.0" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="280.0" x2="438.0" y2="280.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="258.4" x2="438.0" y2="258.4" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="236.7" x2="438.0" y2="236.7" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="215.1" x2="438.0" y2="215.1" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="193.5" x2="438.0" y2="193.5" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="171.8" x2="438.0" y2="171.8" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="150.2" x2="438.0" y2="150.2" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="128.5" x2="438.0" y2="128.5" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="106.9" x2="438.0" y2="106.9" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="85.3" x2="438.0" y2="85.3" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="63.6" x2="438.0" y2="63.6" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="42.0" x2="438.0" y2="42.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="34" y1="171.8" x2="448" y2="171.8" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow-rev)" />
+  <text x="453" y="175.8" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-style="italic" font-weight="700" fill="#1e293b">x</text>
+  <line x1="165.8" y1="288" x2="165.8" y2="32" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow-rev)" />
+  <text x="165.8" y="27" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-style="italic" font-weight="700" fill="#1e293b">y</text>
+  <line x1="42.0" y1="168.8" x2="42.0" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="42.0" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-5</text>
+  <line x1="66.8" y1="168.8" x2="66.8" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="66.8" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-4</text>
+  <line x1="91.5" y1="168.8" x2="91.5" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="91.5" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-3</text>
+  <line x1="116.2" y1="168.8" x2="116.2" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="116.2" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-2</text>
+  <line x1="141.0" y1="168.8" x2="141.0" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="141.0" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-1</text>
+  <line x1="190.5" y1="168.8" x2="190.5" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="190.5" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">1</text>
+  <line x1="215.2" y1="168.8" x2="215.2" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="215.2" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">2</text>
+  <line x1="240.0" y1="168.8" x2="240.0" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="240.0" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">3</text>
+  <line x1="264.8" y1="168.8" x2="264.8" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="264.8" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">4</text>
+  <line x1="289.5" y1="168.8" x2="289.5" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="289.5" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">5</text>
+  <line x1="314.2" y1="168.8" x2="314.2" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="314.2" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">6</text>
+  <line x1="339.0" y1="168.8" x2="339.0" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="339.0" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">7</text>
+  <line x1="363.8" y1="168.8" x2="363.8" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="363.8" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">8</text>
+  <line x1="388.5" y1="168.8" x2="388.5" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="388.5" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">9</text>
+  <line x1="413.2" y1="168.8" x2="413.2" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="413.2" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">10</text>
+  <line x1="438.0" y1="168.8" x2="438.0" y2="174.8" stroke="#1e293b" stroke-width="1.2" />
+  <text x="438.0" y="186.8" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">11</text>
+  <line x1="162.8" y1="280.0" x2="168.8" y2="280.0" stroke="#1e293b" stroke-width="1.2" />
+  <text x="158.8" y="284.0" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-5</text>
+  <line x1="162.8" y1="258.4" x2="168.8" y2="258.4" stroke="#1e293b" stroke-width="1.2" />
+  <text x="158.8" y="262.4" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-4</text>
+  <line x1="162.8" y1="236.7" x2="168.8" y2="236.7" stroke="#1e293b" stroke-width="1.2" />
+  <text x="158.8" y="240.7" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-3</text>
+  <line x1="162.8" y1="215.1" x2="168.8" y2="215.1" stroke="#1e293b" stroke-width="1.2" />
+  <text x="158.8" y="219.1" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-2</text>
+  <line x1="162.8" y1="193.5" x2="168.8" y2="193.5" stroke="#1e293b" stroke-width="1.2" />
+  <text x="158.8" y="197.5" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">-1</text>
+  <line x1="162.8" y1="150.2" x2="168.8" y2="150.2" stroke="#1e293b" stroke-width="1.2" />
+  <text x="158.8" y="154.2" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">1</text>
+  <line x1="162.8" y1="128.5" x2="168.8" y2="128.5" stroke="#1e293b" stroke-width="1.2" />
+  <text x="158.8" y="132.5" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">2</text>
+  <line x1="162.8" y1="106.9" x2="168.8" y2="106.9" stroke="#1e293b" stroke-width="1.2" />
+  <text x="158.8" y="110.9" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">3</text>
+  <line x1="162.8" y1="85.3" x2="168.8" y2="85.3" stroke="#1e293b" stroke-width="1.2" />
+  <text x="158.8" y="89.3" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">4</text>
+  <line x1="162.8" y1="63.6" x2="168.8" y2="63.6" stroke="#1e293b" stroke-width="1.2" />
+  <text x="158.8" y="67.6" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">5</text>
+  <line x1="162.8" y1="42.0" x2="168.8" y2="42.0" stroke="#1e293b" stroke-width="1.2" />
+  <text x="158.8" y="46.0" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">6</text>
+  <text x="159.8" y="185.8" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#334155">O</text>
+  <line x1="215.2" y1="280.0" x2="215.2" y2="42.0" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="6 5" />
+  <line x1="42.0" y1="150.2" x2="438.0" y2="150.2" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="6 5" />
+  <path d="M 42.00 159.45 L 43.07 159.51 L 44.14 159.57 L 45.21 159.63 L 46.28 159.69 L 47.35 159.75 L 48.42 159.81 L 49.49 159.87 L 50.56 159.94 L 51.63 160.00 L 52.70 160.07 L 53.77 160.13 L 54.85 160.20 L 55.92 160.26 L 56.99 160.33 L 58.06 160.40 L 59.13 160.47 L 60.20 160.54 L 61.27 160.61 L 62.34 160.69 L 63.41 160.76 L 64.48 160.84 L 65.55 160.91 L 66.62 160.99 L 67.69 161.07 L 68.76 161.15 L 69.83 161.23 L 70.90 161.31 L 71.97 161.39 L 73.04 161.48 L 74.11 161.56 L 75.18 161.65 L 76.25 161.74 L 77.32 161.83 L 78.39 161.92 L 79.47 162.01 L 80.54 162.11 L 81.61 162.20 L 82.68 162.30 L 83.75 162.40 L 84.82 162.50 L 85.89 162.60 L 86.96 162.70 L 88.03 162.81 L 89.10 162.92 L 90.17 163.03 L 91.24 163.14 L 92.31 163.25 L 93.38 163.36 L 94.45 163.48 L 95.52 163.60 L 96.59 163.72 L 97.66 163.84 L 98.73 163.97 L 99.80 164.10 L 100.87 164.23 L 101.94 164.36 L 103.01 164.50 L 104.09 164.63 L 105.16 164.77 L 106.23 164.92 L 107.30 165.06 L 108.37 165.21 L 109.44 165.36 L 110.51 165.52 L 111.58 165.68 L 112.65 165.84 L 113.72 166.00 L 114.79 166.17 L 115.86 166.35 L 116.93 166.52 L 118.00 166.70 L 119.07 166.89 L 120.14 167.07 L 121.21 167.27 L 122.28 167.46 L 123.35 167.66 L 124.42 167.87 L 125.49 168.08 L 126.56 168.30 L 127.64 168.52 L 128.71 168.74 L 129.78 168.98 L 130.85 169.22 L 131.92 169.46 L 132.99 169.71 L 134.06 169.97 L 135.13 170.23 L 136.20 170.50 L 137.27 170.78 L 138.34 171.07 L 139.41 171.36 L 140.48 171.67 L 141.55 171.98 L 142.62 172.30 L 143.69 172.63 L 144.76 172.97 L 145.83 173.32 L 146.90 173.69 L 147.97 174.06 L 149.04 174.45 L 150.11 174.85 L 151.18 175.26 L 152.26 175.68 L 153.33 176.12 L 154.40 176.58 L 155.47 177.05 L 156.54 177.54 L 157.61 178.05 L 158.68 178.58 L 159.75 179.13 L 160.82 179.70 L 161.89 180.29 L 162.96 180.90 L 164.03 181.55 L 165.10 182.22 L 166.17 182.91 L 167.24 183.64 L 168.31 184.41 L 169.38 185.21 L 170.45 186.04 L 171.52 186.92 L 172.59 187.84 L 173.66 188.81 L 174.73 189.83 L 175.80 190.91 L 176.88 192.05 L 177.95 193.25 L 179.02 194.52 L 180.09 195.87 L 181.16 197.30 L 182.23 198.83 L 183.30 200.46 L 184.37 202.20 L 185.44 204.07 L 186.51 206.08 L 187.58 208.24 L 188.65 210.58 L 189.72 213.11 L 190.79 215.86 L 191.86 218.87 L 192.93 222.16 L 194.00 225.79 L 195.07 229.80 L 196.14 234.26 L 197.21 239.25 L 198.28 244.87 L 199.35 251.25 L 200.42 258.54 L 201.50 266.98 L 202.57 276.83" fill="none" stroke="#173f73" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 230.30 43.46 L 230.99 48.12 L 231.68 52.40 L 232.37 56.33 L 233.06 59.96 L 233.74 63.31 L 234.43 66.43 L 235.12 69.33 L 235.81 72.03 L 236.50 74.57 L 237.18 76.94 L 237.87 79.17 L 238.56 81.26 L 239.25 83.24 L 239.94 85.10 L 240.62 86.87 L 241.31 88.54 L 242.00 90.13 L 242.69 91.63 L 243.38 93.06 L 244.06 94.43 L 244.75 95.73 L 245.44 96.97 L 246.13 98.15 L 246.82 99.29 L 247.50 100.37 L 248.19 101.41 L 248.88 102.41 L 249.57 103.37 L 250.26 104.29 L 250.94 105.17 L 251.63 106.03 L 252.32 106.85 L 253.01 107.64 L 253.70 108.40 L 254.38 109.13 L 255.07 109.84 L 255.76 110.53 L 256.45 111.19 L 257.14 111.83 L 257.82 112.45 L 258.51 113.05 L 259.20 113.63 L 259.89 114.19 L 260.58 114.74 L 261.27 115.27 L 261.95 115.78 L 262.64 116.28 L 263.33 116.77 L 264.02 117.24 L 264.71 117.70 L 265.39 118.14 L 266.08 118.58 L 266.77 119.00 L 267.46 119.41 L 268.15 119.81 L 268.83 120.20 L 269.52 120.58 L 270.21 120.95 L 270.90 121.31 L 271.59 121.67 L 272.27 122.01 L 272.96 122.35 L 273.65 122.67 L 274.34 122.99 L 275.03 123.31 L 275.71 123.61 L 276.40 123.91 L 277.09 124.20 L 277.78 124.49 L 278.47 124.77 L 279.15 125.04 L 279.84 125.31 L 280.53 125.57 L 281.22 125.83 L 281.91 126.08 L 282.59 126.33 L 283.28 126.57 L 283.97 126.80 L 284.66 127.04 L 285.35 127.26 L 286.03 127.49" fill="none" stroke="#173f73" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 292.97 129.51 L 294.17 129.83 L 295.38 130.13 L 296.59 130.43 L 297.80 130.72 L 299.01 131.00 L 300.22 131.27 L 301.43 131.54 L 302.63 131.80 L 303.84 132.05 L 305.05 132.29 L 306.26 132.53 L 307.47 132.76 L 308.68 132.99 L 309.89 133.21 L 311.09 133.42 L 312.30 133.63 L 313.51 133.83 L 314.72 134.03 L 315.93 134.23 L 317.14 134.41 L 318.35 134.60 L 319.55 134.78 L 320.76 134.96 L 321.97 135.13 L 323.18 135.30 L 324.39 135.46 L 325.60 135.62 L 326.81 135.78 L 328.02 135.94 L 329.22 136.09 L 330.43 136.23 L 331.64 136.38 L 332.85 136.52 L 334.06 136.66 L 335.27 136.80 L 336.48 136.93 L 337.68 137.06 L 338.89 137.19 L 340.10 137.31 L 341.31 137.44 L 342.52 137.56 L 343.73 137.68 L 344.94 137.79 L 346.14 137.91 L 347.35 138.02 L 348.56 138.13 L 349.77 138.24 L 350.98 138.35 L 352.19 138.45 L 353.40 138.55 L 354.60 138.65 L 355.81 138.75 L 357.02 138.85 L 358.23 138.95 L 359.44 139.04 L 360.65 139.13 L 361.86 139.22 L 363.07 139.31 L 364.27 139.40 L 365.48 139.49 L 366.69 139.57 L 367.90 139.66 L 369.11 139.74 L 370.32 139.82 L 371.53 139.90 L 372.73 139.98 L 373.94 140.06 L 375.15 140.14 L 376.36 140.21 L 377.57 140.28 L 378.78 140.36 L 379.99 140.43 L 381.19 140.50 L 382.40 140.57 L 383.61 140.64 L 384.82 140.71 L 386.03 140.77 L 387.24 140.84 L 388.45 140.91 L 389.66 140.97 L 390.86 141.03 L 392.07 141.10 L 393.28 141.16 L 394.49 141.22 L 395.70 141.28 L 396.91 141.34 L 398.12 141.40 L 399.32 141.45 L 400.53 141.51 L 401.74 141.57 L 402.95 141.62 L 404.16 141.68 L 405.37 141.73 L 406.58 141.79 L 407.78 141.84 L 408.99 141.89 L 410.20 141.94 L 411.41 141.99 L 412.62 142.04 L 413.83 142.09 L 415.04 142.14 L 416.24 142.19 L 417.45 142.24 L 418.66 142.28 L 419.87 142.33 L 421.08 142.38 L 422.29 142.42 L 423.50 142.47 L 424.71 142.51 L 425.91 142.56 L 427.12 142.60 L 428.33 142.64 L 429.54 142.68 L 430.75 142.73 L 431.96 142.77 L 433.17 142.81 L 434.37 142.85 L 435.58 142.89 L 436.79 142.93 L 438.00 142.97" fill="none" stroke="#173f73" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="289.5" cy="128.5" r="5.0" fill="#ffffff" stroke="#173f73" stroke-width="2.4" />
+  <circle cx="141.0" cy="171.8" r="3.5" fill="#173f73" />
+  <text x="240.0" y="328" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#1e293b">Graph of f(x)</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Graph of exponential function f lying entirely below the x-axis, approaching the negative x-axis and decreasing steeply in Quadrant IV">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#1e293b" />
+    </marker>
+    <marker id="arrow-rev" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1.5 L 2 5 L 10 8.5 z" fill="#1e293b" />
+    </marker>
+    <marker id="curve-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#173f73" />
+    </marker>
+    <marker id="curve-arrow-rev" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1.5 L 2 5 L 10 8.5 z" fill="#173f73" />
+    </marker>
+  </defs>
+  <rect width="400" height="300" fill="#ffffff" rx="8" />
+    <line x1="42.0" y1="42" x2="42.0" y2="240.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="87.1" y1="42" x2="87.1" y2="240.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="132.3" y1="42" x2="132.3" y2="240.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="177.4" y1="42" x2="177.4" y2="240.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="222.6" y1="42" x2="222.6" y2="240.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="267.7" y1="42" x2="267.7" y2="240.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="312.9" y1="42" x2="312.9" y2="240.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="358.0" y1="42" x2="358.0" y2="240.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="240.0" x2="358.0" y2="240.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="215.2" x2="358.0" y2="215.2" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="190.5" x2="358.0" y2="190.5" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="165.8" x2="358.0" y2="165.8" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="141.0" x2="358.0" y2="141.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="116.2" x2="358.0" y2="116.2" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="91.5" x2="358.0" y2="91.5" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="66.8" x2="358.0" y2="66.8" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="42" y1="42.0" x2="358.0" y2="42.0" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="34" y1="91.5" x2="368" y2="91.5" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow-rev)" />
+  <text x="373" y="95.5" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-style="italic" font-weight="700" fill="#1e293b">x</text>
+  <line x1="222.6" y1="248" x2="222.6" y2="32" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow-rev)" />
+  <text x="222.6" y="27" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-style="italic" font-weight="700" fill="#1e293b">y</text>
+  <text x="208.6" y="85.5" text-anchor="start" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="700" fill="#1e293b">O</text>
+  <path d="M 51.03 92.26 L 52.23 92.28 L 53.44 92.31 L 54.64 92.33 L 55.84 92.36 L 57.05 92.38 L 58.25 92.41 L 59.46 92.43 L 60.66 92.46 L 61.86 92.49 L 63.07 92.52 L 64.27 92.55 L 65.47 92.58 L 66.68 92.61 L 67.88 92.65 L 69.09 92.68 L 70.29 92.72 L 71.49 92.75 L 72.70 92.79 L 73.90 92.83 L 75.10 92.87 L 76.31 92.91 L 77.51 92.95 L 78.72 92.99 L 79.92 93.04 L 81.12 93.08 L 82.33 93.13 L 83.53 93.18 L 84.74 93.23 L 85.94 93.28 L 87.14 93.33 L 88.35 93.39 L 89.55 93.44 L 90.75 93.50 L 91.96 93.56 L 93.16 93.62 L 94.37 93.69 L 95.57 93.75 L 96.77 93.82 L 97.98 93.89 L 99.18 93.96 L 100.38 94.03 L 101.59 94.11 L 102.79 94.18 L 104.00 94.26 L 105.20 94.35 L 106.40 94.43 L 107.61 94.52 L 108.81 94.61 L 110.02 94.70 L 111.22 94.79 L 112.42 94.89 L 113.63 94.99 L 114.83 95.10 L 116.03 95.20 L 117.24 95.31 L 118.44 95.43 L 119.65 95.54 L 120.85 95.66 L 122.05 95.79 L 123.26 95.92 L 124.46 96.05 L 125.66 96.18 L 126.87 96.32 L 128.07 96.46 L 129.28 96.61 L 130.48 96.76 L 131.68 96.92 L 132.89 97.08 L 134.09 97.25 L 135.30 97.42 L 136.50 97.59 L 137.70 97.78 L 138.91 97.96 L 140.11 98.15 L 141.31 98.35 L 142.52 98.56 L 143.72 98.76 L 144.93 98.98 L 146.13 99.20 L 147.33 99.43 L 148.54 99.67 L 149.74 99.91 L 150.94 100.16 L 152.15 100.42 L 153.35 100.68 L 154.56 100.96 L 155.76 101.24 L 156.96 101.53 L 158.17 101.83 L 159.37 102.13 L 160.58 102.45 L 161.78 102.77 L 162.98 103.11 L 164.19 103.45 L 165.39 103.81 L 166.59 104.18 L 167.80 104.55 L 169.00 104.94 L 170.21 105.34 L 171.41 105.75 L 172.61 106.18 L 173.82 106.61 L 175.02 107.06 L 176.22 107.52 L 177.43 108.00 L 178.63 108.49 L 179.84 109.00 L 181.04 109.52 L 182.24 110.05 L 183.45 110.60 L 184.65 111.17 L 185.86 111.76 L 187.06 112.36 L 188.26 112.98 L 189.47 113.62 L 190.67 114.27 L 191.87 114.95 L 193.08 115.65 L 194.28 116.37 L 195.49 117.11 L 196.69 117.87 L 197.89 118.65 L 199.10 119.46 L 200.30 120.29 L 201.50 121.14 L 202.71 122.03 L 203.91 122.93 L 205.12 123.87 L 206.32 124.83 L 207.52 125.82 L 208.73 126.84 L 209.93 127.89 L 211.14 128.97 L 212.34 130.09 L 213.54 131.24 L 214.75 132.42 L 215.95 133.63 L 217.15 134.89 L 218.36 136.18 L 219.56 137.50 L 220.77 138.87 L 221.97 140.28 L 223.17 141.73 L 224.38 143.22 L 225.58 144.76 L 226.78 146.34 L 227.99 147.98 L 229.19 149.65 L 230.40 151.38 L 231.60 153.16 L 232.80 155.00 L 234.01 156.88 L 235.21 158.83 L 236.42 160.83 L 237.62 162.89 L 238.82 165.01 L 240.03 167.20 L 241.23 169.45 L 242.43 171.77 L 243.64 174.15 L 244.84 176.61 L 246.05 179.14 L 247.25 181.75 L 248.45 184.43 L 249.66 187.19 L 250.86 190.04 L 252.06 192.97 L 253.27 195.98 L 254.47 199.09 L 255.68 202.29 L 256.88 205.58 L 258.08 208.97 L 259.29 212.47 L 260.49 216.06 L 261.70 219.77 L 262.90 223.58 L 264.10 227.51 L 265.31 231.55 L 266.51 235.71 L 267.71 240.00" fill="none" stroke="#173f73" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#curve-arrow-rev)" marker-end="url(#curve-arrow)" />
+  <circle cx="222.6" cy="141.0" r="3.5" fill="#173f73" />
+  <text x="200.0" y="288" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#1e293b">Graph of f</text>
+</svg>

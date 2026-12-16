@@ -39,6 +39,18 @@ const standaloneWorksheets = worksheets
       a.data.title.localeCompare(b.data.title)
   );
 
+const groupedWorksheets = new Map<string, typeof standaloneWorksheets>();
+const ungroupedWorksheets: typeof standaloneWorksheets = [];
+for (const ws of standaloneWorksheets) {
+  if (ws.data.group) {
+    const existing = groupedWorksheets.get(ws.data.group) ?? [];
+    existing.push(ws);
+    groupedWorksheets.set(ws.data.group, existing);
+  } else {
+    ungroupedWorksheets.push(ws);
+  }
+}
+
 const quizzes = allQuizzes
   .filter((q) => q.data.subject === subjectId)
   .sort((a, b) => a.data.title.localeCompare(b.data.title, undefined, { numeric: true }));
@@ -131,6 +143,31 @@ function buildTestScoreCards(test: (typeof tests)[number]) {
     );
   })}
 
+  {Array.from(groupedWorksheets.entries()).map(([groupName, groupItems]) => (
+    <section>
+      <h2>{groupName}</h2>
+      <div class="grid">
+        {groupItems.map((ws) => {
+          const slug = getEntrySlug(ws.id);
+          const totalProblems = ws.data.sections.reduce(
+            (sum, s) => sum + s.problems.length,
+            0
+          );
+          return (
+            <a class="tile" href={`/subjects/${subjectId}/worksheets/${slug}/`}>
+              <span class="badge">{ws.data.badge ?? 'Worksheet'}</span>
+              <h3>{ws.data.title} →</h3>
+              <p>{ws.data.subtitle ?? 'Practice problems with step-by-step solutions.'}</p>
+              <div class="tile-counts">
+                {totalProblems} {totalProblems === 1 ? 'question' : 'questions'}
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    </section>
+  ))}
+
   {quizzes.length > 0 && (
     <section>
       <h2>Interactive Quizzes</h2>
@@ -182,11 +219,11 @@ function buildTestScoreCards(test: (typeof tests)[number]) {
     </section>
   )}
 
-  {standaloneWorksheets.length > 0 && (
+  {ungroupedWorksheets.length > 0 && (
     <section>
       <h2>Worksheets</h2>
       <div class="grid">
-        {standaloneWorksheets.map((ws) => {
+        {ungroupedWorksheets.map((ws) => {
           const slug = getEntrySlug(ws.id);
           const totalProblems = ws.data.sections.reduce(
             (sum, s) => sum + s.problems.length,
